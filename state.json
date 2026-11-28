@@ -81,7 +81,8 @@
    "SB022-09",
    "SB023-01",
    "SB023-03",
-   "SB023-05"
+   "SB023-05",
+   "SB023-07"
   ]
  },
  "low_alert_on": "2026-11-19",
@@ -114,7 +115,8 @@
   "SB022-09",
   "SB023-01",
   "SB023-03",
-  "SB023-05"
+  "SB023-05",
+  "SB023-07"
  ],
  "ig_links": {
   "10": "https://www.instagram.com/p/DgDmeLXEkRR/",
@@ -130,7 +132,8 @@
   "20": "https://www.instagram.com/p/DgOGqWuksIK/",
   "21": "https://www.instagram.com/p/DgP2xX_D3v0/",
   "22": "https://www.instagram.com/p/DgQplkfDVSD/",
-  "23": "https://www.instagram.com/p/DgSWuFemiR2/"
+  "23": "https://www.instagram.com/p/DgSWuFemiR2/",
+  "24": "https://www.instagram.com/p/DgTG13BpcdA/"
  },
  "ig_to_answer": [
   {
@@ -154,6 +157,12 @@
    "qid": "SB023-05",
    "number": 23,
    "at": "2026-11-28T13:24:22+00:00"
+  },
+  {
+   "media": "18103515941418224",
+   "qid": "SB023-07",
+   "number": 24,
+   "at": "2026-11-28T20:24:52+00:00"
   }
  ]
 }
