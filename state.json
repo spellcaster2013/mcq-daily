@@ -51,7 +51,12 @@
    "SB028-02",
    "SB028-04",
    "SB028-06",
-   "SB028-08"
+   "SB028-08",
+   "SB028-10",
+   "SB032-02",
+   "SB032-04",
+   "SB032-06",
+   "SB032-08"
   ],
   "medicine": [
    "M001",
@@ -87,7 +92,8 @@
    "SB023-01",
    "SB023-03",
    "SB023-05",
-   "SB023-07"
+   "SB023-07",
+   "SB023-09"
   ]
  },
  "low_alert_on": "2026-11-19",
@@ -121,7 +127,8 @@
   "SB023-01",
   "SB023-03",
   "SB023-05",
-  "SB023-07"
+  "SB023-07",
+  "SB023-09"
  ],
  "ig_links": {
   "10": "https://www.instagram.com/p/DgDmeLXEkRR/",
@@ -138,7 +145,8 @@
   "21": "https://www.instagram.com/p/DgP2xX_D3v0/",
   "22": "https://www.instagram.com/p/DgQplkfDVSD/",
   "23": "https://www.instagram.com/p/DgSWuFemiR2/",
-  "24": "https://www.instagram.com/p/DgTG13BpcdA/"
+  "24": "https://www.instagram.com/p/DgTG13BpcdA/",
+  "25": "https://www.instagram.com/p/DgU9UPhDZ5I/"
  },
  "ig_to_answer": [
   {
@@ -168,6 +176,12 @@
    "qid": "SB023-07",
    "number": 24,
    "at": "2026-11-28T20:24:52+00:00"
+  },
+  {
+   "media": "18103049615557432",
+   "qid": "SB023-09",
+   "number": 25,
+   "at": "2026-11-29T13:40:04+00:00"
   }
  ]
 }
