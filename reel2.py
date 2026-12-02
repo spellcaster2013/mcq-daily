@@ -573,6 +573,14 @@ def soundtrack(path, tl):
         w.writeframes(b"".join(struct.pack("<h", int(math.tanh(1.2 * v) / k * 30000)) for v in buf))
 
 
+def reel_caption(q, d):
+    """Caption for the posted reel: hook, source, follow line, hashtags."""
+    return (f"{hook_text(q)}\n\n"
+            f"{source_text(q).replace('  ', ' ')}\n"
+            f"Follow @scalpelxlab for 2 NEET SS \u00b7 INI SS surgery MCQs daily. Save this for revision.\n\n"
+            f"{d.get('reel_hashtags', '#residency #neetss #iniss #surgery #neet')}")
+
+
 # ---------- build ----------
 def build(q, d, out):
     ACC_HOLDER[0] = d["accent"]
