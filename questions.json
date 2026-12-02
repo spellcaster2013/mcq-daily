@@ -5872,8 +5872,9 @@
     "answer": "D",
     "reason": "This is a lymphocele, which drains into the peritoneum after fenestration.",
     "explanation": "Lymphoceles arise from divided recipient lymphatics around the iliac vessels. Fluid creatinine equal to serum distinguishes it from a urine leak. Aspiration alone often recurs.",
-    "pearl": "Fluid creatinine much higher than serum means a urine leak.",
-    "hook": "Fluid beside a kidney graft at 6 weeks. Your move?"
+    "pearl": "Fluid creatinine = serum: lymphocele.\nFluid creatinine far above serum: urine leak.",
+    "hook": "Fluid beside a kidney graft at 6 weeks. Your move?",
+    "trap": "A"
   },
   {
     "id": "SB052-04",

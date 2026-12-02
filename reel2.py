@@ -78,9 +78,14 @@ def hook_text(q):
     return f"{topic}. One question. No Googling."
 
 
+READ_WPS = 2.5      # words per second a resident reads dense clinical text on a phone
+THINK = 4.0         # seconds to decide after reading
+
+
 def timer_secs(q):
+    """Time to read the stem and options, then think. The stem is on screen ~2 s before the timer."""
     words = len(q["stem"].split()) + sum(len(o.split()) for o in q["options"])
-    return max(6, min(12, round(words / 5)))
+    return int(max(8, min(22, round(words / READ_WPS + THINK - 2))))
 
 
 # ---------- layout ----------
@@ -88,11 +93,12 @@ def layout(q, d):
     """Pick font sizes so hook + stem + options fit above the prompt row."""
     _, dr = canvas()
     hook = hook_text(q)
-    for hs, ss, os_ in ((64, 50, 40), (60, 46, 38), (56, 44, 36), (52, 42, 34), (48, 38, 32), (44, 34, 30)):
+    for hs, ss, os_ in ((72, 50, 46), (68, 48, 44), (64, 46, 42), (60, 46, 40), (56, 44, 40),
+                        (56, 42, 38), (52, 40, 36), (48, 38, 34), (44, 34, 30)):
         y = TOP + 80
         y = text_block(dr, (L, y), hook, "ExtraBold", hs, CW, dry=True, spacing=1.18) + 28
         y = text_block(dr, (L, y), q["stem"], "SemiBold", ss, CW, dry=True, spacing=1.3) + 40
-        if y + options_height(dr, q, os_) <= 1290:
+        if y + options_height(dr, q, os_) <= 1270:
             break
     return hook, hs, ss, os_
 
@@ -125,24 +131,26 @@ def build_layers(q, d):
     glow = (Image.new("RGB", g.size, GREEN), g.filter(ImageFilter.GaussianBlur(18)), L - 40, c["y"] - 40)
 
     # header swap sprite ("ANSWER D") drawn over the chip row
-    hdr, hdr_d = Image.new("RGB", (CW, 70), BG), None
-    hdr_d = ImageDraw.Draw(hdr)
-    pill(hdr_d, 0, 0, f"ANSWER  {q['answer']}", 26, "#FFFFFF", GREEN)
+    hdr = Image.new("RGB", (CW, 76), BG)
+    pill(ImageDraw.Draw(hdr), 0, 0, f"ANSWER  {q['answer']}", 40, "#FFFFFF", GREEN, pad=(26, 14), weight="ExtraBold")
 
     # reason line under the cards
-    rimg = Image.new("RGB", (CW, 200), BG)
-    rh = text_block(ImageDraw.Draw(rimg), (0, 0), q["reason"], "SemiBold", 34, CW, fill=INK, spacing=1.3)
+    rimg = Image.new("RGB", (CW, 300), BG)
+    rh = text_block(ImageDraw.Draw(rimg), (0, 0), q["reason"], "SemiBold", 40, CW, fill=INK, spacing=1.28)
     reason = (rimg.crop((0, 0, CW, rh + 6)), yy + 6)
 
     # prompt row: "Comment A, B, C or D" pill (left) + timer ring (right)
-    pimg = Image.new("RGB", (640, 110), BG)
-    pd = ImageDraw.Draw(pimg)
-    pill(pd, 0, 18, "Comment A, B, C or D", 38, "#FFFFFF", INK, pad=(30, 18))
-    prompt = (pimg, L, 1330)
+    prompts = []
+    for txt in ("Comment A, B, C or D", "Read every option", "Lock one letter in", "Comment before 0"):
+        pimg = Image.new("RGB", (660, 110), BG)
+        pill(ImageDraw.Draw(pimg), 0, 18, txt, 40, "#FFFFFF", INK, pad=(30, 18))
+        prompts.append(pimg)
+    prompt = (prompts, L, 1330)
 
-    nimg = Image.new("RGB", (900, 110), BG)
-    pill(ImageDraw.Draw(nimg), 0, 18, "Two left. Still sure?", 38, "#FFFFFF", d["accent"], pad=(30, 18))
-    note = (nimg, L, 1330)
+    left2 = sorted([LETTERS[win], LETTERS[_last_wrong(q)]])
+    nimg = Image.new("RGB", (860, 120), BG)
+    pill(ImageDraw.Draw(nimg), 0, 14, f"{left2[0]} or {left2[1]}. Locked in?", 46, "#FFFFFF", d["accent"], pad=(32, 18), weight="ExtraBold")
+    note = (nimg, L, 1325)
 
     return dict(note=note, base=base, cards=cards, win=win, glow=glow, hdr=hdr, reason=reason, prompt=prompt,
                 end=yy, frame0=None, pearl=pearl_panel(q, d))
@@ -151,36 +159,37 @@ def build_layers(q, d):
 def pearl_panel(q, d):
     acc = d["accent"]
     img, dr = canvas()
-    pill(dr, L, TOP, "HIGH-YIELD  ·  SAVE THIS", 26, "#FFFFFF", acc)
+    pill(dr, L, TOP, "HIGH-YIELD  \u00b7  SAVE THIS", 28, "#FFFFFF", acc)
     y = TOP + 110
-    for sz in (68, 62, 56, 52, 48):
-        if text_block(dr, (0, 0), q["pearl"], "ExtraBold", sz, CW, dry=True, spacing=1.2) <= 420:
+    for sz in (68, 62, 58, 54, 50, 46):
+        if text_block(dr, (0, 0), q["pearl"], "ExtraBold", sz, CW, dry=True, spacing=1.2) <= 380:
             break
-    y = text_block(dr, (L, y), q["pearl"], "ExtraBold", sz, CW, fill=INK, spacing=1.2) + 40
+    y = text_block(dr, (L, y), q["pearl"], "ExtraBold", sz, CW, fill=INK, spacing=1.2) + 36
     dr.rounded_rectangle((L, y, L + 120, y + 8), 4, fill=acc)
-    y += 50
+    y += 44
     a = q["answer"]
-    y = text_block(dr, (L, y), f"Answer {a}: {q['options'][LETTERS.index(a)]}", "Bold", 40, CW, fill=GREEN, spacing=1.25) + 22
+    y = text_block(dr, (L, y), f"Answer {a}: {q['options'][LETTERS.index(a)]}", "Bold", 44, CW, fill=GREEN, spacing=1.22) + 24
     expl = q.get("explanation") or q["reason"]
-    for sz in (34, 32, 30, 28):
-        if y + text_block(dr, (0, 0), expl, "Regular", sz, CW, dry=True, spacing=1.38) <= 1300:
+    for esz in (40, 38, 36, 34, 32, 30):
+        if y + text_block(dr, (0, 0), expl, "Regular", esz, CW, dry=True, spacing=1.36) <= 1250:
             break
-    text_block(dr, (L, y), expl, "Regular", sz, CW, fill=MUTED, spacing=1.38)
-    # follow strip
-    f = font("Bold", 38)
+    y = text_block(dr, (L, y), expl, "Regular", esz, CW, fill="#3A3A3A", spacing=1.36)
+    # follow strip sits right under the content (no empty gap), never below the safe zone
+    fy = min(max(y + 50, 1000), 1340)
+    f = font("Bold", 40)
     t = "Follow @scalpelxlab"
-    dr.rounded_rectangle((L, 1340, R, 1440), 50, fill=acc)
-    dr.text(((RW - dr.textlength(t, font=f)) / 2, 1366), t, font=f, fill="#FFFFFF")
-    sub = "2 surgery MCQs daily  ·  Save for revision"
-    f2 = font("SemiBold", 28)
-    dr.text(((RW - dr.textlength(sub, font=f2)) / 2, 1462), sub, font=f2, fill=MUTED)
+    dr.rounded_rectangle((L, fy, R, fy + 100), 50, fill=acc)
+    dr.text(((RW - dr.textlength(t, font=f)) / 2, fy + 25), t, font=f, fill="#FFFFFF")
+    sub = "2 surgery MCQs daily  \u00b7  Save for revision"
+    f2 = font("SemiBold", 30)
+    dr.text(((RW - dr.textlength(sub, font=f2)) / 2, fy + 122), sub, font=f2, fill=MUTED)
     draw_source(dr, q)
     return img
 
 
 def ring(left, total, d, scale=1.0):
     """Timer ring sprite, 2x supersampled."""
-    S, r = 2, 62
+    S, r = 2, 80
     size = 2 * (r + 16)
     im = Image.new("RGB", (size * S, size * S), BG)
     dr = ImageDraw.Draw(im)
@@ -193,8 +202,8 @@ def ring(left, total, d, scale=1.0):
     if frac > 0:
         dr.arc((c - rr, c - rr, c + rr, c + rr), -90, -90 + 360 * frac, fill=col, width=12 * S)
     n = str(max(1, math.ceil(left)))
-    f = font("ExtraBold", int(54 * S * scale))
-    dr.text((c - dr.textlength(n, font=f) / 2, c - 38 * S * scale), n, font=f, fill=RED if urgent else INK)
+    f = font("ExtraBold", int(78 * S * scale))
+    dr.text((c - dr.textlength(n, font=f) / 2, c - 52 * S * scale), n, font=f, fill=RED if urgent else INK)
     return im.resize((size, size), Image.LANCZOS)
 
 
@@ -202,6 +211,19 @@ ACC_HOLDER = ["#B4432F"]
 
 
 # ---------- timeline ----------
+def _wrong_order(q):
+    win = LETTERS.index(q["answer"])
+    wrong = [i for i in range(4) if i != win]
+    if q.get("trap") in LETTERS:            # the most tempting wrong option stays till last
+        t = LETTERS.index(q["trap"]); wrong.remove(t); random.Random(q["id"]).shuffle(wrong); return wrong + [t]
+    random.Random(q["id"]).shuffle(wrong)
+    return wrong
+
+
+def _last_wrong(q):
+    return _wrong_order(q)[-1]
+
+
 REVEAL_MODE = ["fifty"]   # "fifty": 2 wrong out, pause, last wrong out | "slow": one by one
 
 
@@ -211,19 +233,27 @@ def timeline(q):
     t_timer = t_opts + 4 * 0.2 + 0.3   # timer starts once D is in
     t_rev = t_timer + T
     win = LETTERS.index(q["answer"])
-    wrong = [i for i in range(4) if i != win]
-    random.Random(q["id"]).shuffle(wrong)          # deterministic order per question
+    wrong = _wrong_order(q)
     if REVEAL_MODE[0] == "fifty":
-        elim = {wrong[0]: 0.15, wrong[1]: 0.25, wrong[2]: 2.15}
-        correct, note = 2.75, ("Two left. Still sure?", 0.45, 2.0)
+        elim = {wrong[0]: 0.15, wrong[1]: 0.25, wrong[2]: 2.45}
+        correct, note = 2.75, ("left2", 0.45, 2.45)
     else:
         elim = {wrong[0]: 0.3, wrong[1]: 1.3, wrong[2]: 2.3}
         correct, note = 3.1, None
     t_pearl = t_rev + correct + 2.6
     t_loop = t_pearl + 4.2
-    total = t_loop + 0.4
+    total = t_loop + 0.2
+    # "bounce" outline between the two remaining cards, speeding up, landing on the answer
+    bounce = []
+    if REVEAL_MODE[0] == "fifty":
+        t, gaps, k = 0.7, [0.42, 0.34, 0.27, 0.21, 0.16, 0.13, 0.11, 0.1, 0.1], 0
+        seq = [wrong[2], win]
+        while t < correct - 0.05:
+            bounce.append((t, seq[k % 2]))
+            t += gaps[min(k, len(gaps) - 1)]; k += 1
+        bounce.append((correct - 0.05, win))
     return dict(T=T, opts=t_opts, timer=t_timer, rev=t_rev, pearl=t_pearl, loop=t_loop, total=total,
-                elim=elim, correct=correct, note=note)
+                elim=elim, correct=correct, note=note, bounce=bounce)
 
 
 def frame(Ly, tl, t, d):
@@ -259,7 +289,29 @@ def frame(Ly, tl, t, d):
             put(fr, c["ask"], x0, y0)
             put(fr, c["rev"], x0, y0, pd)
 
+    # bounce outline between the last two options
+    if tl["bounce"] and 0 <= rev_t < tl["correct"] + 0.05:
+        cur = None
+        for bt, idx in tl["bounce"]:
+            if rev_t >= bt:
+                cur = idx
+        if cur is not None:
+            c = cards[cur]
+            ImageDraw.Draw(fr).rounded_rectangle((L - 8, c["y"] - 8, R + 8, c["y"] + c["h"] + 8), 30,
+                                                 outline=d["accent"], width=7)
+
     # header swap
+    # bounce outline between the last two options
+    if tl["bounce"] and 0 <= rev_t < tl["correct"] + 0.05:
+        cur = None
+        for bt, idx in tl["bounce"]:
+            if rev_t >= bt:
+                cur = idx
+        if cur is not None:
+            c = cards[cur]
+            ImageDraw.Draw(fr).rounded_rectangle((L - 8, c["y"] - 8, R + 8, c["y"] + c["h"] + 8), 30,
+                                                 outline=d["accent"], width=7)
+
     if rev_t >= tl["correct"]:
         put(fr, Ly["hdr"], L, TOP, out_cubic(prog(rev_t, tl["correct"], 0.25)))
     if tl["note"] and Ly.get("note"):
@@ -274,8 +326,11 @@ def frame(Ly, tl, t, d):
         pin = out_cubic(prog(t, tl["timer"] - 0.3, 0.3))
         pout = out_cubic(prog(t, tl["rev"], 0.25))
         a = pin * (1 - pout)
-        pimg, px, py = Ly["prompt"]
-        put(fr, pimg, px, py + 24 * (1 - pin), a)
+        pimgs, px, py = Ly["prompt"]
+        k = 0 if t < tl["timer"] + 5 else min(len(pimgs) - 1, 1 + int((t - tl["timer"] - 5) // 4.5))
+        if tl["rev"] - t <= 4:
+            k = len(pimgs) - 1
+        put(fr, pimgs[k], px, py + 24 * (1 - pin), a)
         left = tl["rev"] - t if t >= tl["timer"] else tl["T"]
         sc = 1.0
         if 0 < left <= 3:
@@ -295,8 +350,8 @@ def frame(Ly, tl, t, d):
         p = in_out(prog(t, tl["pearl"], 0.4))
         y = RH * (1 - p)
         fr.paste(Ly["pearl"], (0, round(y)))
-    if t >= tl["loop"]:
-        fr = Image.blend(fr, Ly["frame0"], out_cubic(prog(t, tl["loop"], 0.4)))
+    if t >= tl["loop"]:                       # fade to plain background, then hard cut to frame 0
+        fr = Image.blend(fr, Image.new("RGB", (RW, RH), BG), clamp((t - tl["loop"]) / 0.15))
     return fr
 
 
