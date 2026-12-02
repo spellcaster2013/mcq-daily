@@ -11,6 +11,7 @@ owner is warned privately when MCQs run low or something fails.
   python bot.py --check               validate questions.json and print the stock
 """
 import argparse
+import shutil
 import functools
 import datetime as dt
 import hashlib
@@ -531,6 +532,64 @@ def host_images(paths, key, number, qid):
     return urls
 
 
+def host_video(path, number, qid):
+    """Commit the reel MP4 under ig/ and return its public raw URL."""
+    IGDIR.mkdir(exist_ok=True)
+    for old in IGDIR.glob("*.mp4"):          # keep only the last few reels in the repo
+        try:
+            if int(old.name.split("_")[0]) < number - 4:
+                old.unlink()
+        except ValueError:
+            pass
+    name = f"{number:03d}_{qid}_reel.mp4"
+    shutil.copy(path, IGDIR / name)
+    git("add", "-A", "ig")
+    git("commit", "-m", f"Instagram reel for #{number:03d}")
+    git("push", "origin", "HEAD")
+    sha = git("rev-parse", "HEAD")
+    repo = os.environ.get("GITHUB_REPOSITORY", "spellcaster2013/mcq-daily")
+    url = f"https://raw.githubusercontent.com/{repo}/{sha}/ig/{name}"
+    import requests
+    for _ in range(12):
+        if requests.head(url, timeout=20).status_code == 200:
+            break
+        time.sleep(5)
+    return url
+
+
+def make_reel(q, d, number):
+    import reel2
+    reel2.MUSIC[0] = d.get("reel_music", "chill")
+    reel2.THEME[0] = d.get("reel_theme", "lime")
+    OUT.mkdir(exist_ok=True)
+    out, tl = reel2.build(q, d, OUT / f"reel_{number:03d}_{q['id']}.mp4")
+    return out, reel2.reel_caption(q, d), int(min(tl["timer"] + 1.0, 3.0) * 1000)
+
+
+def post_reel(token, q, d, cfg, number, publish=True):
+    """Render the MCQ reel, upload it as an Instagram Reel, and publish it."""
+    ig_id = os.environ.get("IG_USER_ID") or cfg.get("ig_user_id")
+    path, caption, thumb = make_reel(q, d, number)
+    url = host_video(path, number, q["id"])
+    box = ig_call(cfg, "POST", f"{ig_id}/media", media_type="REELS", video_url=url, caption=caption,
+                  share_to_feed="true", thumb_offset=str(thumb), access_token=token)["id"]
+    status = None
+    for _ in range(60):                        # video processing can take a minute or two
+        info = ig_call(cfg, "GET", box, fields="status_code,status", access_token=token)
+        status = info.get("status_code")
+        if status == "FINISHED":
+            break
+        if status in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Instagram reel container {status}: {info.get('status')}")
+        time.sleep(5)
+    print(f"reel container {box}: {status}")
+    if not publish:
+        return None
+    if status != "FINISHED":
+        raise RuntimeError(f"Instagram reel not ready after 5 min (status {status})")
+    return ig_call(cfg, "POST", f"{ig_id}/media_publish", creation_id=box, access_token=token)["id"]
+
+
 def post_instagram(token, q, d, cfg, number, paths):
     ig_id = os.environ.get("IG_USER_ID") or cfg.get("ig_user_id")
     if not ig_id:
@@ -718,7 +777,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--preview", action="store_true")
     ap.add_argument("--check", action="store_true")
-    ap.add_argument("--only", "--subject", dest="only", choices=list(cfg["destinations"]) + ["answers", "igcomments"])
+    ap.add_argument("--only", "--subject", dest="only", choices=list(cfg["destinations"]) + ["answers", "igcomments", "reeltest"])
     ap.add_argument("--wait-ig", action="store_true")
     args = ap.parse_args()
     if args.wait_ig:
@@ -730,6 +789,11 @@ def main():
     state.setdefault("posted", {})
     tg_token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
     ig_token = os.environ.get("IG_ACCESS_TOKEN", "")
+    if args.only == "reeltest":               # upload the next reel to Instagram WITHOUT publishing it
+        dd = cfg["destinations"]["instagram"]
+        nq = stock(qs, state, "instagram", dd)[0]
+        post_reel(ig_token, nq, dd, cfg, len(state["posted"].get("instagram", [])) + 1, publish=False)
+        return
     keys = ([] if args.only in ("answers", "igcomments") else [args.only]) if args.only else [k for k, v in cfg["destinations"].items() if v.get("enabled", True)]
 
     if errors:
@@ -757,7 +821,10 @@ def main():
                 failed.append(f"{d['channel_name']}: no MCQs left, nothing posted")
                 break
             q = left[0]
-            paths = render(q, d, k, cfg, number)
+            is_reel = d["kind"] == "instagram" and d.get("format") == "reel"
+            paths = [] if is_reel and not args.preview else render(q, d, k, cfg, number)
+            if is_reel and args.preview:
+                print(f"{k}: reel preview {make_reel(q, d, number)[0]}")
             if args.preview:
                 print(f"{k}: drew {q['id']} as #{number:03d}")
                 continue
@@ -773,14 +840,18 @@ def main():
                     check_ig_token(ig_token, cfg, state, alerts)
                     if d.get("answer_in_comment"):
                         reveal_instagram(ig_token, cfg, state, qs, d, alerts)
-                    media_id, poll_on = post_instagram(ig_token, q, d, cfg, number, paths)
+                    if is_reel:
+                        media_id, poll_on = post_reel(ig_token, q, d, cfg, number), False
+                        state.setdefault("ig_answered", []).append(q["id"])   # reel shows the answer itself
+                    else:
+                        media_id, poll_on = post_instagram(ig_token, q, d, cfg, number, paths)
                     try:  # grab the post link right away, so the Telegram answer can point to it
                         pl = ig_call(cfg, "GET", media_id, fields="permalink", access_token=ig_token).get("permalink")
                         if pl:
                             state.setdefault("ig_links", {})[str(number)] = pl
                     except Exception as e:
                         print(f"could not read the Instagram link yet: {e}")
-                    if d.get("comment_answer_after"):
+                    if d.get("comment_answer_after") and not is_reel:
                         state.setdefault("ig_to_answer", []).append(
                             {"media": media_id, "qid": q["id"], "number": number,
                              "at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")})

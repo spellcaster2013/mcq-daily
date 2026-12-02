@@ -2,8 +2,8 @@ name: MCQ Daily bot
 
 on:
   schedule:
-    - cron: "30 4 * * *"    # 10:00 IST  -> everything: 5 Telegram MCQs + Instagram + its answer
-    - cron: "30 12 * * *"   # 18:00 IST  -> Instagram (+ its Telegram answer)
+    - cron: "30 4 * * *"    # 10:00 IST  -> 5 Surgery MCQs on Telegram + Instagram reel
+    - cron: "0 13 * * *"    # 18:30 IST  -> Instagram reel
     - cron: "30 13 * * *"   # 19:00 IST  -> 5 Surgery MCQs on Telegram
   workflow_dispatch:
     inputs:
@@ -14,7 +14,7 @@ on:
       subject:
         description: "Where to post: all, surgery (Telegram), medicine (Telegram), instagram, or answers (only the pending Telegram answers)"
         type: choice
-        options: [all, surgery, medicine, instagram, answers]
+        options: [all, surgery, medicine, instagram, answers, reeltest]
         default: all
 
 permissions:
@@ -30,7 +30,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pillow requests
+      - run: pip install pillow requests numpy scipy
+      - run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Git identity
         run: |
           git config user.name "mcq-daily-bot"
@@ -47,7 +48,7 @@ jobs:
           if [ "${{ inputs.preview_only }}" = "true" ]; then ARGS="--preview"; fi
           SUBJ="${{ inputs.subject }}"
           case "${{ github.event.schedule }}" in
-            "30 12 * * *") SUBJ=instagram ;;
+            "0 13 * * *") SUBJ=instagram ;;
             "30 13 * * *") SUBJ=surgery ;;
           esac
           if [ -n "$SUBJ" ] && [ "$SUBJ" != "all" ] && [ "$SUBJ" != "both" ]; then ARGS="$ARGS --only $SUBJ"; fi

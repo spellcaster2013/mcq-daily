@@ -72,7 +72,10 @@
       "style": "teaser",
       "per_run": 1,
       "comment_answer_after": 60,
-      "reel_hashtags": "#residency #neetss #iniss #surgery #neet"
+      "reel_hashtags": "#residency #neetss #iniss #surgery #neet",
+      "format": "reel",
+      "reel_music": "chill",
+      "reel_theme": "lime"
     }
   }
 }
