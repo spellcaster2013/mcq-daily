@@ -2917,7 +2917,14 @@
     "reason": "Tachycardia above 120, falling BP, confusion and oliguria fit class III.",
     "explanation": "Class II shows tachycardia with a preserved systolic pressure. Class III is the first stage where systolic BP falls, with confusion and urine output of about 5–15 mL/h. Class IV adds marked hypotension, lethargy and negligible urine output.",
     "pearl": "A falling systolic BP means at least 30% of blood volume is already lost.",
-    "hook": "HR 128. BP 92/60. Urine 10 mL/h. How much blood is gone?"
+    "hook": "HR 128. BP 92/60. Urine 10 mL/h. How much blood is gone?",
+    "clues": [
+      "HR 128/min",
+      "10 mL urine per hour"
+    ],
+    "key_clue": "BP 92/60 mmHg",
+    "trap": "B",
+    "takehome": "Systolic BP first falls in class III (31–40% loss).\nClass II keeps BP normal."
   },
   {
     "id": "SB033-02",
