@@ -8,7 +8,7 @@ python reel2.py SB052-03 demo/reel_v2.mp4
 """
 import json, math, random, struct, subprocess, sys, wave
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 import bot
 from bot import font, text_block, options_height, LETTERS, INK, MUTED, BG, GREEN, GREEN_BG, CARD, LINE
@@ -94,12 +94,19 @@ def pill(dr, x, y, text, size, fg, bg, pad=(28, 14), weight="Bold"):
     return x + w + 2 * pad[0], y + size + 2 * pad[1] + 4
 
 
+BRAND_CREAM, BRAND_GOLD = "#F0ECE1", "#D1A741"     # sampled from the scalpelxlab.com wordmark
+
+
+def brand_font(size):
+    return ImageFont.truetype(str(bot.ROOT / "fonts" / "DMSerifDisplay-Regular.ttf"), size)
+
+
 def brand_row(dr, chip_text, chip_fg, chip_bg):
-    """ScalpelXLab wordmark on the left, a small chip on the right, on the top row."""
-    f = font("ExtraBold", 46)
+    """ScalpelXLab wordmark (cream serif, gold X) on the left, a small chip on the right."""
+    f = brand_font(52)
     x = L
-    for part, col in (("Scalpel", TH["ink"]), ("X", TH["acc"]), ("Lab", TH["ink"])):
-        dr.text((x, TOP - 4), part, font=f, fill=col)
+    for part, col in (("Scalpel", BRAND_CREAM), ("X", BRAND_GOLD), ("Lab", BRAND_CREAM)):
+        dr.text((x, TOP - 14), part, font=f, fill=col)
         x += dr.textlength(part, font=f)
     cf = font("Bold", 24)
     cw = dr.textlength(chip_text, font=cf) + 48
