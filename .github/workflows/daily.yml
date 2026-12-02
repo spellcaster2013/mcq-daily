@@ -2,9 +2,9 @@ name: MCQ Daily bot
 
 on:
   # Timed by cron-job.org (exact times, Asia/Kolkata):
-  #   10:00 -> subject "all"       (5 Surgery MCQs on Telegram + Instagram reel)
+  #   10:00 -> subject "all"       (2 Surgery MCQs on Telegram + Instagram reel)
   #   18:30 -> subject "instagram" (Instagram reel)
-  #   19:00 -> subject "surgery"   (5 Surgery MCQs on Telegram)
+  #   19:00 -> subject "surgery"   (2 Surgery MCQs on Telegram)
   # GitHub's own schedule was removed because it ran hours late.
   workflow_dispatch:
     inputs:

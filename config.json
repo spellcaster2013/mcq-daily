@@ -1,7 +1,7 @@
 {
   "level_tag": "NEET SS · INI SS level",
   "disclaimer": "Educational content.",
-  "low_stock_days": 7,
+  "low_stock_days": 10,
   "send_quiz_poll": true,
   "monthly_audience_poll": true,
   "audience_poll_question": "Quick check: what are you preparing for right now?",
@@ -27,13 +27,13 @@
       "accent": "#0E7C7B",
       "dark": "#0A2A2E",
       "hashtags": "#NEETSS #INISS #SurgeryMCQ #GeneralSurgery #MChEntrance #SurgeryResident",
-      "posts_per_day": 10,
+      "posts_per_day": 4,
       "swipe_text": "Swipe for the answer  →",
       "cta_line": "2 fresh surgery MCQs every day at NEET SS · INI SS level, chapter by chapter from Sabiston.",
       "cta_label": "JOIN FREE ON TELEGRAM",
       "no_cta": true,
       "answers_ig": true,
-      "per_run": 5,
+      "per_run": 2,
       "gap_seconds": 5
     },
     "medicine": {

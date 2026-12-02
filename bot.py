@@ -360,6 +360,17 @@ def save_state(state):
     (ROOT / "state.json").write_text(json.dumps(state, indent=1))
 
 
+def last_chapter(qs, d):
+    """Highest Sabiston chapter already written for this destination."""
+    best = (0, "")
+    for q in qs:
+        if q["subject"] == d["subject"] and q.get("route") == d.get("route"):
+            n = q.get("chapter", "")[3:].split(" ", 1)[0]
+            if n.isdigit() and int(n) > best[0]:
+                best = (int(n), q["chapter"])
+    return best[1] or "unknown"
+
+
 def stock(qs, state, key, d):
     done = set(state["posted"].get(key, []))
     route = d.get("route")
@@ -869,8 +880,9 @@ def main():
                 break
         left = stock(qs, state, k, d)
         days = len(left) // d["posts_per_day"]
-        if left and days <= cfg["low_stock_days"]:
-            low.append(f"{d['channel_name']}: {len(left)} MCQs left (about {days} days)")
+        if left and days <= cfg["low_stock_days"] and state.get("low_alerts", {}).get(k) != dt.date.today().isoformat():
+            low.append(f"{d['channel_name']}: {len(left)} MCQs left (about {days} days). Last chapter written: {last_chapter(qs, d)}")
+            state.setdefault("low_alerts", {})[k] = dt.date.today().isoformat()
 
     if args.preview:
         return
@@ -885,9 +897,8 @@ def main():
         tell_owner(tg_token, "MCQ bot problem:\n" + "\n".join(failed))
     for a in alerts:
         tell_owner(tg_token, a)
-    if low and state.get("low_alert_on") != today:
-        tell_owner(tg_token, "Running out of MCQs. Add more to questions.json.\n" + "\n".join(low))
-        state["low_alert_on"] = today
+    if low:  # once a day per destination until the stock is topped up
+        tell_owner(tg_token, "⚠️ MCQs running low. Ask Claude to write the next batch.\n\n" + "\n".join(low))
     save_state(state)
     if failed:
         sys.exit(1)
