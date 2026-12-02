@@ -356,7 +356,7 @@ ACC_HOLDER = ["#B4432F"]
 def _wrong_order(q):
     win = LETTERS.index(q["answer"])
     wrong = [i for i in range(4) if i != win]
-    if q.get("trap") in LETTERS:            # the most tempting wrong option stays till last
+    if q.get("trap") and q["trap"] in LETTERS:   # the most tempting wrong option stays till last
         t = LETTERS.index(q["trap"]); wrong.remove(t); random.Random(q["id"]).shuffle(wrong); return wrong + [t]
     random.Random(q["id"]).shuffle(wrong)
     return wrong
