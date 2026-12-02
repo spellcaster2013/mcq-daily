@@ -88,6 +88,32 @@ def timer_secs(q):
     return int(max(8, min(22, round(words / READ_WPS + THINK - 2))))
 
 
+def stem_with_marks(dr, xy, text, size, marks, spacing=1.3):
+    """Wrapped stem text with soft highlight bars behind the given phrases."""
+    f = font("SemiBold", size)
+    x0, y = xy
+    step = int(size * spacing)
+    lines = bot.wrap(dr, text, f, CW)
+    # character offset of each line in the original text
+    pos, spans = 0, []
+    for ln in lines:
+        i = text.find(ln, pos)
+        spans.append(i); pos = i + len(ln)
+    for li, ln in enumerate(lines):
+        ly = y + li * step
+        for phrase, col in marks:
+            p = text.find(phrase)
+            a, b = p, p + len(phrase)
+            la, lb = spans[li], spans[li] + len(ln)
+            s0, s1 = max(a, la), min(b, lb)
+            if s0 < s1:
+                xa = x0 + dr.textlength(ln[:s0 - la], font=f)
+                xb = x0 + dr.textlength(ln[:s1 - la], font=f)
+                dr.rounded_rectangle((xa - 6, ly - 2, xb + 6, ly + size + 10), 8, fill=col)
+        dr.text((x0, ly), ln, font=f, fill=INK)
+    return y + len(lines) * step
+
+
 # ---------- layout ----------
 def layout(q, d):
     """Pick font sizes so hook + stem + options fit above the prompt row."""
@@ -106,11 +132,22 @@ def layout(q, d):
 def build_layers(q, d):
     hook, hs, ss, os_ = layout(q, d)
     acc = d["accent"]
-    base, dr = canvas()
-    pill(dr, L, TOP, "NEET SS  ·  INI SS  ·  SURGERY", 26, "#FFFFFF", acc)
-    y = text_block(dr, (L, TOP + 80), hook, "ExtraBold", hs, CW, fill=acc, spacing=1.18) + 28
-    y = text_block(dr, (L, y), q["stem"], "SemiBold", ss, CW, fill=INK, spacing=1.3) + 40
-    draw_source(dr, q)
+    clues = [c for c in q.get("clues", []) if c in q["stem"]]
+    key = q.get("key_clue") if q.get("key_clue") and q["key_clue"] in q["stem"] else None
+
+    def make_base(n_clues, key_on):
+        b, bd = canvas()
+        pill(bd, L, TOP, "NEET SS  ·  INI SS  ·  SURGERY", 26, "#FFFFFF", acc)
+        yy = text_block(bd, (L, TOP + 80), hook, "ExtraBold", hs, CW, fill=acc, spacing=1.18) + 28
+        marks = [(c, "#FCE8C3") for c in clues[:n_clues]] + ([(key, "#CDEFD9")] if key and key_on else [])
+        yy = stem_with_marks(bd, (L, yy), q["stem"], ss, marks) + 40
+        draw_source(bd, q)
+        return b, yy
+
+    base, y = make_base(0, False)
+    bases = [make_base(k, False)[0] for k in range(len(clues) + 1)]
+    base_key = make_base(len(clues), True)[0] if key else bases[-1]
+    dr = ImageDraw.Draw(base)
     opt_y = y
 
     # option cards: render ask + reveal states with bot.option_rows, narrowed to x 80..940
@@ -141,9 +178,9 @@ def build_layers(q, d):
 
     # prompt row: "Comment A, B, C or D" pill (left) + timer ring (right)
     prompts = []
-    for txt in ("Comment A, B, C or D", "Read every option", "Lock one letter in", "Comment before 0"):
+    for i, txt in enumerate(("Comment A, B, C or D", "Hold screen to pause", "Know it? Comment now", "Lock it in")):
         pimg = Image.new("RGB", (660, 110), BG)
-        pill(ImageDraw.Draw(pimg), 0, 18, txt, 40, "#FFFFFF", INK, pad=(30, 18))
+        pill(ImageDraw.Draw(pimg), 0, 18, txt, 40, "#FFFFFF", RED if i == 3 else INK, pad=(30, 18))
         prompts.append(pimg)
     prompt = (prompts, L, 1330)
 
@@ -152,8 +189,12 @@ def build_layers(q, d):
     pill(ImageDraw.Draw(nimg), 0, 14, f"{left2[0]} or {left2[1]}. Locked in?", 46, "#FFFFFF", d["accent"], pad=(32, 18), weight="ExtraBold")
     note = (nimg, L, 1325)
 
-    return dict(note=note, base=base, cards=cards, win=win, glow=glow, hdr=hdr, reason=reason, prompt=prompt,
-                end=yy, frame0=None, pearl=pearl_panel(q, d))
+    return dict(bases=bases, base_key=base_key, n_clues=len(clues), note=note, base=base, cards=cards, win=win, glow=glow, hdr=hdr, reason=reason, prompt=prompt,
+                end=yy, frame0=None, pearl=(pp := pearl_panel(q, d)),
+                strip=(pp.crop(STRIP_BOX[0]), STRIP_BOX[0][:2]))
+
+
+STRIP_BOX = [None]
 
 
 def pearl_panel(q, d):
@@ -179,6 +220,7 @@ def pearl_panel(q, d):
     f = font("Bold", 40)
     t = "Follow @scalpelxlab"
     dr.rounded_rectangle((L, fy, R, fy + 100), 50, fill=acc)
+    STRIP_BOX[0] = (L - 10, fy - 10, R + 10, fy + 110)
     dr.text(((RW - dr.textlength(t, font=f)) / 2, fy + 25), t, font=f, fill="#FFFFFF")
     sub = "2 surgery MCQs daily  \u00b7  Save for revision"
     f2 = font("SemiBold", 30)
@@ -201,6 +243,8 @@ def ring(left, total, d, scale=1.0):
     frac = clamp(left / total)
     if frac > 0:
         dr.arc((c - rr, c - rr, c + rr, c + rr), -90, -90 + 360 * frac, fill=col, width=12 * S)
+    if left > 5:
+        return im.resize((size, size), Image.LANCZOS)
     n = str(max(1, math.ceil(left)))
     f = font("ExtraBold", int(78 * S * scale))
     dr.text((c - dr.textlength(n, font=f) / 2, c - 52 * S * scale), n, font=f, fill=RED if urgent else INK)
@@ -234,7 +278,10 @@ def timeline(q):
     t_rev = t_timer + T
     win = LETTERS.index(q["answer"])
     wrong = _wrong_order(q)
-    if REVEAL_MODE[0] == "fifty":
+    if REVEAL_MODE[0] == "fifty" and T > 12:      # long wait already: keep the 50:50 hold short
+        elim = {wrong[0]: 0.15, wrong[1]: 0.25, wrong[2]: 1.45}
+        correct, note = 1.7, ("left2", 0.4, 1.45)
+    elif REVEAL_MODE[0] == "fifty":
         elim = {wrong[0]: 0.15, wrong[1]: 0.25, wrong[2]: 2.45}
         correct, note = 2.75, ("left2", 0.45, 2.45)
     else:
@@ -246,19 +293,26 @@ def timeline(q):
     # "bounce" outline between the two remaining cards, speeding up, landing on the answer
     bounce = []
     if REVEAL_MODE[0] == "fifty":
-        t, gaps, k = 0.7, [0.42, 0.34, 0.27, 0.21, 0.16, 0.13, 0.11, 0.1, 0.1], 0
+        t, gaps, k = 0.55, [0.3, 0.24, 0.19, 0.15, 0.12, 0.1, 0.1], 0
         seq = [wrong[2], win]
         while t < correct - 0.05:
             bounce.append((t, seq[k % 2]))
             t += gaps[min(k, len(gaps) - 1)]; k += 1
         bounce.append((correct - 0.05, win))
+    n_cl = len([c for c in q.get("clues", []) if c in q["stem"]])
+    clue0 = 3.0
+    clue_gap = min(2.5, max(1.5, (T - 4) / max(1, n_cl)))
     return dict(T=T, opts=t_opts, timer=t_timer, rev=t_rev, pearl=t_pearl, loop=t_loop, total=total,
-                elim=elim, correct=correct, note=note, bounce=bounce)
+                elim=elim, correct=correct, note=note, bounce=bounce, clue0=t_timer + 1.0, clue_gap=clue_gap)
 
 
 def frame(Ly, tl, t, d):
     cards, win = Ly["cards"], Ly["win"]
-    fr = Ly["base"].copy()
+    nc = 0
+    for k in range(Ly["n_clues"]):
+        if t >= tl["clue0"] + k * tl["clue_gap"]:
+            nc = k + 1
+    fr = (Ly["base_key"] if t >= tl["rev"] + tl["correct"] else Ly["bases"][nc]).copy()
     rev_t = t - tl["rev"]
 
     # cards
@@ -327,8 +381,8 @@ def frame(Ly, tl, t, d):
         pout = out_cubic(prog(t, tl["rev"], 0.25))
         a = pin * (1 - pout)
         pimgs, px, py = Ly["prompt"]
-        k = 0 if t < tl["timer"] + 5 else min(len(pimgs) - 1, 1 + int((t - tl["timer"] - 5) // 4.5))
-        if tl["rev"] - t <= 4:
+        k = min(2, int((t - tl["timer"]) // 5)) if t >= tl["timer"] else 0
+        if tl["rev"] - t <= 3:
             k = len(pimgs) - 1
         put(fr, pimgs[k], px, py + 24 * (1 - pin), a)
         left = tl["rev"] - t if t >= tl["timer"] else tl["T"]
@@ -350,6 +404,13 @@ def frame(Ly, tl, t, d):
         p = in_out(prog(t, tl["pearl"], 0.4))
         y = RH * (1 - p)
         fr.paste(Ly["pearl"], (0, round(y)))
+        pt = t - tl["pearl"] - 2.1
+        if 0 <= pt < 0.5 and Ly.get("strip"):
+            sc = 1 + 0.04 * math.sin(math.pi * pt / 0.5)
+            simg, (sx, sy) = Ly["strip"]
+            w, h = simg.size
+            big = simg.resize((round(w * sc), round(h * sc)), Image.BICUBIC)
+            fr.paste(big, (round(sx - (big.size[0] - w) / 2), round(sy - (big.size[1] - h) / 2)))
     if t >= tl["loop"]:                       # fade to plain background, then hard cut to frame 0
         fr = Image.blend(fr, Image.new("RGB", (RW, RH), BG), clamp((t - tl["loop"]) / 0.15))
     return fr

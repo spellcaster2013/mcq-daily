@@ -5874,7 +5874,13 @@
     "explanation": "Lymphoceles arise from divided recipient lymphatics around the iliac vessels. Fluid creatinine equal to serum distinguishes it from a urine leak. Aspiration alone often recurs.",
     "pearl": "Fluid creatinine = serum: lymphocele.\nFluid creatinine far above serum: urine leak.",
     "hook": "Fluid beside a kidney graft at 6 weeks. Your move?",
-    "trap": "A"
+    "trap": "A",
+    "clues": [
+      "6 weeks after surgery",
+      "leg swelling",
+      "rising creatinine"
+    ],
+    "key_clue": "Fluid creatinine equals serum creatinine"
   },
   {
     "id": "SB052-04",
