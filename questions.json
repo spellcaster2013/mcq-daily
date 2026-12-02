@@ -2769,13 +2769,14 @@
     "options": [
       "Class I haemorrhage: under 15%",
       "Class II haemorrhage: 15–30%",
-      "Class III haemorrhage: 31–40% of blood volume",
+      "Class III haemorrhage: 31–40%",
       "Class IV haemorrhage: over 40%"
     ],
     "answer": "C",
     "reason": "Tachycardia above 120, falling BP, confusion and oliguria fit class III.",
     "explanation": "Class II shows tachycardia with a preserved systolic pressure. Class III is the first stage where systolic BP falls, with confusion and urine output of about 5–15 mL/h. Class IV adds marked hypotension, lethargy and negligible urine output.",
-    "pearl": "A falling systolic BP means at least 30% of blood volume is already lost."
+    "pearl": "A falling systolic BP means at least 30% of blood volume is already lost.",
+    "hook": "HR 128. BP 92/60. Urine 10 mL/h. How much blood is gone?"
   },
   {
     "id": "SB033-02",
@@ -5863,15 +5864,16 @@
     "topic": "Kidney Transplantation",
     "stem": "A transplant recipient develops a fluid collection near the graft 6 weeks after surgery with leg swelling and rising creatinine. Fluid creatinine equals serum creatinine. What is the treatment?",
     "options": [
-      "Ureteric reimplantation",
-      "Graft nephrectomy",
-      "Antibiotics alone",
-      "Laparoscopic peritoneal fenestration (marsupialisation)"
+      "Ureteric reimplantation over a stent",
+      "Transplant nephrectomy",
+      "IV antibiotics and observation",
+      "Laparoscopic peritoneal fenestration"
     ],
     "answer": "D",
     "reason": "This is a lymphocele, which drains into the peritoneum after fenestration.",
     "explanation": "Lymphoceles arise from divided recipient lymphatics around the iliac vessels. Fluid creatinine equal to serum distinguishes it from a urine leak. Aspiration alone often recurs.",
-    "pearl": "Fluid creatinine much higher than serum means a urine leak."
+    "pearl": "Fluid creatinine much higher than serum means a urine leak.",
+    "hook": "Fluid beside a kidney graft at 6 weeks. Your move?"
   },
   {
     "id": "SB052-04",

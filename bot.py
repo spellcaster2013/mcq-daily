@@ -11,6 +11,7 @@ owner is warned privately when MCQs run low or something fails.
   python bot.py --check               validate questions.json and print the stock
 """
 import argparse
+import functools
 import datetime as dt
 import hashlib
 import json
@@ -31,6 +32,7 @@ GREEN, GREEN_BG = "#178A4C", "#E4F5EA"
 LETTERS = "ABCD"
 
 
+@functools.lru_cache(maxsize=256)
 def font(weight, size):
     return ImageFont.truetype(str(ROOT / "fonts" / f"Inter-{weight}.ttf"), size)
 
