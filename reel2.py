@@ -21,6 +21,39 @@ SAFE_BOTTOM = 1480             # caption/username overlay starts lower down
 SRC_Y = 1532
 RED = "#D92D20"
 
+THEMES = {
+    "light": dict(bg=BG, ink=INK, muted=MUTED, card=CARD, line=LINE, dim_card=CARD, dim_text=MUTED,
+                  acc=None, on_acc="#FFFFFF", hook=None, green=GREEN, green_bg=GREEN_BG, hot=RED, on_hot="#FFFFFF",
+                  clue="#FCE8C3", key="#CDEFD9", key_text=INK, pill_bg=INK, pill_text="#FFFFFF",
+                  ring_fill="#FFFFFF", block=None, block_text="#FFFFFF", answer_text=GREEN, body="#3A3A3A",
+                  strip_bg=None, strip_text="#FFFFFF", strip_line=None, glow=None),
+    # palette sampled from the reference reel the owner liked (dark navy + lime + orange)
+    "lime": dict(bg="#0E141C", ink="#FFFFFF", muted="#8A95A5", card="#19222E", line="#2A3544",
+                 dim_card="#121922", dim_text="#56616F", acc="#C3EC34", on_acc="#0E141C", hook="#C3EC34",
+                 green="#C3EC34", green_bg="#1F2A14", hot="#F96936", on_hot="#0E141C",
+                 clue="#34421A", key="#C3EC34", key_text="#0E141C", pill_bg="#19222E", pill_text="#FFFFFF",
+                 ring_fill="#19222E", block="#C3EC34", block_text="#0E141C", answer_text="#C3EC34",
+                 body="#C9D1DB", strip_bg="#19222E", strip_text="#C3EC34", strip_line="#C3EC34", glow="#C3EC34"),
+}
+TH = dict(THEMES["light"])
+_BG_IMG = [None]
+
+
+def apply_theme(name, d):
+    TH.clear(); TH.update(THEMES[name])
+    for k in ("acc", "hook", "strip_bg"):
+        if TH[k] is None:
+            TH[k] = d["accent"]
+    if TH["block"] is None:
+        TH["block"] = d.get("dark", "#2A1410")
+    img = Image.new("RGB", (RW, RH), TH["bg"])
+    if TH["glow"]:                      # soft radial glow near the top, like the reference
+        g = Image.new("L", (RW, RH), 0)
+        ImageDraw.Draw(g).ellipse((-200, -500, RW + 200, 900), fill=34)
+        g = g.filter(ImageFilter.GaussianBlur(160))
+        img.paste(Image.new("RGB", (RW, RH), TH["glow"]), (0, 0), g)
+    _BG_IMG[0] = img
+
 
 # ---------- helpers ----------
 def clamp(p): return 0.0 if p < 0 else 1.0 if p > 1 else p
@@ -45,8 +78,11 @@ def put(fr, img, x, y, alpha=1.0, mask=None):
     fr.paste(img, (round(x), round(y)), m)
 
 
-def canvas(color=BG):
-    img = Image.new("RGB", (RW, RH), color)
+def canvas(color=None):
+    if color is None and _BG_IMG[0] is not None:
+        img = _BG_IMG[0].copy()
+    else:
+        img = Image.new("RGB", (RW, RH), color or TH["bg"])
     return img, ImageDraw.Draw(img)
 
 
@@ -62,7 +98,8 @@ def source_text(q):
     return q.get("chapter", "").replace("Ch ", "Sabiston 22e  ·  Ch ", 1)
 
 
-def draw_source(dr, q, fill=MUTED):
+def draw_source(dr, q, fill=None):
+    fill = fill or TH["muted"]
     t = source_text(q)
     for sz in (30, 28, 26, 24, 22):
         f = font("SemiBold", sz)
@@ -101,7 +138,9 @@ def stem_with_marks(dr, xy, text, size, marks, spacing=1.3):
         spans.append(i); pos = i + len(ln)
     for li, ln in enumerate(lines):
         ly = y + li * step
-        for phrase, col in marks:
+        recolor = []
+        for mk in marks:
+            phrase, col = mk[0], mk[1]
             p = text.find(phrase)
             a, b = p, p + len(phrase)
             la, lb = spans[li], spans[li] + len(ln)
@@ -110,8 +149,39 @@ def stem_with_marks(dr, xy, text, size, marks, spacing=1.3):
                 xa = x0 + dr.textlength(ln[:s0 - la], font=f)
                 xb = x0 + dr.textlength(ln[:s1 - la], font=f)
                 dr.rounded_rectangle((xa - 6, ly - 2, xb + 6, ly + size + 10), 8, fill=col)
-        dr.text((x0, ly), ln, font=f, fill=INK)
+                if len(mk) > 2 and mk[2]:
+                    recolor.append((xa, ln[s0 - la:s1 - la], mk[2]))
+        dr.text((x0, ly), ln, font=f, fill=TH["ink"])
+        for xa, seg, tc in recolor:
+            dr.text((xa, ly), seg, font=f, fill=tc)
     return y + len(lines) * step
+
+
+def option_rows_t(draw, q, y, size, mode):
+    width = R - L - 140
+    for i, opt in enumerate(q["options"]):
+        correct = LETTERS[i] == q["answer"]
+        hi = mode == "reveal" and correct
+        dim = mode == "reveal" and not correct
+        th = text_block(draw, (0, 0), opt, "SemiBold", size, width, dry=True)
+        h = max(th + 44, 96)
+        draw.rounded_rectangle((L, y, R, y + h), 24, fill=TH["green_bg"] if hi else (TH["dim_card"] if dim else TH["card"]),
+                               outline=TH["green"] if hi else TH["line"], width=3 if hi else 2)
+        cy = y + h // 2
+        draw.ellipse((L + 22, cy - 28, L + 78, cy + 28),
+                     fill=TH["green"] if hi else (TH["line"] if dim else TH["acc"]))
+        lf = font("Bold", 28)
+        lw = draw.textlength(LETTERS[i], font=lf)
+        draw.text((L + 50 - lw / 2, cy - 18), LETTERS[i], font=lf, fill=TH["dim_text"] if dim else TH["on_acc"])
+        text_block(draw, (L + 104, y + (h - th) // 2 + 4), opt, "SemiBold", size, width,
+                   fill=TH["dim_text"] if dim else TH["ink"])
+        y += h + 18
+    return y
+
+
+def options_height_t(draw, q, size):
+    width = R - L - 140
+    return sum(max(text_block(draw, (0, 0), o, "SemiBold", size, width, dry=True) + 44, 96) + 18 for o in q["options"])
 
 
 # ---------- layout ----------
@@ -124,7 +194,7 @@ def layout(q, d):
         y = TOP + 80
         y = text_block(dr, (L, y), hook, "ExtraBold", hs, CW, dry=True, spacing=1.18) + 28
         y = text_block(dr, (L, y), q["stem"], "SemiBold", ss, CW, dry=True, spacing=1.3) + 40
-        if y + options_height(dr, q, os_) <= 1270:
+        if y + options_height_t(dr, q, os_) <= 1270:
             break
     return hook, hs, ss, os_
 
@@ -137,9 +207,9 @@ def build_layers(q, d):
 
     def make_base(n_clues, key_on):
         b, bd = canvas()
-        pill(bd, L, TOP, "NEET SS  ·  INI SS  ·  SURGERY", 26, "#FFFFFF", acc)
-        yy = text_block(bd, (L, TOP + 80), hook, "ExtraBold", hs, CW, fill=acc, spacing=1.18) + 28
-        marks = [(c, "#FCE8C3") for c in clues[:n_clues]] + ([(key, "#CDEFD9")] if key and key_on else [])
+        pill(bd, L, TOP, "NEET SS  ·  INI SS  ·  SURGERY", 26, TH["on_acc"], TH["acc"])
+        yy = text_block(bd, (L, TOP + 80), hook, "ExtraBold", hs, CW, fill=TH["hook"], spacing=1.18) + 28
+        marks = [(c, TH["clue"]) for c in clues[:n_clues]] + ([(key, TH["key"], TH["key_text"])] if key and key_on else [])
         yy = stem_with_marks(bd, (L, yy), q["stem"], ss, marks) + 40
         draw_source(bd, q)
         return b, yy
@@ -151,8 +221,8 @@ def build_layers(q, d):
     opt_y = y
 
     # option cards: render ask + reveal states with bot.option_rows, narrowed to x 80..940
-    ask, adr = canvas(); bot.option_rows(adr, q, opt_y, os_, "ask", d)
-    rev, rdr = canvas(); bot.option_rows(rdr, q, opt_y, os_, "reveal", d)
+    ask, adr = canvas(); option_rows_t(adr, q, opt_y, os_, "ask")
+    rev, rdr = canvas(); option_rows_t(rdr, q, opt_y, os_, "reveal")
     cards, yy = [], opt_y
     for o in q["options"]:
         th = text_block(adr, (0, 0), o, "SemiBold", os_, R - L - 140, dry=True)
@@ -165,28 +235,28 @@ def build_layers(q, d):
     c = cards[win]
     g = Image.new("L", (CW + 80, c["h"] + 80), 0)
     ImageDraw.Draw(g).rounded_rectangle((40, 40, CW + 40, c["h"] + 40), 28, fill=255)
-    glow = (Image.new("RGB", g.size, GREEN), g.filter(ImageFilter.GaussianBlur(18)), L - 40, c["y"] - 40)
+    glow = (Image.new("RGB", g.size, TH["green"]), g.filter(ImageFilter.GaussianBlur(18)), L - 40, c["y"] - 40)
 
     # header swap sprite ("ANSWER D") drawn over the chip row
-    hdr = Image.new("RGB", (CW, 76), BG)
-    pill(ImageDraw.Draw(hdr), 0, 0, f"ANSWER  {q['answer']}", 40, "#FFFFFF", GREEN, pad=(26, 14), weight="ExtraBold")
+    hdr = _BG_IMG[0].crop((L, TOP, L + CW, TOP + 76)) if _BG_IMG[0] else Image.new("RGB", (CW, 76), TH["bg"])
+    pill(ImageDraw.Draw(hdr), 0, 0, f"ANSWER  {q['answer']}", 40, TH["on_acc"], TH["green"], pad=(26, 14), weight="ExtraBold")
 
     # reason line under the cards
-    rimg = Image.new("RGB", (CW, 300), BG)
-    rh = text_block(ImageDraw.Draw(rimg), (0, 0), q["reason"], "SemiBold", 40, CW, fill=INK, spacing=1.28)
+    rimg = Image.new("RGB", (CW, 300), TH["bg"])
+    rh = text_block(ImageDraw.Draw(rimg), (0, 0), q["reason"], "SemiBold", 40, CW, fill=TH["ink"], spacing=1.28)
     reason = (rimg.crop((0, 0, CW, rh + 6)), yy + 6)
 
     # prompt row: "Hold screen to pause" pill (left) + timer ring (right)
     prompts = []
     for txt in ("Hold screen to pause", "Your answer?"):
-        pimg = Image.new("RGB", (660, 110), BG)
-        pill(ImageDraw.Draw(pimg), 0, 18, txt, 40, "#FFFFFF", INK, pad=(30, 18))
+        pimg = Image.new("RGB", (660, 110), TH["bg"])
+        pill(ImageDraw.Draw(pimg), 0, 18, txt, 40, TH["pill_text"], TH["pill_bg"], pad=(30, 18))
         prompts.append(pimg)
     prompt = (prompts, L, 1330)
 
     left2 = sorted([LETTERS[win], LETTERS[_last_wrong(q)]])
-    nimg = Image.new("RGB", (860, 120), BG)
-    pill(ImageDraw.Draw(nimg), 0, 14, f"{left2[0]} or {left2[1]}. Locked in?", 46, "#FFFFFF", d["accent"], pad=(32, 18), weight="ExtraBold")
+    nimg = Image.new("RGB", (860, 120), TH["bg"])
+    pill(ImageDraw.Draw(nimg), 0, 14, f"{left2[0]} or {left2[1]}. Locked in?", 46, TH["on_hot"], TH["hot"], pad=(32, 18), weight="ExtraBold")
     note = (nimg, L, 1325)
 
     return dict(bases=bases, base_key=base_key, n_clues=len(clues), note=note, base=base, cards=cards, win=win, glow=glow, hdr=hdr, reason=reason, prompt=prompt,
@@ -200,7 +270,7 @@ STRIP_BOX = [None]
 def pearl_panel(q, d):
     acc = d["accent"]
     img, dr = canvas()
-    pill(dr, L, TOP, "HIGH-YIELD  \u00b7  SAVE THIS", 28, "#FFFFFF", acc)
+    pill(dr, L, TOP, "HIGH-YIELD  ·  SAVE THIS", 28, TH["on_acc"], TH["acc"])
     # take-home block: pearl in white on the brand's dark colour, so it is the first thing seen
     y = TOP + 100
     pad = 40
@@ -209,26 +279,26 @@ def pearl_panel(q, d):
         th = text_block(dr, (0, 0), q["pearl"], "ExtraBold", sz, inner, dry=True, spacing=1.22)
         if th <= 400:
             break
-    dr.rounded_rectangle((L, y, R, y + th + 2 * pad - 10), 28, fill=d.get("dark", "#2A1410"))
-    text_block(dr, (L + pad, y + pad - 4), q["pearl"], "ExtraBold", sz, inner, fill="#FFFFFF", spacing=1.22)
+    dr.rounded_rectangle((L, y, R, y + th + 2 * pad - 10), 28, fill=TH["block"])
+    text_block(dr, (L + pad, y + pad - 4), q["pearl"], "ExtraBold", sz, inner, fill=TH["block_text"], spacing=1.22)
     y += th + 2 * pad - 10 + 44
     a = q["answer"]
-    y = text_block(dr, (L, y), f"Answer {a}: {q['options'][LETTERS.index(a)]}", "Bold", 44, CW, fill=GREEN, spacing=1.22) + 24
+    y = text_block(dr, (L, y), f"Answer {a}: {q['options'][LETTERS.index(a)]}", "Bold", 44, CW, fill=TH["answer_text"], spacing=1.22) + 24
     expl = q.get("explanation") or q["reason"]
     for esz in (40, 38, 36, 34, 32, 30):
         if y + text_block(dr, (0, 0), expl, "Regular", esz, CW, dry=True, spacing=1.36) <= 1250:
             break
-    y = text_block(dr, (L, y), expl, "Regular", esz, CW, fill="#3A3A3A", spacing=1.36)
+    y = text_block(dr, (L, y), expl, "Regular", esz, CW, fill=TH["body"], spacing=1.36)
     # follow strip sits right under the content (no empty gap), never below the safe zone
     fy = min(max(y + 50, 1000), 1340)
     f = font("Bold", 40)
     t = "Follow @scalpelxlab"
-    dr.rounded_rectangle((L, fy, R, fy + 100), 50, fill=acc)
+    dr.rounded_rectangle((L, fy, R, fy + 100), 50, fill=TH["strip_bg"], outline=TH["strip_line"], width=3 if TH["strip_line"] else 0)
     STRIP_BOX[0] = (L - 10, fy - 10, R + 10, fy + 110)
-    dr.text(((RW - dr.textlength(t, font=f)) / 2, fy + 25), t, font=f, fill="#FFFFFF")
+    dr.text(((RW - dr.textlength(t, font=f)) / 2, fy + 25), t, font=f, fill=TH["strip_text"])
     sub = "2 surgery MCQs daily  \u00b7  Save for revision"
     f2 = font("SemiBold", 30)
-    dr.text(((RW - dr.textlength(sub, font=f2)) / 2, fy + 122), sub, font=f2, fill=MUTED)
+    dr.text(((RW - dr.textlength(sub, font=f2)) / 2, fy + 122), sub, font=f2, fill=TH["muted"])
     draw_source(dr, q)
     return img
 
@@ -237,13 +307,13 @@ def ring(left, total, d, scale=1.0):
     """Timer ring sprite, 2x supersampled."""
     S, r = 2, 80
     size = 2 * (r + 16)
-    im = Image.new("RGB", (size * S, size * S), BG)
+    im = Image.new("RGB", (size * S, size * S), TH["bg"])
     dr = ImageDraw.Draw(im)
     c = size * S / 2
     rr = r * S * scale
     urgent = left <= 3
-    col = RED if urgent else ACC_HOLDER[0]
-    dr.ellipse((c - rr, c - rr, c + rr, c + rr), fill="#FFFFFF", outline=LINE, width=9 * S)
+    col = TH["hot"] if urgent else TH["acc"]
+    dr.ellipse((c - rr, c - rr, c + rr, c + rr), fill=TH["ring_fill"], outline=TH["line"], width=9 * S)
     frac = clamp(left / total)
     if frac > 0:
         dr.arc((c - rr, c - rr, c + rr, c + rr), -90, -90 + 360 * frac, fill=col, width=12 * S)
@@ -251,7 +321,7 @@ def ring(left, total, d, scale=1.0):
         return im.resize((size, size), Image.LANCZOS)
     n = str(max(1, math.ceil(left)))
     f = font("ExtraBold", int(78 * S * scale))
-    dr.text((c - dr.textlength(n, font=f) / 2, c - 52 * S * scale), n, font=f, fill=RED if urgent else INK)
+    dr.text((c - dr.textlength(n, font=f) / 2, c - 52 * S * scale), n, font=f, fill=TH["hot"] if urgent else TH["ink"])
     return im.resize((size, size), Image.LANCZOS)
 
 
@@ -273,7 +343,8 @@ def _last_wrong(q):
 
 
 REVEAL_MODE = ["fifty"]
-MUSIC = [False]          # True: generated music bed (music.py) instead of plain sound effects   # "fifty": 2 wrong out, pause, last wrong out | "slow": one by one
+MUSIC = [False]
+THEME = ["lime"]          # "lime" (dark navy + lime, from the reference reel) or "light"          # True: generated music bed (music.py) instead of plain sound effects   # "fifty": 2 wrong out, pause, last wrong out | "slow": one by one
 
 
 def timeline(q):
@@ -357,9 +428,8 @@ def frame(Ly, tl, t, d):
         if cur is not None:
             c = cards[cur]
             ImageDraw.Draw(fr).rounded_rectangle((L - 8, c["y"] - 8, R + 8, c["y"] + c["h"] + 8), 30,
-                                                 outline=d["accent"], width=7)
+                                                 outline=TH["hot"], width=7)
 
-    # header swap
     # bounce outline between the last two options
     if tl["bounce"] and 0 <= rev_t < tl["correct"] + 0.05:
         cur = None
@@ -369,7 +439,7 @@ def frame(Ly, tl, t, d):
         if cur is not None:
             c = cards[cur]
             ImageDraw.Draw(fr).rounded_rectangle((L - 8, c["y"] - 8, R + 8, c["y"] + c["h"] + 8), 30,
-                                                 outline=d["accent"], width=7)
+                                                 outline=TH["hot"], width=7)
 
     if rev_t >= tl["correct"]:
         put(fr, Ly["hdr"], L, TOP, out_cubic(prog(rev_t, tl["correct"], 0.25)))
@@ -415,7 +485,7 @@ def frame(Ly, tl, t, d):
             big = simg.resize((round(w * sc), round(h * sc)), Image.BICUBIC)
             fr.paste(big, (round(sx - (big.size[0] - w) / 2), round(sy - (big.size[1] - h) / 2)))
     if t >= tl["loop"]:                       # fade to plain background, then hard cut to frame 0
-        fr = Image.blend(fr, Image.new("RGB", (RW, RH), BG), clamp((t - tl["loop"]) / 0.15))
+        fr = Image.blend(fr, _BG_IMG[0] or Image.new("RGB", (RW, RH), TH["bg"]), clamp((t - tl["loop"]) / 0.15))
     return fr
 
 
@@ -493,6 +563,7 @@ def soundtrack(path, tl):
 # ---------- build ----------
 def build(q, d, out):
     ACC_HOLDER[0] = d["accent"]
+    apply_theme(THEME[0], d)
     saved_w, bot.W = bot.W, R + L          # option cards span x 80..940
     try:
         return _build(q, d, out)
