@@ -201,13 +201,17 @@ def pearl_panel(q, d):
     acc = d["accent"]
     img, dr = canvas()
     pill(dr, L, TOP, "HIGH-YIELD  \u00b7  SAVE THIS", 28, "#FFFFFF", acc)
-    y = TOP + 110
-    for sz in (68, 62, 58, 54, 50, 46):
-        if text_block(dr, (0, 0), q["pearl"], "ExtraBold", sz, CW, dry=True, spacing=1.2) <= 380:
+    # take-home block: pearl in white on the brand's dark colour, so it is the first thing seen
+    y = TOP + 100
+    pad = 40
+    inner = CW - 2 * pad
+    for sz in (64, 60, 56, 52, 48, 44):
+        th = text_block(dr, (0, 0), q["pearl"], "ExtraBold", sz, inner, dry=True, spacing=1.22)
+        if th <= 400:
             break
-    y = text_block(dr, (L, y), q["pearl"], "ExtraBold", sz, CW, fill=INK, spacing=1.2) + 36
-    dr.rounded_rectangle((L, y, L + 120, y + 8), 4, fill=acc)
-    y += 44
+    dr.rounded_rectangle((L, y, R, y + th + 2 * pad - 10), 28, fill=d.get("dark", "#2A1410"))
+    text_block(dr, (L + pad, y + pad - 4), q["pearl"], "ExtraBold", sz, inner, fill="#FFFFFF", spacing=1.22)
+    y += th + 2 * pad - 10 + 44
     a = q["answer"]
     y = text_block(dr, (L, y), f"Answer {a}: {q['options'][LETTERS.index(a)]}", "Bold", 44, CW, fill=GREEN, spacing=1.22) + 24
     expl = q.get("explanation") or q["reason"]
