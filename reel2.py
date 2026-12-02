@@ -506,7 +506,7 @@ def _build(q, d, out):
     wav = out.with_suffix(".wav")
     if MUSIC[0]:
         import music
-        music.write(wav, tl)
+        (music.write_chill if MUSIC[0] == "chill" else music.write)(wav, tl)
     else:
         soundtrack(wav, tl)
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",

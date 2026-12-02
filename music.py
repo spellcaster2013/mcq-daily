@@ -236,3 +236,132 @@ def write(path, tl):
     with wave.open(str(path), "w") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
         w.writeframes((out * 32000).astype(np.int16).tobytes())
+
+
+# ---------------------------------------------------------------------------
+# Chill lo-fi version: slow, warm, no ticking clock, no risers or crashes.
+# ---------------------------------------------------------------------------
+CHILL_BPM = 78
+LOFI = [  # Fmaj7  Em7  Dm7  Cmaj7  (electric piano voicing, bass root)
+    (["A3", "C4", "E4", "G4"], "F2"), (["G3", "B3", "D4", "E4"], "E2"),
+    (["F3", "A3", "C4", "E4"], "D2"), (["E3", "G3", "B3", "D4"], "C2")]
+
+
+def epiano(notes, dur, vol=1.0):
+    """Soft Rhodes-like chord: sine + octave + short bell partial, gentle tremolo."""
+    t = tvec(dur)
+    out = np.zeros_like(t)
+    for n in notes:
+        f = hz(n)
+        body = np.sin(2 * np.pi * f * t) + 0.22 * np.sin(4 * np.pi * f * t)
+        bell = 0.12 * np.sin(2 * np.pi * f * 7.02 * t) * np.exp(-t / 0.08)
+        out += (body * np.exp(-t / 1.6) + bell) * np.minimum(1, t / 0.008)
+    trem = 1 - 0.12 * (0.5 + 0.5 * np.sin(2 * np.pi * 4.2 * t))
+    fade = np.minimum(1, (dur - t) / 0.15).clip(0, 1)
+    return vol * out * trem * fade / len(notes)
+
+
+def soft_kick(vol=1.0):
+    t = tvec(0.3)
+    f = 48 + 50 * np.exp(-t / 0.03)
+    return vol * lowpass(np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.11), 500)
+
+
+def soft_snare(vol=1.0):
+    n = lowpass(highpass(noise(0.25), 900), 5000) * env_ad(0.25, 0.002, 0.07)
+    body = np.sin(2 * np.pi * 210 * tvec(0.25)) * env_ad(0.25, 0.001, 0.035)
+    return vol * (0.6 * n + 0.35 * body)
+
+
+def soft_hat(vol=1.0):
+    return vol * lowpass(highpass(noise(0.06), 6000), 9000) * env_ad(0.06, 0.001, 0.015)
+
+
+def sub(note, dur, vol=1.0):
+    f = hz(note)
+    t = tvec(dur)
+    return vol * (np.sin(2 * np.pi * f * t) + 0.15 * np.sin(4 * np.pi * f * t)) * env_ad(dur, 0.01, dur * 0.8)
+
+
+def bell(note, vol=1.0):
+    f = hz(note)
+    t = tvec(1.6)
+    return vol * (np.sin(2 * np.pi * f * t) + 0.2 * np.sin(2 * np.pi * f * 3.01 * t) * np.exp(-t / 0.2)) * env_ad(1.6, 0.003, 0.6)
+
+
+def marimba(note, vol=1.0):
+    f = hz(note)
+    t = tvec(0.5)
+    return vol * (np.sin(2 * np.pi * f * t) + 0.3 * np.sin(2 * np.pi * f * 4 * t) * np.exp(-t / 0.03)) * env_ad(0.5, 0.002, 0.12)
+
+
+def crackle(dur, vol=1.0):
+    n = int(dur * SR)
+    out = lowpass(RNG.normal(0, 0.02, n), 3000)
+    clicks = RNG.random(n) < 6 / SR                 # ~6 clicks a second
+    out[clicks] += RNG.uniform(-0.5, 0.5, clicks.sum())
+    return vol * lowpass(out, 6000)
+
+
+def arrange_chill(tl, n_opts=4):
+    total = tl["total"]
+    beat = 60 / CHILL_BPM
+    bar = 4 * beat
+    m = Mix(total)
+    answer = tl["rev"] + tl["correct"]
+    hold0, hold1 = tl["rev"], answer
+    m.add(0, crackle(total), 0.22)
+
+    # chords + bass run through the whole reel
+    t, i = 0.0, 0
+    while t < total - 0.05:
+        chord, root = LOFI[i % 4]
+        d = min(bar, total - t) + 0.2
+        m.add(t, epiano(chord, d), 0.42)
+        m.add(t + 2 * beat + beat * 0.5, epiano(chord[1:], d - 2.5 * beat), 0.16)   # gentle re-strike
+        m.add(t, sub(root, min(bar, total - t)), 0.18)
+        t += bar; i += 1
+
+    # lazy, swung drums from when the timer starts; out during the 50:50 hold
+    t = tl["timer"]
+    k = 0
+    while t < total - 0.05:
+        drums_on = not (hold0 - 0.1 <= t < hold1)
+        if drums_on:
+            pos = k % 8                       # 8 eighth-notes per bar
+            swing = 0.07 * beat if pos % 2 else 0.0
+            if pos in (0, 5):
+                m.add(t, soft_kick(0.55))
+            if pos in (2, 6):
+                m.add(t, soft_snare(0.22))
+            m.add(t + swing, soft_hat(0.07 if pos % 2 else 0.1))
+        t += beat / 2; k += 1
+
+    # option entry: soft marimba notes (pentatonic)
+    for j in range(n_opts):
+        m.add(tl["opts"] + 0.2 * j, marimba(["C5", "D5", "E5", "G5"][j], 0.2))
+    # eliminations: soft low marimba instead of thunks
+    for e in tl["elim"].values():
+        m.add(tl["rev"] + e, marimba("G3", 0.25))
+    # answer: warm bell arpeggio, no crash
+    for j, n in enumerate(("C5", "E5", "G5", "B5")):
+        m.add(answer + 0.08 * j, bell(n, 0.22))
+    # pearl panel: a tiny bell motif
+    for j, n in enumerate(("E5", "G5", "C6")):
+        m.add(tl["pearl"] + 0.3 + 0.25 * j, bell(n, 0.12))
+
+    out = lowpass(m.buf[: int(total * SR)], 7000)
+    n = len(out)
+    fade = np.ones(n)
+    fi, fo = int(0.4 * SR), int(0.4 * SR)
+    fade[:fi] = np.linspace(0.3, 1, fi); fade[-fo:] = np.linspace(1, 0, fo)
+    out = out * fade
+    out = np.tanh(1.1 * out / (np.max(np.abs(out)) + 1e-9)) / np.tanh(1.1) * 0.85
+    return out
+
+
+def write_chill(path, tl):
+    out = arrange_chill(tl)
+    with wave.open(str(path), "w") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
+        w.writeframes((out * 32000).astype(np.int16).tobytes())
