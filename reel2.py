@@ -176,11 +176,11 @@ def build_layers(q, d):
     rh = text_block(ImageDraw.Draw(rimg), (0, 0), q["reason"], "SemiBold", 40, CW, fill=INK, spacing=1.28)
     reason = (rimg.crop((0, 0, CW, rh + 6)), yy + 6)
 
-    # prompt row: "Comment A, B, C or D" pill (left) + timer ring (right)
+    # prompt row: "Hold screen to pause" pill (left) + timer ring (right)
     prompts = []
-    for i, txt in enumerate(("Comment A, B, C or D", "Hold screen to pause", "Know it? Comment now", "Lock it in")):
+    for txt in ("Hold screen to pause", "Your answer?"):
         pimg = Image.new("RGB", (660, 110), BG)
-        pill(ImageDraw.Draw(pimg), 0, 18, txt, 40, "#FFFFFF", RED if i == 3 else INK, pad=(30, 18))
+        pill(ImageDraw.Draw(pimg), 0, 18, txt, 40, "#FFFFFF", INK, pad=(30, 18))
         prompts.append(pimg)
     prompt = (prompts, L, 1330)
 
@@ -386,9 +386,7 @@ def frame(Ly, tl, t, d):
         pout = out_cubic(prog(t, tl["rev"], 0.25))
         a = pin * (1 - pout)
         pimgs, px, py = Ly["prompt"]
-        k = min(2, int((t - tl["timer"]) // 5)) if t >= tl["timer"] else 0
-        if tl["rev"] - t <= 3:
-            k = len(pimgs) - 1
+        k = 1 if tl["rev"] - t <= 3 else 0
         put(fr, pimgs[k], px, py + 24 * (1 - pin), a)
         left = tl["rev"] - t if t >= tl["timer"] else tl["T"]
         sc = 1.0
