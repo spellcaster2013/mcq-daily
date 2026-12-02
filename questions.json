@@ -2055,7 +2055,14 @@
     "answer": "C",
     "reason": "Intervention under general anaesthesia = IIIb.",
     "explanation": "Grade I needs no specific treatment beyond simple measures. Grade II needs drugs, transfusion or parenteral nutrition. Grade III needs surgical, endoscopic or radiological intervention: IIIa without and IIIb with general anaesthesia. Grade IV is life-threatening with organ failure needing ICU. Grade V is death.",
-    "pearl": "The suffix 'd' marks a complication that persists at discharge."
+    "pearl": "The suffix 'd' marks a complication that persists at discharge.",
+    "hook": "Back to theatre under GA. Which Clavien-Dindo grade?",
+    "clues": [
+      "needs reoperation"
+    ],
+    "key_clue": "under general anaesthesia",
+    "trap": "B",
+    "takehome": "Grade III = needs an intervention.\nIIIa without GA. IIIb under GA."
   },
   {
     "id": "SB026-02",
@@ -2091,7 +2098,14 @@
     "answer": "B",
     "reason": "Single-organ dysfunction needing ICU = IVa.",
     "explanation": "Grade IV covers life-threatening complications needing intensive care: IVa is single-organ dysfunction, including dialysis, and IVb is multi-organ dysfunction. Brain haemorrhage and ischaemic stroke count as grade IV, but TIA does not.",
-    "pearl": "Grade V is death of the patient."
+    "pearl": "Grade V is death of the patient.",
+    "hook": "Dialysis in the ICU after surgery. Which grade?",
+    "clues": [
+      "acute kidney injury"
+    ],
+    "key_clue": "requiring dialysis in ICU",
+    "trap": "C",
+    "takehome": "Grade IV = ICU care.\nIVa: one organ fails. IVb: multi-organ failure."
   },
   {
     "id": "SB026-04",
@@ -2127,7 +2141,14 @@
     "answer": "D",
     "reason": "Failure to rescue = mortality among patients with a major complication.",
     "explanation": "Hospitals with high and low mortality often have similar complication rates. The difference lies mainly in failure to rescue: how well complications are recognised and managed. Staffing, ICU access and escalation pathways drive it.",
-    "pearl": "Early warning scores and rapid response teams target failure to rescue."
+    "pearl": "Early warning scores and rapid response teams target failure to rescue.",
+    "hook": "Failure to rescue. What does it actually measure?",
+    "clues": [
+      "surgical quality research"
+    ],
+    "key_clue": "failure to rescue",
+    "trap": "A",
+    "takehome": "Failure to rescue = death after a major complication.\nIt explains much of the mortality gap between hospitals."
   },
   {
     "id": "SB026-06",
@@ -2163,7 +2184,14 @@
     "answer": "B",
     "reason": "Pink serous fluid from the wound signals fascial separation.",
     "explanation": "Dehiscence usually occurs between days 5 and 8. A sudden gush of serosanguinous fluid often comes before evisceration. Risk factors include technical closure errors, infection, raised intra-abdominal pressure, malnutrition, steroids and emergency surgery.",
-    "pearl": "Cover eviscerated bowel with moist sterile packs and return to theatre."
+    "pearl": "Cover eviscerated bowel with moist sterile packs and return to theatre.",
+    "hook": "Day 5 after laparotomy. The dressing turns pink.",
+    "clues": [
+      "after laparotomy"
+    ],
+    "key_clue": "impending fascial dehiscence",
+    "trap": "C",
+    "takehome": "Salmon-pink serous discharge after laparotomy = fascial dehiscence until proven otherwise."
   },
   {
     "id": "SB026-08",

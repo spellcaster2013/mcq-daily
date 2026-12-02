@@ -299,12 +299,13 @@ def pearl_panel(q, d):
     y = TOP + 100
     pad = 40
     inner = CW - 2 * pad
+    take = q.get("takehome") or q["pearl"]
     for sz in (64, 60, 56, 52, 48, 44):
         th = text_block(dr, (0, 0), q["pearl"], "ExtraBold", sz, inner, dry=True, spacing=1.22)
         if th <= 400:
             break
     dr.rounded_rectangle((L, y, R, y + th + 2 * pad - 10), 28, fill=TH["block"])
-    text_block(dr, (L + pad, y + pad - 4), q["pearl"], "ExtraBold", sz, inner, fill=TH["block_text"], spacing=1.22)
+    text_block(dr, (L + pad, y + pad - 4), take, "ExtraBold", sz, inner, fill=TH["block_text"], spacing=1.22)
     y += th + 2 * pad - 10 + 44
     a = q["answer"]
     y = text_block(dr, (L, y), f"Answer {a}: {q['options'][LETTERS.index(a)]}", "Bold", 44, CW, fill=TH["answer_text"], spacing=1.22) + 24
