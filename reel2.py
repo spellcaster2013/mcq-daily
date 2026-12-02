@@ -140,7 +140,11 @@ def build_layers(q, d):
     pill(pd, 0, 18, "Comment A, B, C or D", 38, "#FFFFFF", INK, pad=(30, 18))
     prompt = (pimg, L, 1330)
 
-    return dict(base=base, cards=cards, win=win, glow=glow, hdr=hdr, reason=reason, prompt=prompt,
+    nimg = Image.new("RGB", (900, 110), BG)
+    pill(ImageDraw.Draw(nimg), 0, 18, "Two left. Still sure?", 38, "#FFFFFF", d["accent"], pad=(30, 18))
+    note = (nimg, L, 1330)
+
+    return dict(note=note, base=base, cards=cards, win=win, glow=glow, hdr=hdr, reason=reason, prompt=prompt,
                 end=yy, frame0=None, pearl=pearl_panel(q, d))
 
 
@@ -198,15 +202,28 @@ ACC_HOLDER = ["#B4432F"]
 
 
 # ---------- timeline ----------
+REVEAL_MODE = ["fifty"]   # "fifty": 2 wrong out, pause, last wrong out | "slow": one by one
+
+
 def timeline(q):
     T = timer_secs(q)
     t_opts = 0.9                       # options start
     t_timer = t_opts + 4 * 0.2 + 0.3   # timer starts once D is in
     t_rev = t_timer + T
-    t_pearl = t_rev + 3.2
+    win = LETTERS.index(q["answer"])
+    wrong = [i for i in range(4) if i != win]
+    random.Random(q["id"]).shuffle(wrong)          # deterministic order per question
+    if REVEAL_MODE[0] == "fifty":
+        elim = {wrong[0]: 0.15, wrong[1]: 0.25, wrong[2]: 2.15}
+        correct, note = 2.75, ("Two left. Still sure?", 0.45, 2.0)
+    else:
+        elim = {wrong[0]: 0.3, wrong[1]: 1.3, wrong[2]: 2.3}
+        correct, note = 3.1, None
+    t_pearl = t_rev + correct + 2.6
     t_loop = t_pearl + 4.2
     total = t_loop + 0.4
-    return dict(T=T, opts=t_opts, timer=t_timer, rev=t_rev, pearl=t_pearl, loop=t_loop, total=total)
+    return dict(T=T, opts=t_opts, timer=t_timer, rev=t_rev, pearl=t_pearl, loop=t_loop, total=total,
+                elim=elim, correct=correct, note=note)
 
 
 def frame(Ly, tl, t, d):
@@ -224,13 +241,13 @@ def frame(Ly, tl, t, d):
             put(fr, c["ask"], x0, y0, p)
             continue
         if i == win:
-            pc = out_cubic(prog(rev_t, 0.85, 0.22))
+            pc = out_cubic(prog(rev_t, tl["correct"], 0.22))
             if pc > 0:
                 gimg, gmask, gx, gy = Ly["glow"]
                 put(fr, gimg, gx, gy, 0.35 * pc, gmask)
             put(fr, c["ask"], x0, y0)
             if pc > 0:
-                bump = 1 + 0.04 * math.sin(math.pi * prog(rev_t, 0.85, 0.35))
+                bump = 1 + 0.04 * math.sin(math.pi * prog(rev_t, tl["correct"], 0.35))
                 img = c["rev"]
                 if bump > 1.001:
                     w, h = img.size
@@ -238,14 +255,19 @@ def frame(Ly, tl, t, d):
                     x0 -= (img.size[0] - w) / 2; y0 -= (img.size[1] - h) / 2
                 put(fr, img, x0, y0, pc)
         else:
-            k = sorted(j for j in range(4) if j != win).index(i)
-            pd = out_cubic(prog(rev_t, 0.2 + 0.22 * k, 0.28))
+            pd = out_cubic(prog(rev_t, tl["elim"][i], 0.4))
             put(fr, c["ask"], x0, y0)
             put(fr, c["rev"], x0, y0, pd)
 
     # header swap
-    if rev_t >= 0.85:
-        put(fr, Ly["hdr"], L, TOP + 0 * (1 - out_cubic(prog(rev_t, 0.85, 0.25))), out_cubic(prog(rev_t, 0.85, 0.25)))
+    if rev_t >= tl["correct"]:
+        put(fr, Ly["hdr"], L, TOP, out_cubic(prog(rev_t, tl["correct"], 0.25)))
+    if tl["note"] and Ly.get("note"):
+        _, n0, n1 = tl["note"]
+        if n0 <= rev_t < n1 + 0.3:
+            a = out_cubic(prog(rev_t, n0, 0.3)) * (1 - out_cubic(prog(rev_t, n1, 0.3)))
+            nimg, nx, ny = Ly["note"]
+            put(fr, nimg, nx, ny + 20 * (1 - out_cubic(prog(rev_t, n0, 0.3))), a)
 
     # prompt + timer during the countdown
     if tl["timer"] - 0.3 <= t < tl["rev"] + 0.3:
@@ -263,9 +285,9 @@ def frame(Ly, tl, t, d):
         put(fr, rg, R - rg.size[0], 1330 + 55 - rg.size[1] / 2, a)
 
     # reason line
-    if rev_t >= 1.2:
+    if rev_t >= tl["correct"] + 0.4:
         rimg, ry = Ly["reason"]
-        pr = out_cubic(prog(rev_t, 1.2, 0.35))
+        pr = out_cubic(prog(rev_t, tl["correct"] + 0.4, 0.35))
         put(fr, rimg, L, ry + 24 * (1 - pr), pr)
 
     # pearl panel slides up, then the reel fades back to frame 0 for the loop
@@ -314,12 +336,12 @@ def soundtrack(path, tl):
     # heartbeat bed
     t = 0.0
     while t < tl["total"] - 0.3:
-        quiet = tl["rev"] - 0.2 <= t < tl["rev"] + 1.0
+        quiet = tl["rev"] + tl["correct"] - 0.2 <= t < tl["rev"] + tl["correct"] + 1.0
         if not quiet:
-            v = 0.10 if t < tl["rev"] else 0.06
+            v = 0.10 if t < tl["rev"] + tl["correct"] else 0.06
             tone(buf, t, 0, 0.35, v, 0.09, ((1, 1), (2, .3)), glide=(140, 55))
             tone(buf, t + 0.18, 0, 0.3, v * 0.6, 0.08, ((1, 1), (2, .3)), glide=(140, 55))
-        t += 0.5 if tl["rev"] - 3 <= t < tl["rev"] else 1.0
+        t += 0.5 if tl["rev"] - 3 <= t < tl["rev"] + tl["correct"] else 1.0
     # option entry plucks
     for i in range(4):
         tone(buf, tl["opts"] + 0.2 * i, 784 * (1.12 ** i), 0.15, 0.08, 0.05, ((1, 1), (2, .2)))
@@ -330,11 +352,13 @@ def soundtrack(path, tl):
         tone(buf, tt, 2000 if last else (1600 if k % 2 == 0 else 1400), 0.08, 0.22 if last else 0.15,
              0.02 if last else 0.014, ((1, 1), (2.7, .35)))
     # riser into the reveal
-    a = tl["rev"] - 0.9
+    a = tl["rev"] + tl["correct"] - 0.9
     noise(buf, a, 0.85, 0.05, 400, 6000, lambda p: p * p)
     tone(buf, a, 0, 0.85, 0.05, 9, glide=(330, 1320))
     # correct chime (when the right card turns green)
-    c = tl["rev"] + 0.85
+    for i, e in tl["elim"].items():
+        tone(buf, tl["rev"] + e, 0, 0.3, 0.16, 0.07, ((1, 1), (2, .4)), glide=(260, 120))
+    c = tl["rev"] + tl["correct"]
     for j, f in enumerate((1046.5, 1318.5, 1568.0)):
         tone(buf, c + 0.06 * j, f, 1.0, 0.15, 0.35, ((1, 1), (2, .25), (3, .08)))
     tone(buf, c, 523.25, 1.0, 0.10, 0.35)
