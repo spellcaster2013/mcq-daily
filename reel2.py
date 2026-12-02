@@ -301,7 +301,7 @@ def pearl_panel(q, d):
     inner = CW - 2 * pad
     take = q.get("takehome") or q["pearl"]
     for sz in (64, 60, 56, 52, 48, 44):
-        th = text_block(dr, (0, 0), q["pearl"], "ExtraBold", sz, inner, dry=True, spacing=1.22)
+        th = text_block(dr, (0, 0), take, "ExtraBold", sz, inner, dry=True, spacing=1.22)
         if th <= 400:
             break
     dr.rounded_rectangle((L, y, R, y + th + 2 * pad - 10), 28, fill=TH["block"])
