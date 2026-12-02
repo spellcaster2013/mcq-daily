@@ -268,7 +268,8 @@ def _last_wrong(q):
     return _wrong_order(q)[-1]
 
 
-REVEAL_MODE = ["fifty"]   # "fifty": 2 wrong out, pause, last wrong out | "slow": one by one
+REVEAL_MODE = ["fifty"]
+MUSIC = [False]          # True: generated music bed (music.py) instead of plain sound effects   # "fifty": 2 wrong out, pause, last wrong out | "slow": one by one
 
 
 def timeline(q):
@@ -503,7 +504,11 @@ def _build(q, d, out):
     Ly = build_layers(q, d)
     Ly["frame0"] = frame(Ly, tl, 0.0, d)
     wav = out.with_suffix(".wav")
-    soundtrack(wav, tl)
+    if MUSIC[0]:
+        import music
+        music.write(wav, tl)
+    else:
+        soundtrack(wav, tl)
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                            "-s", f"{RW}x{RH}", "-r", str(FPS), "-i", "-", "-i", str(wav),
                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
