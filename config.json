@@ -34,7 +34,8 @@
       "no_cta": true,
       "answers_ig": true,
       "per_run": 2,
-      "gap_seconds": 5
+      "gap_seconds": 5,
+      "share_reels": true
     },
     "medicine": {
       "kind": "telegram",

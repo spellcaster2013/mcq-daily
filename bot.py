@@ -444,6 +444,36 @@ def ig_permalink(ig_token, cfg, state, number):
     return None
 
 
+def share_reels(token, chat_id, cfg, qs, state, ig_token=""):
+    """Link earlier Instagram reels in the Telegram channel, one line + link each.
+    Reels newer than 2 h are held back, so the 10:00 post carries the previous evening's
+    reel and the 19:00 post carries that morning's reel."""
+    now = dt.datetime.now(dt.timezone.utc)
+    byid = {x["id"]: x for x in qs}
+    picked = []
+    for r in state.get("reels", []):
+        age = (now - dt.datetime.fromisoformat(r["at"])).total_seconds() / 3600
+        if r.get("shared") or not 2 <= age <= 48:
+            continue
+        link = state.get("ig_links", {}).get(str(r["number"]))
+        if not link and ig_token and r.get("media"):
+            try:
+                link = ig_call(cfg, "GET", r["media"], fields="permalink", access_token=ig_token).get("permalink")
+            except Exception as e:
+                print("reel link lookup failed:", e)
+        if link:
+            q = byid.get(r["qid"], {})
+            picked.append((r, f"▶️ {q.get('hook') or q.get('topic') or 'New reel'}\n{link}"))
+    picked = picked[-2:]
+    if not picked or not chat_id:
+        return
+    tg("sendMessage", token, {"chat_id": chat_id, "text": "\n\n".join(p[1] for p in picked)})
+    for r, _ in picked:
+        r["shared"] = True
+    save_state(state)
+    print("telegram: linked reel " + ", ".join(f"#{r['number']:03d}" for r, _ in picked))
+
+
 def answer_instagram(token, chat_id, cfg, qs, state, before, failed, ig_token=""):
     """Post the answer to each earlier Instagram question into the Telegram channel."""
     d = cfg["destinations"]["instagram"]  # Instagram colours, so it is not mistaken for the daily Telegram MCQ
@@ -854,6 +884,9 @@ def main():
                     if is_reel:
                         media_id, poll_on = post_reel(ig_token, q, d, cfg, number), False
                         state.setdefault("ig_answered", []).append(q["id"])   # reel shows the answer itself
+                        state.setdefault("reels", []).append(
+                            {"number": number, "qid": q["id"], "media": media_id,
+                             "at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")})
                     else:
                         media_id, poll_on = post_instagram(ig_token, q, d, cfg, number, paths)
                     try:  # grab the post link right away, so the Telegram answer can point to it
@@ -878,6 +911,11 @@ def main():
             except Exception as e:
                 failed.append(f"{d['channel_name']}: {e}")
                 break
+        if d["kind"] == "telegram" and d.get("share_reels") and not args.preview and tg_token:
+            try:
+                share_reels(tg_token, os.environ.get(d["chat_id_env"], ""), cfg, qs, state, ig_token)
+            except Exception as e:
+                failed.append(f"{d['channel_name']}: reel link not sent: {e}")
         left = stock(qs, state, k, d)
         days = len(left) // d["posts_per_day"]
         if left and days <= cfg["low_stock_days"] and state.get("low_alerts", {}).get(k) != dt.date.today().isoformat():
