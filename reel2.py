@@ -94,6 +94,19 @@ def pill(dr, x, y, text, size, fg, bg, pad=(28, 14), weight="Bold"):
     return x + w + 2 * pad[0], y + size + 2 * pad[1] + 4
 
 
+def brand_row(dr, chip_text, chip_fg, chip_bg):
+    """ScalpelXLab wordmark on the left, a small chip on the right, on the top row."""
+    f = font("ExtraBold", 46)
+    x = L
+    for part, col in (("Scalpel", TH["ink"]), ("X", TH["acc"]), ("Lab", TH["ink"])):
+        dr.text((x, TOP - 4), part, font=f, fill=col)
+        x += dr.textlength(part, font=f)
+    cf = font("Bold", 24)
+    cw = dr.textlength(chip_text, font=cf) + 48
+    pill(dr, R - cw, TOP + 4, chip_text, 24, chip_fg, chip_bg, pad=(24, 12))
+    return R - cw
+
+
 def source_text(q):
     return q.get("chapter", "").replace("Ch ", "Sabiston 22e  ·  Ch ", 1)
 
@@ -207,7 +220,7 @@ def build_layers(q, d):
 
     def make_base(n_clues, key_on):
         b, bd = canvas()
-        pill(bd, L, TOP, "NEET SS  ·  INI SS  ·  SURGERY", 26, TH["on_acc"], TH["acc"])
+        brand_row(bd, "NEET SS  ·  INI SS", TH["on_acc"], TH["acc"])
         yy = text_block(bd, (L, TOP + 80), hook, "ExtraBold", hs, CW, fill=TH["hook"], spacing=1.18) + 28
         marks = [(c, TH["clue"]) for c in clues[:n_clues]] + ([(key, TH["key"], TH["key_text"])] if key and key_on else [])
         yy = stem_with_marks(bd, (L, yy), q["stem"], ss, marks) + 40
@@ -238,8 +251,12 @@ def build_layers(q, d):
     glow = (Image.new("RGB", g.size, TH["green"]), g.filter(ImageFilter.GaussianBlur(18)), L - 40, c["y"] - 40)
 
     # header swap sprite ("ANSWER D") drawn over the chip row
-    hdr = _BG_IMG[0].crop((L, TOP, L + CW, TOP + 76)) if _BG_IMG[0] else Image.new("RGB", (CW, 76), TH["bg"])
-    pill(ImageDraw.Draw(hdr), 0, 0, f"ANSWER  {q['answer']}", 40, TH["on_acc"], TH["green"], pad=(26, 14), weight="ExtraBold")
+    HW = 420                                   # answer pill replaces the chip on the right of the brand row
+    hdr = _BG_IMG[0].crop((R - HW, TOP - 6, R, TOP + 70)) if _BG_IMG[0] else Image.new("RGB", (HW, 76), TH["bg"])
+    hd = ImageDraw.Draw(hdr)
+    af = font("ExtraBold", 36)
+    aw = hd.textlength(f"ANSWER  {q['answer']}", font=af) + 48
+    pill(hd, HW - aw, 4, f"ANSWER  {q['answer']}", 36, TH["on_acc"], TH["green"], pad=(24, 12), weight="ExtraBold")
 
     # reason line under the cards
     rimg = Image.new("RGB", (CW, 300), TH["bg"])
@@ -270,7 +287,7 @@ STRIP_BOX = [None]
 def pearl_panel(q, d):
     acc = d["accent"]
     img, dr = canvas()
-    pill(dr, L, TOP, "HIGH-YIELD  ·  SAVE THIS", 28, TH["on_acc"], TH["acc"])
+    brand_row(dr, "HIGH-YIELD  ·  SAVE THIS", TH["on_acc"], TH["acc"])
     # take-home block: pearl in white on the brand's dark colour, so it is the first thing seen
     y = TOP + 100
     pad = 40
@@ -431,7 +448,7 @@ def frame(Ly, tl, t, d):
                                                  outline=TH["hot"], width=7)
 
     if rev_t >= tl["correct"]:
-        put(fr, Ly["hdr"], L, TOP, out_cubic(prog(rev_t, tl["correct"], 0.25)))
+        put(fr, Ly["hdr"], R - Ly["hdr"].size[0], TOP - 6, out_cubic(prog(rev_t, tl["correct"], 0.25)))
     if tl["note"] and Ly.get("note"):
         _, n0, n1 = tl["note"]
         if n0 <= rev_t < n1 + 0.3:
