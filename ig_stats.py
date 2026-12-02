@@ -1,0 +1,26 @@
+"""Print follower count and per-post likes/comments/poll votes for the Instagram account."""
+import json, os
+from pathlib import Path
+import bot
+
+cfg = json.loads(Path("config.json").read_text())
+tok = os.environ["IG_ACCESS_TOKEN"]
+uid = os.environ.get("IG_USER_ID") or cfg["ig_user_id"]
+acc = bot.ig_call(cfg, "GET", uid, fields="username,followers_count,follows_count,media_count,biography,website,name", access_token=tok)
+print("ACCOUNT", json.dumps(acc))
+res = bot.ig_call(cfg, "GET", f"{uid}/media", fields="id,timestamp,media_type,like_count,comments_count,caption,permalink", limit=60, access_token=tok)
+for m in res.get("data", []):
+    poll = ""
+    try:
+        p = bot.ig_call(cfg, "GET", f"{m['id']}/poll_attachment", access_token=tok)
+        poll = json.dumps(p)[:200]
+    except Exception as e:
+        poll = f"poll? {str(e)[:60]}"
+    for ins in ("reach,saved,shares,total_interactions",):
+        try:
+            i = bot.ig_call(cfg, "GET", f"{m['id']}/insights", metric=ins, access_token=tok)
+            poll += " INS " + json.dumps({x['name']: x['values'][0]['value'] for x in i.get('data', [])})
+        except Exception as e:
+            poll += f" ins? {str(e)[:50]}"
+    print("POST", m["timestamp"], m["media_type"], "likes", m.get("like_count"), "comments", m.get("comments_count"),
+          (m.get("caption") or "")[:40].replace("\n", " "), "|", poll)
