@@ -6928,5 +6928,2525 @@
     "reason": "Enteric drainage avoids the urinary complications of bladder drainage.",
     "explanation": "The donor duodenal segment is joined to recipient jejunum or duodenum. Enteric leaks are more serious than bladder leaks because they cause peritonitis.",
     "pearl": "A leak from enteric drainage can cause severe sepsis."
+  },
+  {
+    "id": "SB055-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 55 · Islet Transplantation",
+    "topic": "Islet Transplantation",
+    "stem": "A 34-year-old with type 1 diabetes has three episodes of severe hypoglycaemia a year with hypoglycaemia unawareness, despite a pump and CGM. Kidney function is normal. After allogeneic islet transplant, which outcome is achieved most reliably?",
+    "options": [
+      "Reversal of existing diabetic retinopathy",
+      "Withdrawal of all immunosuppression by 1 year",
+      "Insulin independence lasting over 10 years",
+      "No severe hypoglycaemia with HbA1c below 7%"
+    ],
+    "answer": "D",
+    "reason": "Protection from severe hypoglycaemia with good HbA1c is the dependable benefit.",
+    "explanation": "In the CIT-07 trial, most recipients reached HbA1c below 7% with no severe hypoglycaemia at 1 year. Insulin independence is often achieved early but falls with time. Graft function persists even when some insulin is needed again.",
+    "pearl": "Islets cure hypoglycaemia more reliably than they cure the need for insulin."
+  },
+  {
+    "id": "SB055-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 55 · Islet Transplantation",
+    "topic": "Islet Transplantation",
+    "stem": "Four hours after percutaneous transhepatic islet infusion, a recipient becomes tachycardic and her haemoglobin falls by 3 g/dL. Which step during the procedure most reduces this complication?",
+    "options": [
+      "Using an islet mass below 3,000 IEQ/kg",
+      "Leaving heparin out of the islet preparation",
+      "Sealing the liver tract with coils or gelatin sponge",
+      "Infusing through the hepatic artery instead"
+    ],
+    "answer": "C",
+    "reason": "Bleeding from the transhepatic puncture tract is the commonest procedural complication.",
+    "explanation": "Heparin is added to the preparation to limit portal thrombosis, which raises bleeding risk. Plugging the tract as the catheter is withdrawn has sharply lowered bleeding rates. Portal vein thrombosis is less common and linked to a high packed-cell volume.",
+    "pearl": "Seal the tract on the way out of the liver."
+  },
+  {
+    "id": "SB055-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 55 · Islet Transplantation",
+    "topic": "Islet Transplantation",
+    "stem": "Up to half of intraportally infused islets are lost within hours, before any alloimmune response could begin. What is the main mechanism?",
+    "options": [
+      "Hyperacute antibody-mediated rejection",
+      "Recurrent autoimmune beta-cell destruction",
+      "Calcineurin-inhibitor toxicity to beta cells",
+      "Instant blood-mediated inflammatory reaction"
+    ],
+    "answer": "D",
+    "reason": "Islets exposed to blood trigger coagulation and complement at once.",
+    "explanation": "Islet tissue factor activates clotting, platelets and complement, drawing in neutrophils that destroy the islets. This explains why large islet numbers, often from more than one donor, are needed. Heparin and anti-inflammatory agents are used to blunt it.",
+    "pearl": "IBMIR is why one donor pancreas is often not enough."
+  },
+  {
+    "id": "SB055-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 55 · Islet Transplantation",
+    "topic": "Islet Transplantation",
+    "stem": "A 60-kg recipient receives a first preparation of 300,000 IEQ. Her insulin dose falls by half, but she is not insulin-free. What is the usual next step?",
+    "options": [
+      "Adding prednisolone to protect the graft",
+      "Raising tacrolimus to high trough levels",
+      "Total pancreatectomy with islet autotransplant",
+      "A second islet infusion from another donor"
+    ],
+    "answer": "D",
+    "reason": "She has received about 5,000 IEQ/kg; insulin independence usually needs about twice that.",
+    "explanation": "In the Edmonton protocol, recipients needed a mean of over 10,000 IEQ/kg, usually from two or three donors. Steroids and high-dose tacrolimus are both toxic to beta cells and would harm the graft.",
+    "pearl": "Plan for about 10,000 IEQ/kg in total, which often means two donors."
+  },
+  {
+    "id": "SB055-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 55 · Islet Transplantation",
+    "topic": "Islet Transplantation",
+    "stem": "The Edmonton protocol (2000) achieved insulin independence where earlier islet transplants had failed. Which change was central?",
+    "options": [
+      "A single living related donor with HLA matching",
+      "Encapsulated islets placed in the greater omentum",
+      "Steroid-free immunosuppression and islets from 2 or more donors",
+      "High-dose steroids with cyclosporine and azathioprine"
+    ],
+    "answer": "C",
+    "reason": "Avoiding steroids and giving enough islet mass changed outcomes.",
+    "explanation": "The regimen used sirolimus, low-dose tacrolimus and daclizumab induction, with no steroids. Fresh islets were infused soon after isolation. Long-term follow-up showed insulin independence fading in most by 5 years, though C-peptide persisted.",
+    "pearl": "Steroids are diabetogenic and were the first thing Edmonton removed."
+  },
+  {
+    "id": "SB055-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 55 · Islet Transplantation",
+    "topic": "Islet Transplantation",
+    "stem": "A 26-year-old with PRSS1 hereditary pancreatitis has intractable pain despite endotherapy. He undergoes total pancreatectomy, and islets isolated from his gland are infused into his portal vein. Which statement is correct?",
+    "options": [
+      "The islets must come from at least two donors",
+      "No immunosuppression is needed, as the islets are his own",
+      "Insulin independence is achieved in nearly all patients",
+      "Lifelong tacrolimus is needed to prevent rejection"
+    ],
+    "answer": "B",
+    "reason": "Autologous islets carry no rejection risk.",
+    "explanation": "Total pancreatectomy with islet autotransplantation treats pain while limiting brittle diabetes. Only about a third are insulin-free at 1 year, but most keep C-peptide, which lowers hypoglycaemia risk. Yield depends on gland fibrosis and prior surgery.",
+    "pearl": "TPIAT trades a pain problem for a milder diabetes problem."
+  },
+  {
+    "id": "SB055-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 55 · Islet Transplantation",
+    "topic": "Islet Transplantation",
+    "stem": "A patient being assessed for total pancreatectomy with islet autotransplantation had a Puestow lateral pancreaticojejunostomy 3 years ago. Why is his islet yield likely to be low?",
+    "options": [
+      "The opened duct cannot be distended with the enzyme solution",
+      "Bile reflux through the limb has killed the beta cells",
+      "The Puestow procedure removed the islet-rich head",
+      "Jejunal enzymes in the limb have digested the islets"
+    ],
+    "answer": "A",
+    "reason": "Islet isolation depends on perfusing collagenase through an intact duct.",
+    "explanation": "After ductal drainage, the duct is laid open and the gland is more fibrotic, so enzyme distension is poor. Earlier TPIAT, before drainage or resection, gives better islet yields. Distal pancreatectomy also lowers yield by removing the tail, which is islet-rich.",
+    "pearl": "Consider TPIAT before a drainage operation, not after."
+  },
+  {
+    "id": "SB055-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 55 · Islet Transplantation",
+    "topic": "Islet Transplantation",
+    "stem": "Two years after islet transplant, a patient uses 10 U of insulin a day (40 U before transplant). HbA1c is 6.8% with no severe hypoglycaemia, and stimulated C-peptide is positive. How is graft function classified by the Igls criteria?",
+    "options": [
+      "Optimal function",
+      "Good function",
+      "Marginal function",
+      "Graft failure"
+    ],
+    "answer": "B",
+    "reason": "HbA1c below 7%, no severe hypoglycaemia and over 50% insulin reduction define good function.",
+    "explanation": "Optimal function needs HbA1c of 6.5% or less with no insulin. Marginal function means less than 50% insulin reduction or persisting hypoglycaemia. Failure means no measurable C-peptide.",
+    "pearl": "Good islet function does not have to mean insulin-free."
+  },
+  {
+    "id": "SB055-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 55 · Islet Transplantation",
+    "topic": "Islet Transplantation",
+    "stem": "Why is long-term tacrolimus a particular concern in islet transplant recipients?",
+    "options": [
+      "It is toxic to beta cells and reduces insulin secretion",
+      "It causes portal vein thrombosis after infusion",
+      "It reactivates autoimmunity against beta cells",
+      "It triggers the instant blood-mediated reaction"
+    ],
+    "answer": "A",
+    "reason": "Calcineurin inhibitors impair beta-cell function directly.",
+    "explanation": "Tacrolimus causes new-onset diabetes after transplant through beta-cell toxicity, which also harms islet grafts. Edmonton used low-dose tacrolimus with sirolimus for this reason. Sirolimus in turn impairs islet engraftment and causes mouth ulcers.",
+    "pearl": "The drugs that protect islets also stress them."
+  },
+  {
+    "id": "SB055-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 55 · Islet Transplantation",
+    "topic": "Islet Transplantation",
+    "stem": "An islet graft fails after 4 years and immunosuppression is stopped. Two years later she develops diabetic nephropathy and needs a kidney. What is the main problem?",
+    "options": [
+      "Portal hypertension preventing kidney implantation",
+      "Hepatic fibrosis from repeated portal infusions",
+      "Broad HLA sensitisation from multiple islet donors",
+      "Lasting sirolimus damage to the native kidneys"
+    ],
+    "answer": "C",
+    "reason": "Exposure to several donors' HLA can create many antibodies once immunosuppression stops.",
+    "explanation": "Many recipients develop donor-specific and panel-reactive antibodies after graft failure, which narrows their future donor pool. This is a reason to discuss long-term plans before islet transplant. Kidney-after-islet candidates may then wait much longer.",
+    "pearl": "Failed islet grafts can leave a highly sensitised patient."
+  },
+  {
+    "id": "SB056-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 56 · Small Bowel Transplantation",
+    "topic": "Small Bowel Transplantation",
+    "stem": "A 30-year-old has 40 cm of small bowel after midgut volvulus and has been on home PN for 3 years. Bilirubin is 6 mg/dL, platelets are 70,000/µL and he has splenomegaly. Which transplant does he need?",
+    "options": [
+      "Liver–intestine transplant",
+      "Isolated intestine transplant",
+      "Serial transverse enteroplasty",
+      "Isolated liver transplant"
+    ],
+    "answer": "A",
+    "reason": "He has PN-associated liver disease with portal hypertension, so both organs have failed.",
+    "explanation": "Isolated intestine transplant is for intestinal failure with a liver that can still recover. Once cirrhosis and portal hypertension develop, the liver must be replaced too. Isolated liver transplant would leave him PN-dependent and the new liver would be damaged again.",
+    "pearl": "Refer for intestinal transplant before PN liver disease becomes cirrhosis."
+  },
+  {
+    "id": "SB056-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 56 · Small Bowel Transplantation",
+    "topic": "Small Bowel Transplantation",
+    "stem": "Ten days after isolated intestine transplant, stoma output rises from 1.5 to 4 L/day. Ileoscopy shows patchy mucosal oedema, and biopsy shows increased crypt epithelial apoptosis with mixed infiltrate. CMV staining is negative. What is the diagnosis?",
+    "options": [
+      "Post-transplant lymphoproliferative disease",
+      "CMV enteritis",
+      "Graft-versus-host disease",
+      "Acute cellular rejection"
+    ],
+    "answer": "D",
+    "reason": "Crypt apoptosis with infiltrate is the histological hallmark of intestinal rejection.",
+    "explanation": "Surveillance ileoscopy through the stoma allows frequent biopsies early after transplant. CMV can also cause apoptosis, so viral staining is essential. Rejection is treated with steroid pulses, then thymoglobulin if severe.",
+    "pearl": "Rising stoma output after intestinal transplant is rejection until biopsy says otherwise."
+  },
+  {
+    "id": "SB056-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 56 · Small Bowel Transplantation",
+    "topic": "Small Bowel Transplantation",
+    "stem": "Five weeks after multivisceral transplant, a patient develops fever, a rash on the palms and soles and pancytopenia. Peripheral blood shows a high level of donor lymphocyte chimerism. What is the diagnosis?",
+    "options": [
+      "Graft-versus-host disease",
+      "Disseminated CMV infection",
+      "Acute cellular rejection of the graft",
+      "Drug rash from trimethoprim-sulfamethoxazole"
+    ],
+    "answer": "A",
+    "reason": "Donor lymphocytes from the lymphoid-rich graft are attacking host tissues.",
+    "explanation": "Intestinal and multivisceral grafts carry a large lymphoid load, so GVHD is more common than after other solid organs. Skin, marrow and native gut are targets. Chimerism studies on blood or skin biopsy confirm donor cells.",
+    "pearl": "The gut is a lymphoid organ, so intestinal grafts can cause GVHD."
+  },
+  {
+    "id": "SB056-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 56 · Small Bowel Transplantation",
+    "topic": "Small Bowel Transplantation",
+    "stem": "An EBV-seronegative 3-year-old received an intestine from an EBV-positive donor. Eight months later he has fever, diarrhoea and a mass in the graft mesentery. Biopsy shows a polymorphic CD20-positive lymphoid proliferation. What is the first treatment?",
+    "options": [
+      "Resect the intestinal graft",
+      "Start ganciclovir alone",
+      "Increase tacrolimus dose",
+      "Reduce immunosuppression"
+    ],
+    "answer": "D",
+    "reason": "Lowering immunosuppression lets the child's T cells control EBV-driven B-cell growth.",
+    "explanation": "PTLD risk is highest after intestinal transplant, especially in EBV-naive children. Rituximab is added for CD20-positive disease that does not respond. Chemotherapy is reserved for monomorphic or refractory disease.",
+    "pearl": "EBV donor-positive, recipient-negative is the setup for PTLD."
+  },
+  {
+    "id": "SB056-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 56 · Small Bowel Transplantation",
+    "topic": "Small Bowel Transplantation",
+    "stem": "A 25-year-old has chronic intestinal pseudo-obstruction affecting the stomach and entire small bowel. Liver function is normal. Which graft fits best?",
+    "options": [
+      "Combined liver and intestine graft",
+      "Full multivisceral graft including the liver",
+      "Modified multivisceral graft without the liver",
+      "Isolated small intestine graft"
+    ],
+    "answer": "C",
+    "reason": "Stomach and bowel are both affected, but the liver is healthy.",
+    "explanation": "A modified multivisceral graft contains stomach, duodenum, pancreas and small bowel, but not liver. A full multivisceral graft adds the liver for patients who also have liver failure. An isolated intestine graft would leave the dysmotile stomach.",
+    "pearl": "Match the graft to which organs have failed."
+  },
+  {
+    "id": "SB056-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 56 · Small Bowel Transplantation",
+    "topic": "Small Bowel Transplantation",
+    "stem": "Compared with an isolated intestine graft, what is the effect of including the donor liver in the graft?",
+    "options": [
+      "Higher rates of graft-versus-host disease",
+      "Lower rates of intestinal graft rejection",
+      "No change in any immunological outcome",
+      "Higher rates of PTLD in children"
+    ],
+    "answer": "B",
+    "reason": "The liver has an immunoprotective effect on organs transplanted with it.",
+    "explanation": "Liver-inclusive grafts show less acute and chronic rejection of the intestine. The mechanism may involve soluble HLA, chimerism and Kupffer cell effects. This benefit does not justify adding a liver for patients with a healthy native liver.",
+    "pearl": "The liver protects the bowel transplanted with it."
+  },
+  {
+    "id": "SB056-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 56 · Small Bowel Transplantation",
+    "topic": "Small Bowel Transplantation",
+    "stem": "A 45-year-old with short bowel syndrome on PN six nights a week is to start teduglutide. Which investigation is required before the first dose?",
+    "options": [
+      "Colonoscopy with removal of any polyps",
+      "Liver biopsy to grade steatosis",
+      "Bone marrow biopsy",
+      "Small-bowel capsule endoscopy"
+    ],
+    "answer": "A",
+    "reason": "Teduglutide is a GLP-2 analogue that stimulates mucosal growth and may promote neoplasia.",
+    "explanation": "Colonoscopy is done within 6 months before starting, after 1 year and then at intervals. Existing polyps are removed first. Teduglutide can reduce PN volume or allow weaning, so it is tried before transplant.",
+    "pearl": "Scope the colon before giving a gut growth factor."
+  },
+  {
+    "id": "SB056-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 56 · Small Bowel Transplantation",
+    "topic": "Small Bowel Transplantation",
+    "stem": "Despite better control of rejection, what remains the leading cause of death after intestinal transplant?",
+    "options": [
+      "Technical vascular failure",
+      "Sepsis",
+      "Acute rejection",
+      "Lymphoproliferative disease"
+    ],
+    "answer": "B",
+    "reason": "Infection is the commonest cause of death after intestinal transplant.",
+    "explanation": "Heavy immunosuppression, bacterial translocation across a rejecting graft and central lines all contribute. Rejection itself often kills through sepsis from barrier failure. Survival has improved with better induction and monitoring.",
+    "pearl": "In intestinal transplant, rejection and sepsis travel together."
+  },
+  {
+    "id": "SB056-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 56 · Small Bowel Transplantation",
+    "topic": "Small Bowel Transplantation",
+    "stem": "Which adult is most likely to need permanent parenteral nutrition?",
+    "options": [
+      "45 cm small bowel with ileocaecal valve and colon",
+      "90 cm jejunum ending in an end-jejunostomy",
+      "150 cm jejunum ending in an end-jejunostomy",
+      "80 cm jejunum joined to the whole colon"
+    ],
+    "answer": "B",
+    "reason": "Below 100 cm with an end-jejunostomy, permanent PN is usually needed.",
+    "explanation": "Approximate thresholds for PN dependence are under 100 cm with end-jejunostomy, under 65 cm with jejunocolic anastomosis and under 30 cm with jejunoileal anastomosis and intact colon. A retained colon absorbs water, sodium and short-chain fatty acids.",
+    "pearl": "The colon is worth about 50 cm of small bowel."
+  },
+  {
+    "id": "SB056-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 56 · Small Bowel Transplantation",
+    "topic": "Small Bowel Transplantation",
+    "stem": "A patient on home PN for short bowel syndrome is being reviewed. Which finding is an accepted indication to refer for intestinal transplant?",
+    "options": [
+      "Stoma output of 2 litres a day",
+      "One catheter infection in 3 years",
+      "Thrombosis of two or more central veins",
+      "PN dependence for more than 2 years"
+    ],
+    "answer": "C",
+    "reason": "Losing central venous access threatens the ability to give PN at all.",
+    "explanation": "Other accepted indications are progressive PN-associated liver disease, frequent catheter sepsis and recurrent severe dehydration. Some highly aggressive desmoid tumours and ultra-short gut are also indications. Referral should be early, before access is exhausted.",
+    "pearl": "Count the central veins left at every PN review."
+  },
+  {
+    "id": "SB057-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 57 · Heart Transplantation",
+    "topic": "Heart Transplantation",
+    "stem": "A heart transplant candidate has a pulmonary vascular resistance of 6 Wood units that does not fall with nitroprusside or milrinone. What is the main risk if he receives an orthotopic heart transplant?",
+    "options": [
+      "Cardiac allograft vasculopathy in the first month",
+      "Acute right ventricular failure of the donor heart",
+      "Left ventricular outflow tract obstruction",
+      "Hyperacute rejection from preformed antibodies"
+    ],
+    "answer": "B",
+    "reason": "A normal donor RV cannot pump against fixed high pulmonary resistance.",
+    "explanation": "PVR above about 5 Wood units that does not respond to vasodilators is a contraindication. Some patients become eligible after LVAD unloading lowers PVR. Heart–lung transplant is an option in selected cases.",
+    "pearl": "Test PVR reversibility before listing for heart transplant."
+  },
+  {
+    "id": "SB057-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 57 · Heart Transplantation",
+    "topic": "Heart Transplantation",
+    "stem": "On day 2 after heart transplant, heart rate is 48/min with low cardiac output. Atropine has no effect. Which drug should be used?",
+    "options": [
+      "Digoxin",
+      "Glycopyrrolate",
+      "Repeat atropine at a higher dose",
+      "Isoproterenol"
+    ],
+    "answer": "D",
+    "reason": "The donor heart is denervated, so drugs acting through the vagus have no effect.",
+    "explanation": "Direct-acting beta agonists such as isoproterenol and temporary epicardial pacing are used. The denervated heart has a higher resting rate and a slow response to exercise, relying on circulating catecholamines. Sinus node dysfunction is more common with the biatrial technique.",
+    "pearl": "In a denervated heart, use direct-acting drugs, not vagolytics."
+  },
+  {
+    "id": "SB057-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 57 · Heart Transplantation",
+    "topic": "Heart Transplantation",
+    "stem": "Six years after heart transplant, a patient has new heart failure and ventricular ectopy but no chest pain. Angiography shows diffuse concentric narrowing of distal coronary branches. Which change to immunosuppression may slow this process?",
+    "options": [
+      "Increasing the dose of prednisolone",
+      "Adding an mTOR inhibitor such as everolimus",
+      "Switching tacrolimus to cyclosporine",
+      "Adding azathioprine to the regimen"
+    ],
+    "answer": "B",
+    "reason": "This is cardiac allograft vasculopathy, which mTOR inhibitors and statins slow.",
+    "explanation": "CAV is diffuse intimal hyperplasia driven by immune and non-immune injury, so stents and bypass help little. The graft is denervated, so ischaemia is silent and presents as heart failure, arrhythmia or sudden death. Retransplantation is the only definitive treatment.",
+    "pearl": "CAV is silent because the transplanted heart cannot feel angina."
+  },
+  {
+    "id": "SB057-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 57 · Heart Transplantation",
+    "topic": "Heart Transplantation",
+    "stem": "Routine endomyocardial biopsy after heart transplant shows two separate foci of mononuclear infiltrate with associated myocyte damage. What is the ISHLT grade?",
+    "options": [
+      "Grade 0R",
+      "Grade 1R",
+      "Grade 2R",
+      "Grade 3R"
+    ],
+    "answer": "C",
+    "reason": "Two or more foci with myocyte damage define moderate (2R) rejection.",
+    "explanation": "Grade 1R is interstitial or perivascular infiltrate with at most one focus of myocyte damage. Grade 3R is diffuse infiltrate with multifocal damage, often with oedema or haemorrhage. Grade 2R or higher is usually treated with steroids.",
+    "pearl": "Moderate rejection (2R) needs treatment even without symptoms."
+  },
+  {
+    "id": "SB057-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 57 · Heart Transplantation",
+    "topic": "Heart Transplantation",
+    "stem": "Compared with the biatrial (Lower–Shumway) technique, what does the bicaval anastomosis reduce?",
+    "options": [
+      "Bleeding from aortic and pulmonary artery suture lines",
+      "Pulmonary hypertension and right ventricular failure",
+      "Sinus node dysfunction and tricuspid regurgitation",
+      "Cardiac allograft vasculopathy and late rejection"
+    ],
+    "answer": "C",
+    "reason": "Keeping the donor right atrium intact preserves sinus node and tricuspid geometry.",
+    "explanation": "The biatrial technique leaves large recipient and donor atrial cuffs, distorting the atrium and annulus. Bicaval anastomosis lowers atrial arrhythmias, pacemaker need and tricuspid regurgitation. It is now the standard technique.",
+    "pearl": "Bicaval is now the default for orthotopic heart transplant."
+  },
+  {
+    "id": "SB057-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 57 · Heart Transplantation",
+    "topic": "Heart Transplantation",
+    "stem": "Why can hearts from donation after circulatory death now be transplanted, when they were long considered unusable?",
+    "options": [
+      "Machine perfusion restores and tests function before use",
+      "Immunosuppression now prevents ischaemic injury",
+      "DCD hearts are only used for heterotopic transplant",
+      "Longer cold storage on ice protects the heart"
+    ],
+    "answer": "A",
+    "reason": "Reperfusion lets the team see the heart beating and check its function before implant.",
+    "explanation": "Either normothermic regional perfusion in the donor or ex situ normothermic perfusion is used. This also reduces cold ischaemic injury during transport. DCD hearts have expanded the donor pool with outcomes similar to brain-dead donors.",
+    "pearl": "Warm perfusion turned DCD hearts from unusable into routine."
+  },
+  {
+    "id": "SB057-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 57 · Heart Transplantation",
+    "topic": "Heart Transplantation",
+    "stem": "A patient with a continuous-flow LVAD waiting for a heart transplant has recurrent GI bleeding from small-bowel angiodysplasia. What is the key underlying mechanism?",
+    "options": [
+      "Vitamin K deficiency from poor oral intake",
+      "Acquired von Willebrand deficiency from pump shear stress",
+      "Heparin-induced thrombocytopenia from the pump",
+      "Portal hypertension from right heart failure"
+    ],
+    "answer": "B",
+    "reason": "Shear stress breaks large von Willebrand multimers, impairing platelet adhesion.",
+    "explanation": "Low pulse pressure with continuous flow also promotes formation of angiodysplasia. Warfarin and aspirin add to the risk. Octreotide, reducing anticoagulation and endoscopic therapy are used.",
+    "pearl": "LVAD plus GI bleed: think acquired von Willebrand syndrome."
+  },
+  {
+    "id": "SB057-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 57 · Heart Transplantation",
+    "topic": "Heart Transplantation",
+    "stem": "A patient with an LVAD has dark urine, LDH of 2,500 U/L and rising pump power readings. What is the most likely diagnosis?",
+    "options": [
+      "Pump thrombosis",
+      "Right ventricular failure",
+      "Driveline infection",
+      "Aortic regurgitation"
+    ],
+    "answer": "A",
+    "reason": "Haemolysis with rising power is the signature of a thrombus within the pump.",
+    "explanation": "LDH above 2.5–3 times normal, plasma free haemoglobin and haemoglobinuria suggest it. Treatment ranges from increased anticoagulation or thrombolysis to pump exchange or urgent transplant. Suction events and RV failure give low flows, not haemolysis.",
+    "pearl": "Rising LDH in an LVAD patient is pump thrombosis until proven otherwise."
+  },
+  {
+    "id": "SB057-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 57 · Heart Transplantation",
+    "topic": "Heart Transplantation",
+    "stem": "Three weeks after heart transplant, a patient becomes hypotensive and LVEF falls to 30%. Biopsy shows no cellular infiltrate, but C4d stains the capillaries, and new donor-specific antibodies are found. What is the best treatment?",
+    "options": [
+      "Pulse methylprednisolone alone",
+      "Thymoglobulin with steroid pulses",
+      "Urgent listing for retransplantation",
+      "Plasmapheresis with IVIG and steroids"
+    ],
+    "answer": "D",
+    "reason": "This is antibody-mediated rejection, which needs antibody removal.",
+    "explanation": "Plasmapheresis removes antibodies and IVIG modulates their effect; rituximab or bortezomib may be added. Haemodynamic compromise makes it urgent. Mechanical support may be needed as a bridge.",
+    "pearl": "A failing graft with a clean cellular biopsy suggests AMR."
+  },
+  {
+    "id": "SB057-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 57 · Heart Transplantation",
+    "topic": "Heart Transplantation",
+    "stem": "Which skin cancer is most common in long-term heart transplant recipients, reversing the usual ratio seen in the general population?",
+    "options": [
+      "Melanoma",
+      "Merkel cell carcinoma",
+      "Basal cell carcinoma",
+      "Squamous cell carcinoma"
+    ],
+    "answer": "D",
+    "reason": "Immunosuppression raises SCC risk far more than BCC risk.",
+    "explanation": "SCC risk rises by about 65 to 250 times, so SCC outnumbers BCC in transplant patients. Tumours are more aggressive with more nodal spread. Switching to an mTOR inhibitor and yearly skin checks are recommended.",
+    "pearl": "Transplant patients need yearly skin examinations."
+  },
+  {
+    "id": "SB058-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 58 · Lung Transplantation",
+    "topic": "Lung Transplantation",
+    "stem": "Since the US lung allocation score was introduced, which diagnosis has become the most common indication for lung transplant?",
+    "options": [
+      "COPD",
+      "Interstitial lung disease",
+      "Idiopathic pulmonary arterial hypertension",
+      "Cystic fibrosis"
+    ],
+    "answer": "B",
+    "reason": "Allocation by urgency and benefit favoured patients with rapidly progressing fibrosis.",
+    "explanation": "COPD was historically the leading indication. Patients with IPF have high waitlist mortality, so they now receive more organs. Early referral is important for ILD because decline can be fast.",
+    "pearl": "Refer IPF patients early, at diagnosis if possible."
+  },
+  {
+    "id": "SB058-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 58 · Lung Transplantation",
+    "topic": "Lung Transplantation",
+    "stem": "Twenty-four hours after bilateral lung transplant, PaO2/FiO2 is 150 with bilateral infiltrates. Wedge pressure is normal, cultures are negative and bronchoscopy shows patent anastomoses. What is the diagnosis?",
+    "options": [
+      "Acute cellular rejection grade A3",
+      "Hyperacute antibody-mediated rejection",
+      "Transfusion-related acute lung injury",
+      "Primary graft dysfunction grade 3"
+    ],
+    "answer": "D",
+    "reason": "Hypoxaemia with infiltrates in the first 72 hours, after excluding other causes, is PGD.",
+    "explanation": "PGD grades depend on PaO2/FiO2: grade 3 is below 200 with infiltrates or ECMO use. It reflects ischaemia–reperfusion injury and raises later CLAD risk. Treatment is supportive, including protective ventilation and ECMO if needed.",
+    "pearl": "PGD grade 3 is the strongest early predictor of later chronic rejection."
+  },
+  {
+    "id": "SB058-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 58 · Lung Transplantation",
+    "topic": "Lung Transplantation",
+    "stem": "Why is the bronchial anastomosis vulnerable to ischaemia after lung transplant?",
+    "options": [
+      "Stapled bronchial closures have weak edges",
+      "Bronchial arteries are not reconnected",
+      "Pulmonary veins drain away from the airway",
+      "The recipient bronchus is denervated"
+    ],
+    "answer": "B",
+    "reason": "The donor bronchus relies on retrograde flow from the pulmonary circulation.",
+    "explanation": "Short donor bronchial stumps and wrapping with tissue help healing. Ischaemia causes necrosis, dehiscence and later stenosis. Stenosis is managed with bronchoscopic dilation and stents.",
+    "pearl": "Keep the donor bronchus short to keep it alive."
+  },
+  {
+    "id": "SB058-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 58 · Lung Transplantation",
+    "topic": "Lung Transplantation",
+    "stem": "Three years after bilateral lung transplant, FEV1 has fallen 30% from the best post-transplant value. TLC is preserved and CT shows air trapping with no new opacities. What is the diagnosis?",
+    "options": [
+      "Bronchial anastomotic stenosis",
+      "Bronchiolitis obliterans syndrome",
+      "Restrictive allograft syndrome",
+      "Acute cellular rejection"
+    ],
+    "answer": "B",
+    "reason": "An obstructive pattern with preserved TLC and no opacities defines BOS.",
+    "explanation": "BOS and restrictive allograft syndrome are the two phenotypes of chronic lung allograft dysfunction. RAS shows falling TLC with persistent upper-lobe opacities and worse survival. CLAD is the main limit on long-term survival.",
+    "pearl": "CLAD is why lung grafts last shorter than other organs."
+  },
+  {
+    "id": "SB058-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 58 · Lung Transplantation",
+    "topic": "Lung Transplantation",
+    "stem": "In lung transplant recipients, which modifiable factor is linked to bronchiolitis obliterans syndrome and can be treated surgically?",
+    "options": [
+      "Gastro-oesophageal reflux with aspiration",
+      "Diaphragmatic paralysis from phrenic injury",
+      "Obstructive sleep apnoea",
+      "Pleural thickening after the clamshell incision"
+    ],
+    "answer": "A",
+    "reason": "Microaspiration of refluxed contents injures the graft airways.",
+    "explanation": "Reflux is common after transplant due to vagal injury and gastroparesis. Bile acids in lavage fluid are linked to CLAD. Laparoscopic fundoplication in selected patients may stabilise lung function.",
+    "pearl": "Check for reflux in every lung transplant recipient."
+  },
+  {
+    "id": "SB058-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 58 · Lung Transplantation",
+    "topic": "Lung Transplantation",
+    "stem": "Which drug improves FEV1 in some patients with early chronic lung allograft dysfunction?",
+    "options": [
+      "Azithromycin",
+      "Prednisolone",
+      "Mycophenolate",
+      "Sirolimus"
+    ],
+    "answer": "A",
+    "reason": "Macrolides reduce neutrophilic airway inflammation.",
+    "explanation": "Patients who respond have a neutrophilic, reversible form of allograft dysfunction. Azithromycin is also used as prophylaxis. Non-responders may receive extracorporeal photopheresis or be considered for retransplant.",
+    "pearl": "Try azithromycin when FEV1 starts to fall."
+  },
+  {
+    "id": "SB058-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 58 · Lung Transplantation",
+    "topic": "Lung Transplantation",
+    "stem": "A donor lung shows PaO2/FiO2 of 250 with interstitial oedema on the final assessment. What allows these lungs to be assessed and possibly recovered before transplant?",
+    "options": [
+      "Donor high-dose steroids",
+      "Longer cold static storage",
+      "Ex vivo lung perfusion",
+      "Retrograde pulmonary flush only"
+    ],
+    "answer": "C",
+    "reason": "EVLP perfuses and ventilates lungs outside the body so their function can be tested.",
+    "explanation": "Oedema can be cleared and gas exchange rechecked over several hours. Many marginal lungs have been used this way with outcomes similar to standard donors. It also allows treatment of infection in the donor lung.",
+    "pearl": "EVLP turns borderline donor lungs into usable ones."
+  },
+  {
+    "id": "SB058-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 58 · Lung Transplantation",
+    "topic": "Lung Transplantation",
+    "stem": "Why must a patient with cystic fibrosis receive a bilateral lung transplant?",
+    "options": [
+      "Single lung grafts cannot correct the sweat chloride",
+      "Bilateral grafts avoid the need for immunosuppression",
+      "A retained native lung would seed infection into the graft",
+      "The chest is too small for a single donor lung"
+    ],
+    "answer": "C",
+    "reason": "Chronically infected native lungs would contaminate the new lung.",
+    "explanation": "Septic lung disease, including CF and bronchiectasis, needs removal of both lungs. COPD and IPF can be treated with single or bilateral transplant. CF patients also need sinus and nutritional care before transplant.",
+    "pearl": "Septic lungs means double lung transplant."
+  },
+  {
+    "id": "SB058-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 58 · Lung Transplantation",
+    "topic": "Lung Transplantation",
+    "stem": "In lung transplant, which CMV serostatus pairing carries the highest risk of CMV disease?",
+    "options": [
+      "Donor positive, recipient negative",
+      "Donor positive, recipient positive",
+      "Donor negative, recipient positive",
+      "Donor negative, recipient negative"
+    ],
+    "answer": "A",
+    "reason": "A naive recipient receives latent virus with the graft and has no immunity.",
+    "explanation": "Lung recipients have high CMV risk because the graft has a large lymphoid load. D+/R− patients receive the longest valganciclovir prophylaxis, often 6–12 months. CMV is also linked to later CLAD.",
+    "pearl": "D+/R− is the highest-risk CMV pairing in every organ."
+  },
+  {
+    "id": "SB058-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 58 · Lung Transplantation",
+    "topic": "Lung Transplantation",
+    "stem": "Three weeks after lung transplant, bronchoscopy shows pseudomembranes and ulceration at the bronchial anastomosis. Which organism is most likely?",
+    "options": [
+      "Pneumocystis",
+      "Pseudomonas",
+      "Aspergillus",
+      "Herpes simplex"
+    ],
+    "answer": "C",
+    "reason": "Ischaemic anastomotic tissue is a favoured site for Aspergillus.",
+    "explanation": "Fungal anastomotic infection can lead to dehiscence or erosion into vessels. Prophylaxis with inhaled amphotericin or azoles is common after lung transplant. Treatment is systemic voriconazole and debridement.",
+    "pearl": "Pseudomembranes at the anastomosis mean fungus until proven otherwise."
+  },
+  {
+    "id": "SB059-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 59 · Soft Tissue Transplantation",
+    "topic": "Soft Tissue Transplantation",
+    "stem": "Three months after a hand transplant, the recipient develops an erythematous maculopapular rash on the graft only. What is the next step?",
+    "options": [
+      "Stop tacrolimus for a suspected drug rash",
+      "Bone scan of the transplanted hand",
+      "Urgent amputation of the graft",
+      "Skin biopsy of the graft for Banff grading"
+    ],
+    "answer": "D",
+    "reason": "Skin is the most immunogenic tissue and the first to show rejection.",
+    "explanation": "The Banff VCA classification grades rejection from 0 to IV on skin biopsy. Because skin is visible, rejection is caught early before deeper tissues are harmed. Mild grades often respond to topical tacrolimus and steroids plus systemic optimisation.",
+    "pearl": "In VCA, the skin is the rejection monitor."
+  },
+  {
+    "id": "SB059-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 59 · Soft Tissue Transplantation",
+    "topic": "Soft Tissue Transplantation",
+    "stem": "Why do wrist-level hand transplants give better function than transplants at upper-arm level?",
+    "options": [
+      "Bone heals faster at the wrist than in the humerus",
+      "Wrist-level grafts need less immunosuppression",
+      "Nerves regrow a shorter distance to reach the hand muscles",
+      "Upper-arm grafts cannot be revascularised reliably"
+    ],
+    "answer": "C",
+    "reason": "Nerves regenerate about 1 mm a day, and motor end plates degrade if reinnervation is late.",
+    "explanation": "Distal grafts allow recovery of intrinsic hand muscle function and better sensation. Proximal levels often recover only extrinsic muscle function. Hand therapy for months to years is essential to outcome.",
+    "pearl": "Distance to the target muscle decides how much function returns."
+  },
+  {
+    "id": "SB059-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 59 · Soft Tissue Transplantation",
+    "topic": "Soft Tissue Transplantation",
+    "stem": "A recipient of an intestinal transplant also receives an abdominal wall graft from the same donor to close the abdomen. What is its other clinical use?",
+    "options": [
+      "Its skin acts as a visible monitor for rejection",
+      "It removes the need for stoma surveillance",
+      "It lowers the risk of graft-versus-host disease",
+      "It allows immunosuppression to be stopped"
+    ],
+    "answer": "A",
+    "reason": "Skin rejection on the wall graft can alert to rejection in the bowel.",
+    "explanation": "Abdominal wall grafts solve loss of domain after repeated surgery and bowel oedema. Skin rejection does not always match intestinal rejection, so ileoscopic biopsy is still needed. The graft shares the same donor HLA as the intestine.",
+    "pearl": "A donor abdominal wall can close the abdomen and flag rejection."
+  },
+  {
+    "id": "SB059-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 59 · Soft Tissue Transplantation",
+    "topic": "Soft Tissue Transplantation",
+    "stem": "After a successful uterus transplant and one or two live births, why is the graft usually removed?",
+    "options": [
+      "To reduce the risk of uterine cancer in the graft",
+      "Because graft rejection always follows delivery",
+      "Because the graft cannot support a third pregnancy",
+      "To end the need for lifelong immunosuppression"
+    ],
+    "answer": "D",
+    "reason": "Uterus transplant is temporary; it is not needed for survival.",
+    "explanation": "Hysterectomy is planned once childbearing is complete so immunosuppression can stop. Embryos are created by IVF before transplant and transferred after the graft is stable. Delivery is by planned caesarean section.",
+    "pearl": "Uterus transplant is the first ephemeral transplant."
+  },
+  {
+    "id": "SB059-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 59 · Soft Tissue Transplantation",
+    "topic": "Soft Tissue Transplantation",
+    "stem": "Which addition to induction has allowed tacrolimus monotherapy after hand transplant in the Pittsburgh protocol?",
+    "options": [
+      "Daily plasmapheresis for the first month",
+      "Infusion of donor bone marrow cells",
+      "Lifelong high-dose prednisolone",
+      "Total body irradiation before transplant"
+    ],
+    "answer": "B",
+    "reason": "Donor marrow cells promote partial tolerance after alemtuzumab induction.",
+    "explanation": "The protocol used alemtuzumab and steroids for induction, then donor bone marrow infusion around day 14. This allowed low-dose single-drug maintenance in many patients. Reducing drug burden matters because VCA is not life-saving.",
+    "pearl": "Tolerance protocols matter most where transplant is for quality of life."
+  },
+  {
+    "id": "SB059-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 59 · Soft Tissue Transplantation",
+    "topic": "Soft Tissue Transplantation",
+    "stem": "Why are selection criteria for face or hand transplant stricter than for kidney transplant?",
+    "options": [
+      "VCA grafts are harder to match by blood group",
+      "VCA grafts fail within 5 years in most patients",
+      "VCA improves quality of life but not survival",
+      "VCA recipients cannot receive induction therapy"
+    ],
+    "answer": "C",
+    "reason": "Lifelong immunosuppression must be weighed against a non-life-saving benefit.",
+    "explanation": "Candidates need strong psychological stability, motivation and commitment to therapy and drugs. Non-adherence leads to rejection and graft loss. Teams include psychiatrists, social workers and rehabilitation specialists.",
+    "pearl": "In VCA, adherence is as important as surgical technique."
+  },
+  {
+    "id": "SB059-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 59 · Soft Tissue Transplantation",
+    "topic": "Soft Tissue Transplantation",
+    "stem": "Which arteries usually supply a full face transplant?",
+    "options": [
+      "Bilateral vertebral arteries",
+      "Bilateral facial or external carotid arteries",
+      "Bilateral superficial temporal arteries only",
+      "Bilateral internal carotid arteries"
+    ],
+    "answer": "B",
+    "reason": "The face is perfused through branches of the external carotid system.",
+    "explanation": "Facial arteries with external carotid inflow give reliable perfusion across the midline. Venous drainage is by facial veins into the external or internal jugular system. Sensory and motor nerve repair determine function.",
+    "pearl": "External carotid branches carry the whole face."
+  },
+  {
+    "id": "SB059-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 59 · Soft Tissue Transplantation",
+    "topic": "Soft Tissue Transplantation",
+    "stem": "Several years after hand transplant, the graft shows skin atrophy, loss of hair and nails, and narrowing of graft arteries on imaging. What is the diagnosis?",
+    "options": [
+      "Complex regional pain syndrome",
+      "Calcineurin-inhibitor neurotoxicity",
+      "Acute cellular rejection grade I",
+      "Chronic rejection with graft vasculopathy"
+    ],
+    "answer": "D",
+    "reason": "Intimal thickening of graft vessels with adnexal loss signals chronic rejection.",
+    "explanation": "Graft vasculopathy in VCA resembles that in heart transplant and is linked to donor-specific antibodies. It can lead to graft loss. Monitoring includes vascular imaging and DSA testing.",
+    "pearl": "VCA grafts can develop vasculopathy like heart grafts."
+  },
+  {
+    "id": "SB059-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 59 · Soft Tissue Transplantation",
+    "topic": "Soft Tissue Transplantation",
+    "stem": "A face transplant recipient on tacrolimus, mycophenolate and prednisolone develops a skin rash on the graft. Biopsy shows mild perivascular infiltrate without epidermal change. How is this usually treated?",
+    "options": [
+      "Graft amputation and delayed reconstruction",
+      "Stopping systemic immunosuppression for a week",
+      "Topical tacrolimus or clobetasol on the graft",
+      "Thymoglobulin with high-dose steroid pulses"
+    ],
+    "answer": "C",
+    "reason": "Mild skin rejection often responds to topical treatment.",
+    "explanation": "Topical agents work directly on the rejecting skin and spare systemic toxicity. Higher grades with epidermal involvement need pulse steroids and sometimes thymoglobulin. Trough levels and adherence should be checked.",
+    "pearl": "Treat mild VCA rejection locally first."
+  },
+  {
+    "id": "SB059-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 59 · Soft Tissue Transplantation",
+    "topic": "Soft Tissue Transplantation",
+    "stem": "Which tissue in a hand or face allograft is most immunogenic?",
+    "options": [
+      "Skin",
+      "Bone",
+      "Tendon",
+      "Muscle"
+    ],
+    "answer": "A",
+    "reason": "Skin contains many antigen-presenting cells and expresses high levels of HLA.",
+    "explanation": "This is why VCA needs immunosuppression at least as strong as kidney transplant. Bone marrow within the graft may provide some immunomodulating effect. The high immunogenicity also makes skin the best tissue to monitor.",
+    "pearl": "Skin is both the problem and the monitor in VCA."
+  },
+  {
+    "id": "SB060-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 60 · Tumor Biology and Tumor Markers",
+    "topic": "Tumor Biology and Tumor Markers",
+    "stem": "An 8-month-old has bilateral retinoblastoma, and his father had retinoblastoma as a child. Why did this child develop bilateral disease so early?",
+    "options": [
+      "Both RB1 copies were mutated in the father's sperm",
+      "Retinoblastoma is caused by an inherited virus",
+      "RB1 acts as an oncogene, so one copy is enough",
+      "He inherited one RB1 hit, so only one more hit is needed"
+    ],
+    "answer": "D",
+    "reason": "This is Knudson's two-hit hypothesis for tumour suppressor genes.",
+    "explanation": "In the familial form, every retinal cell carries one mutant RB1 copy, so a single somatic hit causes tumour. Sporadic cases need two somatic hits in the same cell, so they are usually unilateral and later. Survivors also risk osteosarcoma.",
+    "pearl": "Early, bilateral or multifocal tumours suggest a germline mutation."
+  },
+  {
+    "id": "SB060-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 60 · Tumor Biology and Tumor Markers",
+    "topic": "Tumor Biology and Tumor Markers",
+    "stem": "A 38-year-old has a right colon cancer. Immunohistochemistry shows loss of MLH1 and PMS2. Which test best separates sporadic cancer from Lynch syndrome before germline testing?",
+    "options": [
+      "BRAF V600E or MLH1 promoter methylation",
+      "Repeat immunohistochemistry on normal mucosa",
+      "KRAS codon 12 mutation testing",
+      "Serum CEA and CA 19-9 levels"
+    ],
+    "answer": "A",
+    "reason": "BRAF mutation or MLH1 hypermethylation points to a sporadic tumour.",
+    "explanation": "Sporadic MSI-high colon cancer usually comes from methylation silencing of MLH1, often with BRAF V600E. If both are negative, germline testing for Lynch syndrome follows. Loss of MSH2 or MSH6 needs germline testing directly.",
+    "pearl": "MLH1 loss: check BRAF and methylation before calling it Lynch."
+  },
+  {
+    "id": "SB060-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 60 · Tumor Biology and Tumor Markers",
+    "topic": "Tumor Biology and Tumor Markers",
+    "stem": "Preoperative CEA was 40 ng/mL. Eight weeks after an R0 colon resection, CEA is 38 ng/mL. What does this suggest?",
+    "options": [
+      "Laboratory error from haemolysis",
+      "Smoking-related false elevation",
+      "Normal delay in CEA clearance",
+      "Residual or occult metastatic disease"
+    ],
+    "answer": "D",
+    "reason": "CEA should normalise within about 4–6 weeks after complete resection.",
+    "explanation": "A persisting high CEA suggests disease left behind, most often in the liver or peritoneum. CT of chest, abdomen and pelvis, and PET-CT if CT is negative, are the next steps. Smoking raises CEA only slightly.",
+    "pearl": "CEA that does not fall after surgery means the cancer is still there."
+  },
+  {
+    "id": "SB060-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 60 · Tumor Biology and Tumor Markers",
+    "topic": "Tumor Biology and Tumor Markers",
+    "stem": "Orchiectomy shows pure seminoma, but serum AFP is 400 ng/mL. How should the patient be managed?",
+    "options": [
+      "Repeat AFP and treat if it doubles",
+      "As a hepatocellular carcinoma",
+      "As a pure seminoma with radiotherapy",
+      "As a non-seminomatous germ cell tumour"
+    ],
+    "answer": "D",
+    "reason": "Pure seminoma does not secrete AFP, so raised AFP means hidden non-seminomatous elements.",
+    "explanation": "The pathology sample may have missed yolk sac or other elements. Management follows NSGCT protocols, which are less radiosensitive and need chemotherapy or RPLND. Mild hCG elevation can occur in seminoma, but AFP cannot.",
+    "pearl": "Raised AFP rules out pure seminoma, whatever the slides say."
+  },
+  {
+    "id": "SB060-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 60 · Tumor Biology and Tumor Markers",
+    "topic": "Tumor Biology and Tumor Markers",
+    "stem": "A patient with a resectable pancreatic head adenocarcinoma has a CA 19-9 below 1 U/mL. What is the most likely explanation?",
+    "options": [
+      "Very early, curable cancer",
+      "Recent biliary stent placement",
+      "Lewis antigen–negative phenotype",
+      "Coexisting obstructive jaundice"
+    ],
+    "answer": "C",
+    "reason": "CA 19-9 is a sialylated Lewis antigen, so Lewis-negative people cannot make it.",
+    "explanation": "About 5–10% of people are Lewis-negative and have undetectable CA 19-9 whatever the tumour burden. Jaundice and cholangitis cause false elevation. CEA or CA 125 can be used to monitor these patients.",
+    "pearl": "Undetectable CA 19-9 is a genotype, not a good sign."
+  },
+  {
+    "id": "SB060-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 60 · Tumor Biology and Tumor Markers",
+    "topic": "Tumor Biology and Tumor Markers",
+    "stem": "A patient on long-term omeprazole has a chromogranin A three times the upper limit of normal, with no tumour on CT or DOTATATE PET. What explains the result?",
+    "options": [
+      "An occult insulinoma below imaging resolution",
+      "Laboratory cross-reaction with omeprazole",
+      "PPI-induced hypergastrinaemia stimulating ECL cells",
+      "Early medullary thyroid carcinoma"
+    ],
+    "answer": "C",
+    "reason": "PPIs raise gastrin, which drives ECL cell growth and chromogranin release.",
+    "explanation": "Stopping PPIs for about 2 weeks before testing avoids false positives. Renal failure, atrophic gastritis and heart failure also raise chromogranin A. It is best used for follow-up of known NETs rather than diagnosis.",
+    "pearl": "Check the drug chart before chasing a high chromogranin A."
+  },
+  {
+    "id": "SB060-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 60 · Tumor Biology and Tumor Markers",
+    "topic": "Tumor Biology and Tumor Markers",
+    "stem": "Four weeks after curative resection of stage II colon cancer, circulating tumour DNA is detectable. What does this indicate?",
+    "options": [
+      "A second primary cancer elsewhere",
+      "A false positive from perioperative blood transfusion",
+      "Normal shedding from the healing anastomosis",
+      "Minimal residual disease with high recurrence risk"
+    ],
+    "answer": "D",
+    "reason": "Postoperative ctDNA reflects micrometastatic disease left after surgery.",
+    "explanation": "In the DYNAMIC trial, ctDNA-guided treatment reduced chemotherapy use in stage II disease without worsening recurrence-free survival. ctDNA-positive patients receive adjuvant chemotherapy. Serial ctDNA can detect recurrence months before imaging.",
+    "pearl": "Detectable ctDNA after surgery means the cancer is not gone."
+  },
+  {
+    "id": "SB060-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 60 · Tumor Biology and Tumor Markers",
+    "topic": "Tumor Biology and Tumor Markers",
+    "stem": "A 30-year-old woman with breast cancer has a germline TP53 mutation (Li–Fraumeni syndrome). Which treatment choice does this most influence?",
+    "options": [
+      "Favouring mastectomy to avoid radiotherapy",
+      "Omitting sentinel node biopsy",
+      "Avoiding all chemotherapy regimens",
+      "Using radiotherapy instead of surgery"
+    ],
+    "answer": "A",
+    "reason": "TP53 carriers are prone to radiation-induced second cancers.",
+    "explanation": "Breast-conserving surgery usually needs whole-breast radiotherapy, so mastectomy is often preferred. Radiotherapy after mastectomy is given only if clearly indicated. Whole-body MRI screening is recommended in these patients.",
+    "pearl": "Li–Fraumeni: minimise radiation exposure."
+  },
+  {
+    "id": "SB060-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 60 · Tumor Biology and Tumor Markers",
+    "topic": "Tumor Biology and Tumor Markers",
+    "stem": "A 25-year-old has hundreds of colorectal adenomas and an osteoma of the mandible. Which gene and pathway are involved?",
+    "options": [
+      "APC in the Wnt/β-catenin pathway",
+      "STK11 in mTOR signalling",
+      "SMAD4 in TGF-β signalling",
+      "MLH1 in DNA mismatch repair"
+    ],
+    "answer": "A",
+    "reason": "This is Gardner syndrome, a variant of familial adenomatous polyposis.",
+    "explanation": "Loss of APC frees β-catenin to drive cell growth through Wnt targets. APC is the gatekeeper of the adenoma–carcinoma sequence. Desmoid tumours are a major cause of death in FAP after colectomy.",
+    "pearl": "APC is the first hit in most colorectal cancers."
+  },
+  {
+    "id": "SB060-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 60 · Tumor Biology and Tumor Markers",
+    "topic": "Tumor Biology and Tumor Markers",
+    "stem": "A woman with metastatic breast cancer has a tumour with HER2 IHC 2+ and no amplification on in situ hybridisation. Which drug is now an option for her?",
+    "options": [
+      "Trastuzumab with pertuzumab",
+      "Tamoxifen with goserelin",
+      "Trastuzumab deruxtecan",
+      "Lapatinib with capecitabine"
+    ],
+    "answer": "C",
+    "reason": "Her tumour is HER2-low, which responds to the antibody–drug conjugate.",
+    "explanation": "HER2-low means IHC 1+, or 2+ with negative ISH. In DESTINY-Breast04, trastuzumab deruxtecan improved survival in this group. Trastuzumab and pertuzumab benefit only HER2-amplified tumours.",
+    "pearl": "HER2-low is a treatable category, not HER2-negative."
+  },
+  {
+    "id": "SB061-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 61 · Tumor Immunology and Immunotherapy",
+    "topic": "Tumor Immunology and Immunotherapy",
+    "stem": "How does ipilimumab enhance anti-tumour T-cell responses?",
+    "options": [
+      "It blocks CTLA-4, which outcompetes CD28 for B7",
+      "It blocks PD-1 on exhausted T cells in tumour",
+      "It activates natural killer cells through CD16",
+      "It depletes regulatory T cells through CD25"
+    ],
+    "answer": "A",
+    "reason": "CTLA-4 binds B7 with higher affinity than CD28 and dampens T-cell priming.",
+    "explanation": "CTLA-4 acts mainly during priming in lymph nodes, while PD-1 acts mainly in tissues on exhausted T cells. Combining both gives higher response rates but more toxicity. Ipilimumab causes more colitis and hypophysitis than PD-1 blockers.",
+    "pearl": "CTLA-4 acts at priming; PD-1 acts at the tumour."
+  },
+  {
+    "id": "SB061-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 61 · Tumor Immunology and Immunotherapy",
+    "topic": "Tumor Immunology and Immunotherapy",
+    "stem": "A patient on ipilimumab and nivolumab has 8 stools a day above baseline with abdominal pain. CT shows colitis without perforation; stool tests are negative. After 3 days of IV methylprednisolone there is no improvement. What is next?",
+    "options": [
+      "Restart nivolumab at a lower dose",
+      "Subtotal colectomy",
+      "Infliximab",
+      "Oral budesonide alone"
+    ],
+    "answer": "C",
+    "reason": "Steroid-refractory immune-related colitis is treated with anti-TNF therapy.",
+    "explanation": "Grade 3 or 4 colitis needs the checkpoint inhibitor held and high-dose steroids. If no response in about 3 days, infliximab or vedolizumab is added. Surgery is reserved for perforation or toxic megacolon.",
+    "pearl": "Immune colitis not settling on steroids: give infliximab, not the knife."
+  },
+  {
+    "id": "SB061-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 61 · Tumor Immunology and Immunotherapy",
+    "topic": "Tumor Immunology and Immunotherapy",
+    "stem": "Ten weeks into ipilimumab for melanoma, a patient has headache, fatigue and hyponatraemia, with low cortisol and low ACTH. He now needs emergency laparotomy. Which drug is essential before surgery?",
+    "options": [
+      "Desmopressin",
+      "Stress-dose hydrocortisone",
+      "Levothyroxine alone",
+      "Fludrocortisone alone"
+    ],
+    "answer": "B",
+    "reason": "Ipilimumab hypophysitis causes secondary adrenal insufficiency.",
+    "explanation": "Without steroid cover, surgical stress can cause adrenal crisis. Thyroxine should not be started before cortisol is replaced. Hypophysitis usually needs lifelong hormone replacement.",
+    "pearl": "Ask about checkpoint inhibitors in any pre-op cancer patient."
+  },
+  {
+    "id": "SB061-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 61 · Tumor Immunology and Immunotherapy",
+    "topic": "Tumor Immunology and Immunotherapy",
+    "stem": "A 35-year-old has locally advanced rectal cancer that is mismatch-repair deficient. Which neoadjuvant treatment achieved a complete clinical response in every patient in a landmark trial?",
+    "options": [
+      "Short-course radiotherapy alone",
+      "PD-1 blockade with dostarlimab",
+      "FOLFOX followed by chemoradiation",
+      "Bevacizumab with capecitabine"
+    ],
+    "answer": "B",
+    "reason": "dMMR tumours carry many neoantigens and respond strongly to PD-1 blockade.",
+    "explanation": "In the Cercek trial, all patients achieved complete clinical response with 6 months of dostarlimab, avoiding surgery and radiation. dMMR rectal cancer responds poorly to standard chemotherapy. MMR testing is now essential before treating rectal cancer.",
+    "pearl": "Test every rectal cancer for MMR before planning treatment."
+  },
+  {
+    "id": "SB061-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 61 · Tumor Immunology and Immunotherapy",
+    "topic": "Tumor Immunology and Immunotherapy",
+    "stem": "After CAR-T cell therapy, a patient has a temperature of 40°C and hypotension needing fluids. Cultures are pending. Which drug targets the main mediator?",
+    "options": [
+      "Infliximab",
+      "Rituximab",
+      "Tocilizumab",
+      "Anakinra"
+    ],
+    "answer": "C",
+    "reason": "Cytokine release syndrome is driven largely by IL-6.",
+    "explanation": "Tocilizumab blocks the IL-6 receptor and treats moderate to severe CRS. Steroids are added for refractory CRS or neurotoxicity. Infection must still be excluded because the patient is immunosuppressed.",
+    "pearl": "CRS after CAR-T: think IL-6."
+  },
+  {
+    "id": "SB061-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 61 · Tumor Immunology and Immunotherapy",
+    "topic": "Tumor Immunology and Immunotherapy",
+    "stem": "Why is a surgeon needed for tumour-infiltrating lymphocyte (TIL) therapy in advanced melanoma?",
+    "options": [
+      "To resect a deposit from which lymphocytes are grown",
+      "To remove the spleen before cell infusion",
+      "To place a hepatic artery infusion pump",
+      "To inject T cells directly into the primary"
+    ],
+    "answer": "A",
+    "reason": "TIL therapy expands the patient's own tumour-infiltrating T cells ex vivo.",
+    "explanation": "A metastasis is resected, lymphocytes are expanded in the lab, and returned after lymphodepleting chemotherapy with IL-2. Lifileucel was approved for melanoma after anti-PD-1 failure. Tumour harvest should be done without spoiling the specimen.",
+    "pearl": "In TIL therapy, the specimen is the drug."
+  },
+  {
+    "id": "SB061-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 61 · Tumor Immunology and Immunotherapy",
+    "topic": "Tumor Immunology and Immunotherapy",
+    "stem": "After 8 weeks of pembrolizumab for metastatic melanoma, a lung nodule has grown by 25%, but the patient feels well and other lesions are stable. What is the best next step?",
+    "options": [
+      "Resect the enlarging nodule urgently",
+      "Stop pembrolizumab and switch to chemotherapy",
+      "Add ipilimumab immediately",
+      "Continue treatment and reimage in 4–8 weeks"
+    ],
+    "answer": "D",
+    "reason": "Early growth on immunotherapy may be pseudoprogression from immune infiltration.",
+    "explanation": "iRECIST labels this unconfirmed progression and requires a repeat scan before calling true progression. Clinical decline should prompt earlier action. Biopsy can help if the picture is unclear.",
+    "pearl": "Confirm progression before stopping immunotherapy in a well patient."
+  },
+  {
+    "id": "SB061-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 61 · Tumor Immunology and Immunotherapy",
+    "topic": "Tumor Immunology and Immunotherapy",
+    "stem": "In resectable stage IIIB–IV melanoma, what did the SWOG S1801 trial show?",
+    "options": [
+      "Pembrolizumab before and after surgery beat adjuvant alone",
+      "Completion node dissection improved overall survival",
+      "Adjuvant interferon matched adjuvant pembrolizumab",
+      "Neoadjuvant chemotherapy improved local control"
+    ],
+    "answer": "A",
+    "reason": "Neoadjuvant PD-1 blockade, while the tumour is in place, improves event-free survival.",
+    "explanation": "Patients received three doses before surgery and 15 after, versus 18 after surgery alone. The tumour in situ acts as an antigen source to prime T cells. Pathological response at surgery also predicts outcome.",
+    "pearl": "Give immunotherapy while the tumour is still there."
+  },
+  {
+    "id": "SB061-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 61 · Tumor Immunology and Immunotherapy",
+    "topic": "Tumor Immunology and Immunotherapy",
+    "stem": "Tumour cells that lose MHC class I expression escape CD8 T cells. Which cells are then better able to kill them?",
+    "options": [
+      "CD4 helper T cells",
+      "Regulatory T cells",
+      "Plasma cells",
+      "Natural killer cells"
+    ],
+    "answer": "D",
+    "reason": "NK cells kill cells that lack self MHC class I.",
+    "explanation": "This is the missing-self hypothesis: inhibitory NK receptors recognise MHC class I. Loss of MHC class I is a common route of resistance to checkpoint inhibitors. NK cell therapies are being developed for such tumours.",
+    "pearl": "Missing self is an NK cell target."
+  },
+  {
+    "id": "SB061-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 61 · Tumor Immunology and Immunotherapy",
+    "topic": "Tumor Immunology and Immunotherapy",
+    "stem": "Which tumour feature led to the first tissue-agnostic approval of a PD-1 inhibitor across solid tumours?",
+    "options": [
+      "KRAS G12C activating mutation",
+      "Germline BRCA2 pathogenic variant",
+      "Mismatch-repair deficiency (MSI-high)",
+      "HER2 gene amplification (ERBB2)"
+    ],
+    "answer": "C",
+    "reason": "MSI-high tumours have a high neoantigen load that the immune system can recognise.",
+    "explanation": "Pembrolizumab was approved in 2017 for any MSI-high or dMMR solid tumour. High tumour mutational burden was later added. PD-L1 expression predicts response in some tumours but is less reliable.",
+    "pearl": "Immunotherapy follows the mutation count, not the organ."
+  },
+  {
+    "id": "SB062-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 62 · Surgical Considerations in Cancer Patients",
+    "topic": "Surgical Considerations in Cancer Patients",
+    "stem": "After open anterior resection for rectal cancer, how long should LMWH thromboprophylaxis be continued?",
+    "options": [
+      "Until discharge only",
+      "7–10 days",
+      "4 weeks",
+      "6 months"
+    ],
+    "answer": "C",
+    "reason": "Extended prophylaxis after major abdominal or pelvic cancer surgery reduces VTE.",
+    "explanation": "Cancer, pelvic surgery and reduced mobility make VTE risk persist for weeks after discharge. Guidelines recommend 4 weeks of LMWH after major abdominopelvic cancer surgery, open or laparoscopic. Bleeding risk should be reviewed before discharge.",
+    "pearl": "Cancer surgery VTE risk lasts weeks after discharge."
+  },
+  {
+    "id": "SB062-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 62 · Surgical Considerations in Cancer Patients",
+    "topic": "Surgical Considerations in Cancer Patients",
+    "stem": "During induction chemotherapy for AML, a patient with a neutrophil count of 200/µL has fever and right lower quadrant pain. CT shows caecal wall thickening of 12 mm with no free air. What is the best management?",
+    "options": [
+      "Urgent right hemicolectomy with ileostomy",
+      "Bowel rest, broad-spectrum antibiotics and G-CSF",
+      "Laparoscopic appendicectomy",
+      "Colonoscopy with caecal biopsy"
+    ],
+    "answer": "B",
+    "reason": "Neutropenic enterocolitis is managed conservatively unless complications occur.",
+    "explanation": "Antibiotics must cover Gram-negative bacteria and anaerobes. Surgery is for perforation, uncontrolled bleeding or deterioration despite treatment. Colonoscopy risks perforation of the inflamed bowel.",
+    "pearl": "Neutropenic caecal thickening: treat medically and watch closely."
+  },
+  {
+    "id": "SB062-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 62 · Surgical Considerations in Cancer Patients",
+    "topic": "Surgical Considerations in Cancer Patients",
+    "stem": "A patient has received 6 cycles of FOLFIRI for colorectal liver metastases before planned major hepatectomy. Which chemotherapy-related liver injury most increases post-operative mortality?",
+    "options": [
+      "Sinusoidal obstruction from oxaliplatin",
+      "Steatohepatitis from irinotecan",
+      "Cholestatic hepatitis from 5-FU",
+      "Biliary sclerosis from bevacizumab"
+    ],
+    "answer": "B",
+    "reason": "Irinotecan-associated steatohepatitis has been linked to higher 90-day mortality.",
+    "explanation": "Oxaliplatin causes sinusoidal obstruction syndrome (blue liver), which raises bleeding and morbidity. Limiting preoperative cycles and allowing a gap before surgery reduce injury. Future liver remnant volume targets should be higher after heavy chemotherapy.",
+    "pearl": "Irinotecan fattens the liver; oxaliplatin blues it."
+  },
+  {
+    "id": "SB062-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 62 · Surgical Considerations in Cancer Patients",
+    "topic": "Surgical Considerations in Cancer Patients",
+    "stem": "A patient with diffuse peritoneal carcinomatosis and ascites has a multilevel small-bowel obstruction. What is the best palliative procedure?",
+    "options": [
+      "Percutaneous venting gastrostomy",
+      "Multiple enteral stents",
+      "Resection of all involved bowel",
+      "Small-bowel bypass of the obstructed segments"
+    ],
+    "answer": "A",
+    "reason": "Venting relieves vomiting without major surgery when obstruction is at many levels.",
+    "explanation": "Surgery for multilevel malignant obstruction has high mortality and little benefit. Octreotide, antiemetics and steroids help control symptoms. Ascites may need draining before gastrostomy to reduce leaks.",
+    "pearl": "Multiple obstruction points: vent, do not operate."
+  },
+  {
+    "id": "SB062-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 62 · Surgical Considerations in Cancer Patients",
+    "topic": "Surgical Considerations in Cancer Patients",
+    "stem": "A patient has a recurrent malignant pleural effusion. After thoracentesis, the lung does not re-expand (trapped lung). What is the best option?",
+    "options": [
+      "Repeated therapeutic thoracentesis",
+      "Open decortication",
+      "Talc pleurodesis by thoracoscopy",
+      "Tunnelled indwelling pleural catheter"
+    ],
+    "answer": "D",
+    "reason": "Pleurodesis fails if the pleural surfaces cannot touch.",
+    "explanation": "An indwelling catheter lets patients drain at home and sometimes achieves auto-pleurodesis. It avoids hospital stays in patients with limited life expectancy. Decortication is too morbid in this setting.",
+    "pearl": "Trapped lung: catheter, not talc."
+  },
+  {
+    "id": "SB062-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 62 · Surgical Considerations in Cancer Patients",
+    "topic": "Surgical Considerations in Cancer Patients",
+    "stem": "A chemotherapy port placed via the left subclavian vein flushes only when the arm is raised. Chest X-ray shows narrowing of the catheter between the clavicle and first rib. What is the risk?",
+    "options": [
+      "Superior vena cava syndrome",
+      "Pneumothorax",
+      "Catheter fracture and embolism",
+      "Brachial plexus palsy"
+    ],
+    "answer": "C",
+    "reason": "This is pinch-off syndrome, which leads to catheter fracture.",
+    "explanation": "Repeated compression between the clavicle and first rib damages the catheter. It should be removed; fragments that embolise can be retrieved endovascularly. A more lateral subclavian or internal jugular approach avoids it.",
+    "pearl": "Positional flushing of a subclavian port means pinch-off."
+  },
+  {
+    "id": "SB062-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 62 · Surgical Considerations in Cancer Patients",
+    "topic": "Surgical Considerations in Cancer Patients",
+    "stem": "Before giving rasburicase for tumour lysis syndrome, which test should be checked?",
+    "options": [
+      "Serum ferritin",
+      "G6PD activity",
+      "Coombs test",
+      "Serum lipase"
+    ],
+    "answer": "B",
+    "reason": "Rasburicase produces hydrogen peroxide, which causes haemolysis in G6PD deficiency.",
+    "explanation": "It can also cause methaemoglobinaemia in these patients. Allopurinol is used if G6PD deficiency is present. Hyperkalaemia, hyperphosphataemia and hypocalcaemia also need treatment.",
+    "pearl": "Check G6PD before rasburicase, especially in at-risk populations."
+  },
+  {
+    "id": "SB062-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 62 · Surgical Considerations in Cancer Patients",
+    "topic": "Surgical Considerations in Cancer Patients",
+    "stem": "A patient on bevacizumab for metastatic colon cancer is scheduled for elective liver resection. How long should bevacizumab be stopped before surgery?",
+    "options": [
+      "At least 24 hours",
+      "At least 1 week",
+      "At least 6 weeks",
+      "At least 6 months"
+    ],
+    "answer": "C",
+    "reason": "Bevacizumab has a half-life of about 20 days and impairs wound healing.",
+    "explanation": "VEGF blockade increases wound dehiscence, bleeding and anastomotic leak. It is restarted at least 4 weeks after surgery once the wound has healed. GI perforation is a known complication.",
+    "pearl": "Stop bevacizumab 6 weeks before and restart 4 weeks after surgery."
+  },
+  {
+    "id": "SB062-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 62 · Surgical Considerations in Cancer Patients",
+    "topic": "Surgical Considerations in Cancer Patients",
+    "stem": "A patient with metastatic lung cancer develops back pain and leg weakness over 24 hours. MRI shows single-level cord compression. Expected survival is over 3 months. What is the best treatment?",
+    "options": [
+      "Steroids, bed rest and analgesia only",
+      "Steroids and chemotherapy without surgery",
+      "Steroids and radiotherapy without surgery",
+      "Steroids, decompression, then radiotherapy"
+    ],
+    "answer": "D",
+    "reason": "Surgery plus radiotherapy preserves walking better than radiotherapy alone.",
+    "explanation": "Patchell's trial showed more patients kept or regained ambulation after decompression followed by radiation. Radiosensitive tumours such as lymphoma and myeloma were excluded. Paraplegia for over 48 hours predicts poor recovery.",
+    "pearl": "Cord compression is an emergency measured in hours."
+  },
+  {
+    "id": "SB062-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 62 · Surgical Considerations in Cancer Patients",
+    "topic": "Surgical Considerations in Cancer Patients",
+    "stem": "A patient has facial swelling and distended neck veins from a mediastinal mass, without stridor. No tissue diagnosis is available. Why should steroids be avoided before biopsy?",
+    "options": [
+      "They cause tumour lysis in carcinoma",
+      "They worsen the SVC obstruction",
+      "They may obscure lymphoma histology",
+      "They increase biopsy bleeding risk"
+    ],
+    "answer": "C",
+    "reason": "Steroids can shrink lymphoma and prevent diagnosis.",
+    "explanation": "SVC syndrome without airway or brain compromise is not an emergency that requires treatment before diagnosis. Endovascular stenting gives rapid symptom relief if needed. Biopsy is done by mediastinoscopy, EBUS or image-guided core.",
+    "pearl": "Get tissue first in SVC syndrome without airway threat."
+  },
+  {
+    "id": "SB063-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 63 · Melanoma and Cutaneous Malignancies",
+    "topic": "Melanoma and Cutaneous Malignancies",
+    "stem": "Excision biopsy of a back lesion shows melanoma, Breslow thickness 1.6 mm, non-ulcerated. The neck, axillae and groins are clinically normal. What is the correct surgical plan?",
+    "options": [
+      "1 cm wide excision without nodal staging",
+      "2 cm excision with elective node dissection",
+      "1–2 cm wide excision with sentinel node biopsy",
+      "3 cm excision with sentinel node biopsy"
+    ],
+    "answer": "C",
+    "reason": "Tumours 1–2 mm need 1–2 cm margins, and over 1 mm warrants sentinel node biopsy.",
+    "explanation": "Margins: in situ 0.5–1 cm; up to 1 mm, 1 cm; 1–2 mm, 1–2 cm; over 2 mm, 2 cm. Wider margins do not improve survival. Elective node dissection has been replaced by sentinel node biopsy.",
+    "pearl": "Thickness sets the margin; over 1 mm means sentinel node."
+  },
+  {
+    "id": "SB063-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 63 · Melanoma and Cutaneous Malignancies",
+    "topic": "Melanoma and Cutaneous Malignancies",
+    "stem": "A patient with a 1.4-mm trunk melanoma has a 0.5-mm metastatic deposit in one sentinel node. What is the recommended management of the nodal basin?",
+    "options": [
+      "Repeat sentinel node biopsy at 6 months",
+      "Radiotherapy to the nodal basin",
+      "Completion lymph node dissection",
+      "Nodal ultrasound surveillance"
+    ],
+    "answer": "D",
+    "reason": "MSLT-II showed completion dissection did not improve melanoma-specific survival.",
+    "explanation": "Dissection improved regional control but added lymphoedema. Ultrasound surveillance with dissection only for nodal recurrence is now standard. Stage III patients are considered for adjuvant immunotherapy or targeted therapy.",
+    "pearl": "A positive sentinel node no longer means a full dissection."
+  },
+  {
+    "id": "SB063-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 63 · Melanoma and Cutaneous Malignancies",
+    "topic": "Melanoma and Cutaneous Malignancies",
+    "stem": "A 60-year-old has a widening dark band in the nail of the great toe, with pigment spreading onto the proximal nail fold. What is the next step?",
+    "options": [
+      "Dermoscopy review in 6 months",
+      "Amputation of the toe at the MTP joint",
+      "Shave biopsy of the pigmented nail fold",
+      "Nail matrix biopsy after removing the nail plate"
+    ],
+    "answer": "D",
+    "reason": "Pigment spreading to the nail fold (Hutchinson's sign) suggests subungual melanoma.",
+    "explanation": "The biopsy must include the matrix, where the melanocytes are. Shave biopsies and waiting both delay diagnosis. Amputation is decided only after histology, and functional surgery is used for in situ disease.",
+    "pearl": "Hutchinson's sign means biopsy the matrix now."
+  },
+  {
+    "id": "SB063-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 63 · Melanoma and Cutaneous Malignancies",
+    "topic": "Melanoma and Cutaneous Malignancies",
+    "stem": "A 75-year-old has a fast-growing red nodule on the cheek. Biopsy shows small blue cells that are CK20-positive in a paranuclear dot pattern and TTF-1 negative. What is the appropriate next step?",
+    "options": [
+      "Wide excision with sentinel node biopsy",
+      "CT chest to find a lung primary",
+      "Mohs surgery without nodal staging",
+      "Observation, as most regress spontaneously"
+    ],
+    "answer": "A",
+    "reason": "This is Merkel cell carcinoma, which spreads early to nodes.",
+    "explanation": "TTF-1 negativity separates it from metastatic small-cell lung cancer. Sentinel node biopsy is advised for all clinically node-negative patients. Merkel cell carcinoma is radiosensitive and responds to PD-1 blockade.",
+    "pearl": "CK20 dot-positive, TTF-1 negative: Merkel cell."
+  },
+  {
+    "id": "SB063-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 63 · Melanoma and Cutaneous Malignancies",
+    "topic": "Melanoma and Cutaneous Malignancies",
+    "stem": "After excision of a cutaneous squamous cell carcinoma of the temple with clear margins, histology shows invasion of a named nerve. What is the best next step?",
+    "options": [
+      "Elective neck dissection alone",
+      "Topical 5-fluorouracil to the scar",
+      "Observation with yearly skin checks",
+      "Adjuvant radiotherapy along the nerve"
+    ],
+    "answer": "D",
+    "reason": "Perineural invasion of a named nerve is a high-risk feature needing adjuvant radiation.",
+    "explanation": "Tumour can track along the nerve towards the skull base. MRI helps assess the extent of perineural spread. Immunosuppressed patients have higher risk of recurrence and nodal spread.",
+    "pearl": "Named nerve involvement means radiate the nerve pathway."
+  },
+  {
+    "id": "SB063-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 63 · Melanoma and Cutaneous Malignancies",
+    "topic": "Melanoma and Cutaneous Malignancies",
+    "stem": "A 2-cm morpheaform basal cell carcinoma involves the nasal ala. What is the best treatment?",
+    "options": [
+      "Topical imiquimod",
+      "Cryotherapy",
+      "Wide local excision with 4 mm margin",
+      "Mohs micrographic surgery"
+    ],
+    "answer": "D",
+    "reason": "Mohs examines the full margin and spares tissue in high-risk sites.",
+    "explanation": "Morpheaform BCC has poorly defined, infiltrative borders and high recurrence after standard excision. The central face (H-zone) is a high-risk site. Topical and destructive treatments are for superficial BCC.",
+    "pearl": "Infiltrative BCC on the central face: Mohs."
+  },
+  {
+    "id": "SB063-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 63 · Melanoma and Cutaneous Malignancies",
+    "topic": "Melanoma and Cutaneous Malignancies",
+    "stem": "A patient has multiple in-transit melanoma deposits on the lower leg that cannot all be excised, with no distant disease. Which regional treatment delivers high-dose melphalan to the limb?",
+    "options": [
+      "Isolated limb infusion or perfusion",
+      "Hepatic artery infusion pump",
+      "Intralesional BCG injection",
+      "External beam radiotherapy"
+    ],
+    "answer": "A",
+    "reason": "The limb's circulation is isolated so high drug doses avoid systemic toxicity.",
+    "explanation": "Isolated limb perfusion uses an open bypass circuit with heat; isolated limb infusion uses percutaneous catheters. Intralesional T-VEC and systemic immunotherapy are other options. Limb toxicity and compartment syndrome need monitoring.",
+    "pearl": "In-transit limb disease can be treated regionally."
+  },
+  {
+    "id": "SB063-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 63 · Melanoma and Cutaneous Malignancies",
+    "topic": "Melanoma and Cutaneous Malignancies",
+    "stem": "After complete resection of stage IIIB BRAF V600E–mutant melanoma, what adjuvant treatment is recommended?",
+    "options": [
+      "Observation, as adjuvant therapy adds nothing",
+      "Vemurafenib monotherapy for 3 months only",
+      "Dabrafenib plus trametinib or anti-PD-1 for 1 year",
+      "High-dose interferon alfa for up to 5 years"
+    ],
+    "answer": "C",
+    "reason": "Both targeted therapy and PD-1 blockade reduce relapse in resected stage III disease.",
+    "explanation": "COMBI-AD showed benefit for dabrafenib plus trametinib, while nivolumab and pembrolizumab also improve relapse-free survival. Interferon has been abandoned because of toxicity and small benefit. Single-agent BRAF inhibitors cause rapid resistance.",
+    "pearl": "BRAF status opens a targeted option but does not mandate it."
+  },
+  {
+    "id": "SB063-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 63 · Melanoma and Cutaneous Malignancies",
+    "topic": "Melanoma and Cutaneous Malignancies",
+    "stem": "Which melanoma should be offered sentinel node biopsy?",
+    "options": [
+      "Melanoma in situ 2 cm in diameter",
+      "1.2 mm thick, non-ulcerated, on the thigh",
+      "Lentigo maligna on the cheek, in situ",
+      "0.5 mm thick, non-ulcerated, no mitoses"
+    ],
+    "answer": "B",
+    "reason": "Melanomas thicker than 1 mm (T2 and above) should be offered SLNB.",
+    "explanation": "T1b melanomas (0.8–1.0 mm, or under 0.8 mm with ulceration) should be discussed for SLNB. Thin T1a melanomas have a positivity rate under 5%. In situ disease does not metastasise to nodes.",
+    "pearl": "Thickness over 1 mm is the clear line for sentinel node biopsy."
+  },
+  {
+    "id": "SB063-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 63 · Melanoma and Cutaneous Malignancies",
+    "topic": "Melanoma and Cutaneous Malignancies",
+    "stem": "What is the most common subtype of melanoma in Indian patients?",
+    "options": [
+      "Lentigo maligna melanoma",
+      "Acral lentiginous melanoma",
+      "Desmoplastic melanoma",
+      "Superficial spreading melanoma"
+    ],
+    "answer": "B",
+    "reason": "In darker-skinned populations, acral and mucosal melanomas predominate.",
+    "explanation": "Acral melanomas occur on palms, soles and nail beds and are not linked to UV exposure. They are often diagnosed late, with thicker tumours. KIT mutations are more common, and BRAF mutations less common.",
+    "pearl": "In Indian patients, look at the soles and nails."
+  },
+  {
+    "id": "SB064-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 64 · Sarcomas of the Soft Tissues, Retroperitoneum, and Bone",
+    "topic": "Sarcomas of the Soft Tissues, Retroperitoneum, and Bone",
+    "stem": "A 45-year-old has a 6-cm firm mass deep to the fascia of the thigh. MRI suggests a soft tissue sarcoma. What is the next step?",
+    "options": [
+      "Excision biopsy with a 1-cm margin",
+      "Fine-needle aspiration cytology alone",
+      "Image-guided core biopsy in the line of future resection",
+      "Incisional biopsy through a transverse incision"
+    ],
+    "answer": "C",
+    "reason": "Core biopsy gives grade and subtype while keeping the tract resectable.",
+    "explanation": "The tract must be excised with the tumour, so it should lie in the planned incision. Transverse incisions and excision biopsies contaminate more tissue. FNA rarely gives enough tissue to grade and type a sarcoma.",
+    "pearl": "Biopsy a sarcoma the way you will resect it."
+  },
+  {
+    "id": "SB064-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 64 · Sarcomas of the Soft Tissues, Retroperitoneum, and Bone",
+    "topic": "Sarcomas of the Soft Tissues, Retroperitoneum, and Bone",
+    "stem": "A thigh 'lipoma' was shelled out at another hospital. Histology shows myxofibrosarcoma with positive margins. What is the next step?",
+    "options": [
+      "Observation with MRI of the thigh every 3 months",
+      "Radiotherapy alone to the scar and tumour bed",
+      "MRI, then re-excision of scar and tumour bed",
+      "Doxorubicin chemotherapy without further surgery"
+    ],
+    "answer": "C",
+    "reason": "Unplanned excisions often leave residual tumour that needs re-excision.",
+    "explanation": "Residual disease is found in many re-excision specimens. Re-excision with or without radiotherapy improves local control. Myxofibrosarcoma spreads along fascial planes, so margins need to be generous.",
+    "pearl": "Any deep or over 5 cm 'lipoma' should be imaged before excision."
+  },
+  {
+    "id": "SB064-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 64 · Sarcomas of the Soft Tissues, Retroperitoneum, and Bone",
+    "topic": "Sarcomas of the Soft Tissues, Retroperitoneum, and Bone",
+    "stem": "Compared with postoperative radiotherapy for extremity sarcoma, what does preoperative radiotherapy cause more of?",
+    "options": [
+      "Early wound complications",
+      "Limb oedema at 2 years",
+      "Late fibrosis and joint stiffness",
+      "Local recurrence"
+    ],
+    "answer": "A",
+    "reason": "Preoperative radiation causes more wound healing problems but less late toxicity.",
+    "explanation": "In the Canadian SR2 trial, wound complications were about twice as common after preoperative radiation. Preoperative radiation uses a lower dose and smaller field, so fibrosis and oedema are less. Local control is similar.",
+    "pearl": "Preop RT: worse wounds, better limbs long term."
+  },
+  {
+    "id": "SB064-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 64 · Sarcomas of the Soft Tissues, Retroperitoneum, and Bone",
+    "topic": "Sarcomas of the Soft Tissues, Retroperitoneum, and Bone",
+    "stem": "In the STRASS trial for retroperitoneal sarcoma, what was the effect of preoperative radiotherapy?",
+    "options": [
+      "More R0 resections and fewer local recurrences",
+      "Improved overall survival for all subtypes",
+      "Higher postoperative mortality than surgery alone",
+      "No overall improvement in abdominal recurrence-free survival"
+    ],
+    "answer": "D",
+    "reason": "Preoperative RT did not improve the primary outcome overall.",
+    "explanation": "A possible benefit was seen in liposarcoma subgroups but not in leiomyosarcoma. Distant recurrence drives outcome in leiomyosarcoma, so systemic therapy matters more. Complete resection remains the key treatment.",
+    "pearl": "Surgery, not radiotherapy, controls retroperitoneal sarcoma."
+  },
+  {
+    "id": "SB064-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 64 · Sarcomas of the Soft Tissues, Retroperitoneum, and Bone",
+    "topic": "Sarcomas of the Soft Tissues, Retroperitoneum, and Bone",
+    "stem": "A 25-cm retroperitoneal well-differentiated liposarcoma is adherent to the left kidney and descending colon without invading them. What is the best operation?",
+    "options": [
+      "Enucleation of the tumour alone",
+      "En bloc resection with kidney and colon",
+      "Biopsy only, then chemotherapy",
+      "Debulking with radiotherapy afterwards"
+    ],
+    "answer": "B",
+    "reason": "Compartmental resection of adherent organs lowers local recurrence.",
+    "explanation": "Well-differentiated liposarcoma blends with normal fat, so margins are hard to see. Local recurrence is the main cause of death. Kidney function should be checked before planning nephrectomy.",
+    "pearl": "Resect retroperitoneal liposarcoma with its neighbours."
+  },
+  {
+    "id": "SB064-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 64 · Sarcomas of the Soft Tissues, Retroperitoneum, and Bone",
+    "topic": "Sarcomas of the Soft Tissues, Retroperitoneum, and Bone",
+    "stem": "Which soft tissue sarcoma subtype warrants evaluation of regional lymph nodes?",
+    "options": [
+      "Leiomyosarcoma",
+      "Epithelioid sarcoma",
+      "Liposarcoma",
+      "Desmoid tumour"
+    ],
+    "answer": "B",
+    "reason": "Epithelioid sarcoma spreads to lymph nodes more often than most sarcomas.",
+    "explanation": "Others with nodal spread include clear cell sarcoma, angiosarcoma, rhabdomyosarcoma and synovial sarcoma. Most sarcomas spread through the blood to the lungs. Sentinel node biopsy may be used for these subtypes.",
+    "pearl": "Remember SCARE for sarcomas that reach nodes."
+  },
+  {
+    "id": "SB064-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 64 · Sarcomas of the Soft Tissues, Retroperitoneum, and Bone",
+    "topic": "Sarcomas of the Soft Tissues, Retroperitoneum, and Bone",
+    "stem": "A patient has a myxoid liposarcoma of the thigh. Besides CT chest, what staging imaging is recommended?",
+    "options": [
+      "Whole-spine MRI",
+      "PET-CT",
+      "Brain MRI",
+      "Bone scan"
+    ],
+    "answer": "A",
+    "reason": "Myxoid liposarcoma spreads to unusual sites, especially bone and the spine.",
+    "explanation": "These deposits are often missed by CT and bone scan. Soft tissue and retroperitoneal deposits also occur. Myxoid liposarcoma is very radiosensitive.",
+    "pearl": "Myxoid liposarcoma: image the spine."
+  },
+  {
+    "id": "SB064-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 64 · Sarcomas of the Soft Tissues, Retroperitoneum, and Bone",
+    "topic": "Sarcomas of the Soft Tissues, Retroperitoneum, and Bone",
+    "stem": "A 30-year-old woman has a 5-cm desmoid tumour in the rectus abdominis that appeared after pregnancy. It causes no symptoms. What is the first management?",
+    "options": [
+      "Wide excision with mesh repair",
+      "Active surveillance with MRI",
+      "Doxorubicin-based chemotherapy",
+      "Radiotherapy to the abdominal wall"
+    ],
+    "answer": "B",
+    "reason": "Many desmoids stabilise or regress without treatment.",
+    "explanation": "Surgery is no longer first-line because recurrence is high and many tumours do not grow. Treatment is reserved for progression or symptoms. Sorafenib, nirogacestat and low-dose chemotherapy are options.",
+    "pearl": "Watch desmoids first."
+  },
+  {
+    "id": "SB064-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 64 · Sarcomas of the Soft Tissues, Retroperitoneum, and Bone",
+    "topic": "Sarcomas of the Soft Tissues, Retroperitoneum, and Bone",
+    "stem": "After neoadjuvant chemotherapy and limb-salvage surgery for osteosarcoma, which factor best predicts survival?",
+    "options": [
+      "Percentage of tumour necrosis in the specimen",
+      "Patient age at diagnosis",
+      "Tumour size on initial MRI",
+      "Serum alkaline phosphatase at diagnosis"
+    ],
+    "answer": "A",
+    "reason": "Necrosis of 90% or more defines a good histological response.",
+    "explanation": "Good responders have much better survival than poor responders. Changing chemotherapy for poor responders has not clearly improved outcomes. Limb salvage is possible in most patients.",
+    "pearl": "In osteosarcoma, the specimen grades the chemotherapy."
+  },
+  {
+    "id": "SB064-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 64 · Sarcomas of the Soft Tissues, Retroperitoneum, and Bone",
+    "topic": "Sarcomas of the Soft Tissues, Retroperitoneum, and Bone",
+    "stem": "A 14-year-old has a femoral diaphyseal lesion with onion-skin periosteal reaction. Biopsy shows small round blue cells that are CD99-positive. Which translocation is expected?",
+    "options": [
+      "t(2;13) PAX3–FOXO1",
+      "t(X;18) SS18–SSX",
+      "t(12;16) FUS–DDIT3",
+      "t(11;22) EWSR1–FLI1"
+    ],
+    "answer": "D",
+    "reason": "This is Ewing sarcoma.",
+    "explanation": "t(X;18) is synovial sarcoma, t(12;16) is myxoid liposarcoma and t(2;13) is alveolar rhabdomyosarcoma. Ewing sarcoma is treated with chemotherapy plus surgery or radiotherapy. It is radiosensitive, unlike osteosarcoma.",
+    "pearl": "Each translocation points to one sarcoma."
+  },
+  {
+    "id": "SB065-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 65 · Gastrointestinal Stromal Tumors",
+    "topic": "Gastrointestinal Stromal Tumors",
+    "stem": "A patient has metastatic gastric GIST with a PDGFRA exon 18 D842V mutation. Which drug should be used?",
+    "options": [
+      "Avapritinib",
+      "Imatinib 800 mg",
+      "Imatinib 400 mg",
+      "Sunitinib"
+    ],
+    "answer": "A",
+    "reason": "D842V is resistant to imatinib but sensitive to avapritinib.",
+    "explanation": "In the NAVIGATOR trial, avapritinib gave high response rates in D842V-mutant GIST. Mutation testing should be done before starting therapy. D842V GISTs are often indolent, gastric and epithelioid.",
+    "pearl": "Always genotype GIST before choosing a drug."
+  },
+  {
+    "id": "SB065-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 65 · Gastrointestinal Stromal Tumors",
+    "topic": "Gastrointestinal Stromal Tumors",
+    "stem": "A patient has metastatic small-bowel GIST with a KIT exon 9 mutation. What imatinib dose is recommended?",
+    "options": [
+      "100 mg daily",
+      "200 mg daily",
+      "400 mg daily",
+      "800 mg daily"
+    ],
+    "answer": "D",
+    "reason": "Exon 9 mutations respond better to the higher dose.",
+    "explanation": "Pooled analyses showed longer progression-free survival with 800 mg in exon 9 disease. Exon 11 mutations respond well to 400 mg. Exon 9 GISTs are usually in the small bowel.",
+    "pearl": "KIT exon 9: double the imatinib."
+  },
+  {
+    "id": "SB065-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 65 · Gastrointestinal Stromal Tumors",
+    "topic": "Gastrointestinal Stromal Tumors",
+    "stem": "After complete resection of a high-risk KIT exon 11 gastric GIST, how long should adjuvant imatinib be given?",
+    "options": [
+      "6 months",
+      "1 year",
+      "3 years",
+      "Lifelong"
+    ],
+    "answer": "C",
+    "reason": "The SSG XVIII trial showed 3 years improved survival over 1 year.",
+    "explanation": "Recurrence often follows stopping imatinib, so longer durations are being studied. Low-risk GISTs do not need adjuvant therapy. D842V-mutant tumours do not benefit from imatinib.",
+    "pearl": "High-risk GIST: 3 years of imatinib."
+  },
+  {
+    "id": "SB065-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 65 · Gastrointestinal Stromal Tumors",
+    "topic": "Gastrointestinal Stromal Tumors",
+    "stem": "Which feature places a resected GIST in the high-risk group regardless of size and mitotic count?",
+    "options": [
+      "Gastric location",
+      "CD117 positivity",
+      "Epithelioid histology",
+      "Tumour rupture"
+    ],
+    "answer": "D",
+    "reason": "Rupture spills tumour cells into the peritoneum.",
+    "explanation": "In the modified NIH (Joensuu) criteria, rupture defines high risk. Size, mitoses per 5 mm² and site set the risk otherwise. Gastric GISTs carry lower risk than small-bowel GISTs of the same size.",
+    "pearl": "Handle GISTs gently; rupture changes the prognosis."
+  },
+  {
+    "id": "SB065-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 65 · Gastrointestinal Stromal Tumors",
+    "topic": "Gastrointestinal Stromal Tumors",
+    "stem": "A 19-year-old woman has multifocal gastric GISTs, lymph node involvement and a pulmonary chondroma. Which statement about her tumour is true?",
+    "options": [
+      "It carries a KIT exon 11 mutation and responds well",
+      "It usually arises in the small bowel or rectum",
+      "It is SDH-deficient and responds poorly to imatinib",
+      "Nodes are never involved, so dissection is not needed"
+    ],
+    "answer": "C",
+    "reason": "This is Carney triad, with SDH-deficient GIST.",
+    "explanation": "SDH-deficient GISTs occur in young patients, are gastric and multifocal, and spread to nodes. They lack KIT and PDGFRA mutations and resist imatinib. Carney–Stratakis syndrome links GIST with paraganglioma.",
+    "pearl": "Young patient, gastric, multifocal GIST with nodes: test SDH."
+  },
+  {
+    "id": "SB065-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 65 · Gastrointestinal Stromal Tumors",
+    "topic": "Gastrointestinal Stromal Tumors",
+    "stem": "A patient with metastatic GIST progresses on imatinib 400 mg and then on 800 mg. What is the standard second-line drug?",
+    "options": [
+      "Ripretinib",
+      "Avapritinib",
+      "Sunitinib",
+      "Regorafenib"
+    ],
+    "answer": "C",
+    "reason": "Sunitinib is approved second-line after imatinib failure.",
+    "explanation": "Regorafenib is third-line and ripretinib fourth-line. Secondary KIT mutations cause most imatinib resistance. Surgery can remove limited areas of progression in selected patients.",
+    "pearl": "Imatinib, sunitinib, regorafenib, ripretinib: know the sequence."
+  },
+  {
+    "id": "SB065-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 65 · Gastrointestinal Stromal Tumors",
+    "topic": "Gastrointestinal Stromal Tumors",
+    "stem": "EUS shows a 1.5-cm gastric subepithelial lesion arising from the muscularis propria, with regular borders and no cystic change. What is the management?",
+    "options": [
+      "Imatinib for 3 months, then reassess",
+      "Laparoscopic wedge resection now",
+      "Partial gastrectomy with lymph node dissection",
+      "EUS surveillance at 6–12 months"
+    ],
+    "answer": "D",
+    "reason": "Small gastric GISTs without high-risk features can be watched.",
+    "explanation": "High-risk EUS features are irregular borders, cystic spaces, ulceration, echogenic foci and heterogeneity. Growth or new features prompt resection. Small-bowel and rectal GISTs are resected regardless of size.",
+    "pearl": "Under 2 cm and bland in the stomach: watch with EUS."
+  },
+  {
+    "id": "SB065-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 65 · Gastrointestinal Stromal Tumors",
+    "topic": "Gastrointestinal Stromal Tumors",
+    "stem": "A 9-cm rectal GIST lies close to the anal sphincter. Biopsy confirms a KIT exon 11 mutation. What is the best next step?",
+    "options": [
+      "Neoadjuvant imatinib, then resection",
+      "Transanal enucleation",
+      "Radiotherapy, then local excision",
+      "Abdominoperineal resection now"
+    ],
+    "answer": "A",
+    "reason": "Shrinking the tumour may allow a sphincter-preserving operation.",
+    "explanation": "Neoadjuvant imatinib for 6–12 months is used when upfront surgery would be mutilating. Response is monitored with CT or MRI and surgery is done at maximal response. Enucleation risks rupture and recurrence.",
+    "pearl": "Shrink large GISTs in difficult sites first."
+  },
+  {
+    "id": "SB065-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 65 · Gastrointestinal Stromal Tumors",
+    "topic": "Gastrointestinal Stromal Tumors",
+    "stem": "After 2 months of imatinib, CT shows a GIST liver metastasis is unchanged in size, but its attenuation has fallen from 80 to 40 HU. How should this be interpreted?",
+    "options": [
+      "Early progression with necrosis",
+      "Stable disease needing a drug change",
+      "Pseudoprogression from oedema",
+      "Good response by Choi criteria"
+    ],
+    "answer": "D",
+    "reason": "A fall in density of 15% or more, or size by 10%, defines response by Choi criteria.",
+    "explanation": "GIST metastases often become cystic and low-density on treatment before shrinking. RECIST underestimates response because it uses size only. A new nodule within a treated lesion suggests resistance.",
+    "pearl": "In GIST, look at the density, not just the size."
+  },
+  {
+    "id": "SB065-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 65 · Gastrointestinal Stromal Tumors",
+    "topic": "Gastrointestinal Stromal Tumors",
+    "stem": "A gastric spindle-cell tumour is CD117 negative but DOG1 positive. Which mutation is most likely?",
+    "options": [
+      "KIT exon 11 mutation",
+      "PDGFRA mutation",
+      "NF1 mutation",
+      "BRAF V600E mutation"
+    ],
+    "answer": "B",
+    "reason": "PDGFRA-mutant GISTs often have weak or absent CD117 staining.",
+    "explanation": "DOG1 is positive in most GISTs, including those negative for CD117. These tumours are often gastric and epithelioid. Mutation testing guides treatment choice.",
+    "pearl": "DOG1 catches the GISTs that CD117 misses."
+  },
+  {
+    "id": "SB066-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 66 · Benign Diseases of Head and Neck",
+    "topic": "Benign Diseases of Head and Neck",
+    "stem": "A thyroglossal duct cyst recurs 6 months after it was excised alone. What was the most likely cause?",
+    "options": [
+      "The central hyoid body was not removed",
+      "The pyramidal lobe was left in place",
+      "The cyst was not marsupialised",
+      "The foramen caecum was cauterised"
+    ],
+    "answer": "A",
+    "reason": "The tract runs through or close to the hyoid, so it must be excised with it.",
+    "explanation": "The Sistrunk operation removes the cyst, the central hyoid and the tract up to the foramen caecum. Recurrence falls from about 50% to under 10%. Thyroid scan or ultrasound first confirms normal thyroid tissue elsewhere.",
+    "pearl": "No Sistrunk, no cure."
+  },
+  {
+    "id": "SB066-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 66 · Benign Diseases of Head and Neck",
+    "topic": "Benign Diseases of Head and Neck",
+    "stem": "A child has a discharging opening along the anterior border of the lower sternocleidomastoid. At excision, the tract passes upwards. Where does it run?",
+    "options": [
+      "Between the internal and external carotid arteries",
+      "Deep to the internal carotid artery",
+      "Through the superficial lobe of the parotid",
+      "Deep to the hypoglossal nerve"
+    ],
+    "answer": "A",
+    "reason": "A second branchial cleft fistula runs between the carotids to the tonsillar fossa.",
+    "explanation": "The tract lies superficial to the glossopharyngeal and hypoglossal nerves and opens into the tonsillar fossa. Step-ladder incisions help follow a long tract. Infection should settle before excision.",
+    "pearl": "Second cleft tract: between the carotids, into the tonsil."
+  },
+  {
+    "id": "SB066-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 66 · Benign Diseases of Head and Neck",
+    "topic": "Benign Diseases of Head and Neck",
+    "stem": "An adult has recurrent abscesses near the angle of the mandible that discharge into the external auditory canal. At excision, which structure is most at risk?",
+    "options": [
+      "Lingual nerve",
+      "Facial nerve",
+      "Hypoglossal nerve",
+      "Spinal accessory nerve"
+    ],
+    "answer": "B",
+    "reason": "First branchial cleft anomalies run close to the facial nerve.",
+    "explanation": "These tracts may pass superficial or deep to the facial nerve within the parotid. Excision often needs a parotidectomy approach with nerve identification. They are often misdiagnosed and drained repeatedly.",
+    "pearl": "Ear discharge plus neck abscess: think first branchial cleft."
+  },
+  {
+    "id": "SB066-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 66 · Benign Diseases of Head and Neck",
+    "topic": "Benign Diseases of Head and Neck",
+    "stem": "A 4-cm pleomorphic adenoma of the superficial parotid was enucleated 5 years ago. It has now recurred as several nodules. Why?",
+    "options": [
+      "The tumour has turned into carcinoma",
+      "The deep lobe of the parotid was left",
+      "Capsular pseudopods were left behind",
+      "The facial nerve was injured at surgery"
+    ],
+    "answer": "C",
+    "reason": "Pleomorphic adenomas have an incomplete capsule with finger-like projections.",
+    "explanation": "Superficial parotidectomy or extracapsular dissection with a cuff of normal tissue is needed. Recurrence is often multinodular and hard to clear. Long-standing tumours can transform into carcinoma ex pleomorphic adenoma.",
+    "pearl": "Never enucleate a pleomorphic adenoma."
+  },
+  {
+    "id": "SB066-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 66 · Benign Diseases of Head and Neck",
+    "topic": "Benign Diseases of Head and Neck",
+    "stem": "A 60-year-old smoker has bilateral parotid lumps. Which tumour takes up technetium-99m pertechnetate on scintigraphy?",
+    "options": [
+      "Warthin tumour",
+      "Pleomorphic adenoma",
+      "Mucoepidermoid carcinoma",
+      "Acinic cell carcinoma"
+    ],
+    "answer": "A",
+    "reason": "Warthin tumours contain oncocytes rich in mitochondria that take up the tracer.",
+    "explanation": "Warthin tumour is strongly linked to smoking and is often bilateral or multifocal. It is benign and rarely transforms. Observation is reasonable when diagnosis is confirmed by cytology.",
+    "pearl": "Hot spot on pertechnetate scan in the parotid: Warthin."
+  },
+  {
+    "id": "SB066-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 66 · Benign Diseases of Head and Neck",
+    "topic": "Benign Diseases of Head and Neck",
+    "stem": "Months after parotidectomy, a patient has sweating and flushing over the cheek when eating. Which nerve's fibres are responsible?",
+    "options": [
+      "Great auricular nerve",
+      "Chorda tympani",
+      "Facial nerve",
+      "Auriculotemporal nerve"
+    ],
+    "answer": "D",
+    "reason": "Parasympathetic fibres in the auriculotemporal nerve regrow into sweat glands.",
+    "explanation": "This is Frey syndrome, confirmed by Minor's starch–iodine test. A SMAS flap or acellular dermis at surgery reduces it. Botulinum toxin injections are effective treatment.",
+    "pearl": "Gustatory sweating after parotid surgery is Frey syndrome."
+  },
+  {
+    "id": "SB066-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 66 · Benign Diseases of Head and Neck",
+    "topic": "Benign Diseases of Head and Neck",
+    "stem": "A patient has bilateral submandibular swelling, a raised tongue, drooling and muffled voice after a dental infection. What is the first priority?",
+    "options": [
+      "IV antibiotics",
+      "Securing the airway",
+      "CT of the neck",
+      "Incision and drainage"
+    ],
+    "answer": "B",
+    "reason": "Ludwig angina can rapidly obstruct the airway.",
+    "explanation": "Awake fibreoptic intubation or tracheostomy under local anaesthesia is used. Lying the patient flat can worsen obstruction. Antibiotics and drainage follow once the airway is safe.",
+    "pearl": "Ludwig angina: airway first."
+  },
+  {
+    "id": "SB066-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 66 · Benign Diseases of Head and Neck",
+    "topic": "Benign Diseases of Head and Neck",
+    "stem": "A 19-year-old has a sore throat, then rigors, a tender swollen neck along the sternocleidomastoid and multiple cavitating lung nodules. Which organism is most likely?",
+    "options": [
+      "Fusobacterium necrophorum",
+      "Haemophilus influenzae",
+      "Staphylococcus aureus",
+      "Streptococcus pyogenes"
+    ],
+    "answer": "A",
+    "reason": "Lemierre syndrome is septic thrombophlebitis of the internal jugular vein after pharyngitis.",
+    "explanation": "Septic emboli cause lung abscesses and cavitating nodules. Treatment is long-course IV antibiotics with anaerobic cover. Anticoagulation is controversial; vein ligation is rarely needed.",
+    "pearl": "Sore throat, neck vein thrombosis and lung cavities: Lemierre."
+  },
+  {
+    "id": "SB066-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 66 · Benign Diseases of Head and Neck",
+    "topic": "Benign Diseases of Head and Neck",
+    "stem": "A 6-mm stone is palpable in the distal Wharton duct, just behind the papilla. What is the best treatment?",
+    "options": [
+      "Sialogogues and observation for months",
+      "Excision of the submandibular gland",
+      "Extracorporeal shockwave lithotripsy",
+      "Transoral removal through the duct"
+    ],
+    "answer": "D",
+    "reason": "Distal stones can be removed through the mouth, preserving the gland.",
+    "explanation": "Submandibular stones are common because the saliva is alkaline and viscous and the duct runs uphill. Sialendoscopy helps with smaller or more proximal stones. Gland excision is for hilar stones or a chronically damaged gland.",
+    "pearl": "Palpable distal stone: take it out through the mouth."
+  },
+  {
+    "id": "SB066-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 66 · Benign Diseases of Head and Neck",
+    "topic": "Benign Diseases of Head and Neck",
+    "stem": "A painless soft swelling in the floor of the mouth extends into the submandibular region of the neck. Aspiration yields thick saliva. What is the definitive treatment?",
+    "options": [
+      "Excision of the sublingual gland",
+      "Marsupialisation of the cyst",
+      "Excision of the submandibular gland",
+      "Sclerotherapy of the neck cyst alone"
+    ],
+    "answer": "A",
+    "reason": "A plunging ranula arises from the sublingual gland and extends through or around the mylohyoid.",
+    "explanation": "Removing the source gland prevents recurrence; marsupialisation or cyst excision alone often fails. The swelling is a pseudocyst without an epithelial lining. Transoral excision is usually enough.",
+    "pearl": "Treat a ranula by removing the sublingual gland."
+  },
+  {
+    "id": "SB067-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 67 · Head and Neck Cancer",
+    "topic": "Head and Neck Cancer",
+    "stem": "A 50-year-old non-smoker has a cystic level II neck node and a small tonsil primary. The tumour is p16-positive. What does this imply?",
+    "options": [
+      "Branchial cleft carcinoma arising in the node",
+      "Tobacco-related cancer needing more intense treatment",
+      "Probable metastasis from the thyroid gland",
+      "HPV-related cancer with better prognosis and separate staging"
+    ],
+    "answer": "D",
+    "reason": "p16 is a surrogate marker for HPV-related oropharyngeal cancer.",
+    "explanation": "AJCC 8th edition stages HPV-related oropharyngeal cancer separately because survival is much better. Cystic nodes in adults should not be assumed to be branchial cysts. Treatment de-escalation is being studied but is not standard.",
+    "pearl": "A cystic neck node in an adult is cancer until proven otherwise."
+  },
+  {
+    "id": "SB067-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 67 · Head and Neck Cancer",
+    "topic": "Head and Neck Cancer",
+    "stem": "A 45-year-old has a 1.8-cm lateral tongue SCC with a depth of invasion of 6 mm. The neck is clinically and radiologically negative. What is the best management of the neck?",
+    "options": [
+      "Elective selective neck dissection of levels I–III",
+      "Wait-and-watch with ultrasound every 2 months",
+      "Radical neck dissection of levels I–V",
+      "Radiotherapy to the neck instead of surgery"
+    ],
+    "answer": "A",
+    "reason": "Depth of invasion over 3–4 mm predicts occult nodal spread.",
+    "explanation": "The D'Cruz trial from Tata Memorial showed elective dissection improved survival over observation in early oral cancer. Levels I–III are removed, with level IV added in some tongue cancers. Depth of invasion also upstages the T category.",
+    "pearl": "Early oral cancer with deep invasion: dissect the neck."
+  },
+  {
+    "id": "SB067-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 67 · Head and Neck Cancer",
+    "topic": "Head and Neck Cancer",
+    "stem": "Which structures are removed in a classic radical neck dissection but preserved in a type III modified radical neck dissection?",
+    "options": [
+      "External carotid, vagus nerve and phrenic nerve",
+      "Submandibular gland, digastric and hypoglossal nerve",
+      "Sternocleidomastoid, internal jugular vein and accessory nerve",
+      "Platysma, external jugular vein and great auricular nerve"
+    ],
+    "answer": "C",
+    "reason": "Type III MRND removes nodal levels I–V but keeps all three structures.",
+    "explanation": "Type I preserves the spinal accessory nerve only; type II adds the internal jugular vein. Sacrificing the accessory nerve causes shoulder drop and pain. Selective dissections remove only some nodal levels.",
+    "pearl": "Radical removes SCM, IJV and XI; modified keeps one or more."
+  },
+  {
+    "id": "SB067-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 67 · Head and Neck Cancer",
+    "topic": "Head and Neck Cancer",
+    "stem": "After resection of an oral cavity SCC, which pathological findings mandate adjuvant chemoradiotherapy rather than radiotherapy alone?",
+    "options": [
+      "Perineural invasion or two positive nodes",
+      "Depth of invasion over 5 mm",
+      "Extranodal extension or positive margins",
+      "Lymphovascular invasion only"
+    ],
+    "answer": "C",
+    "reason": "Pooled EORTC and RTOG data showed added cisplatin helps when these are present.",
+    "explanation": "Other adverse features such as perineural invasion and multiple nodes indicate radiotherapy alone. Concurrent cisplatin raises toxicity, so it is reserved for the highest-risk features. Radiotherapy should start within 6 weeks of surgery.",
+    "pearl": "Extranodal extension and positive margins mean chemoradiation."
+  },
+  {
+    "id": "SB067-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 67 · Head and Neck Cancer",
+    "topic": "Head and Neck Cancer",
+    "stem": "A patient has laryngeal SCC with destruction of the thyroid cartilage and spread into the soft tissues of the neck. What is the preferred treatment?",
+    "options": [
+      "Induction chemotherapy alone",
+      "Total laryngectomy with adjuvant radiotherapy",
+      "Transoral laser microsurgery",
+      "Concurrent chemoradiation for larynx preservation"
+    ],
+    "answer": "B",
+    "reason": "T4a disease with cartilage destruction does poorly with organ-preservation protocols.",
+    "explanation": "Larynx preservation trials largely excluded patients with major cartilage invasion. Function is often poor and survival lower when such tumours are treated non-surgically. T3 tumours with a fixed cord can be offered concurrent chemoradiation.",
+    "pearl": "Cartilage destroyed means laryngectomy."
+  },
+  {
+    "id": "SB067-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 67 · Head and Neck Cancer",
+    "topic": "Head and Neck Cancer",
+    "stem": "Five days after left neck dissection, drain output is milky and 1.5 L/day despite a medium-chain triglyceride diet. What is the best next step?",
+    "options": [
+      "Continue the diet for 4 more weeks",
+      "Re-exploration and ligation of the thoracic duct",
+      "Start oral feeding with a normal diet",
+      "Remove the drain and apply a pressure dressing"
+    ],
+    "answer": "B",
+    "reason": "High-output chyle leaks rarely close with conservative care.",
+    "explanation": "Low-output leaks under about 500 mL/day often settle with diet, octreotide and pressure. High output leads to fluid, protein and lymphocyte loss. Thoracic duct embolisation is an alternative in some centres.",
+    "pearl": "High-output chyle leak needs intervention, not waiting."
+  },
+  {
+    "id": "SB067-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 67 · Head and Neck Cancer",
+    "topic": "Head and Neck Cancer",
+    "stem": "A patient treated with neck dissection and radiotherapy for head and neck cancer has a small bleed from the neck wound that stops on its own. What should be done next?",
+    "options": [
+      "Antibiotics and wound review in a week",
+      "Bedside exploration of the neck wound",
+      "Urgent angiography with endovascular control",
+      "Pressure dressing and ward observation"
+    ],
+    "answer": "C",
+    "reason": "A sentinel bleed often precedes carotid blowout.",
+    "explanation": "Irradiated, exposed carotid arteries can rupture. Endovascular stenting or occlusion is preferred over open ligation. Balloon occlusion testing assesses whether the artery can be sacrificed.",
+    "pearl": "A small neck bleed after radiotherapy is a warning of carotid blowout."
+  },
+  {
+    "id": "SB067-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 67 · Head and Neck Cancer",
+    "topic": "Head and Neck Cancer",
+    "stem": "A 40-year-old has unilateral serous otitis media and a painless level V neck node. What should be suspected first?",
+    "options": [
+      "Tonsillar lymphoma",
+      "Nasopharyngeal carcinoma",
+      "Tuberculous lymphadenitis",
+      "Thyroid papillary carcinoma"
+    ],
+    "answer": "B",
+    "reason": "Tumour blocks the Eustachian tube, and nasopharyngeal cancer drains to level V.",
+    "explanation": "Nasopharyngoscopy and biopsy confirm it. EBV DNA in plasma helps diagnosis and follow-up. Treatment is chemoradiation, not surgery.",
+    "pearl": "Adult unilateral middle ear effusion: look at the nasopharynx."
+  },
+  {
+    "id": "SB067-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 67 · Head and Neck Cancer",
+    "topic": "Head and Neck Cancer",
+    "stem": "A patient has a metastatic SCC in a level II neck node with no primary found on clinical examination. What is the best next step?",
+    "options": [
+      "Radiotherapy to the involved neck side only",
+      "PET-CT, then panendoscopy with tonsillectomy",
+      "Neck dissection alone, then close observation",
+      "Chemotherapy, then repeat CT in 3 months"
+    ],
+    "answer": "B",
+    "reason": "Most hidden primaries are in the tonsil or base of tongue.",
+    "explanation": "PET-CT before biopsy avoids false uptake from biopsy trauma. Tonsillectomy and lingual tonsillectomy find the primary in many cases. p16 and EBV testing on the node give clues to the site.",
+    "pearl": "Find the primary before treating the neck."
+  },
+  {
+    "id": "SB067-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 67 · Head and Neck Cancer",
+    "topic": "Head and Neck Cancer",
+    "stem": "During level II neck dissection, which structure divides level II into IIA and IIB?",
+    "options": [
+      "Posterior belly of digastric",
+      "Hypoglossal nerve",
+      "Internal jugular vein",
+      "Spinal accessory nerve"
+    ],
+    "answer": "D",
+    "reason": "Level IIB lies above and behind the spinal accessory nerve.",
+    "explanation": "Dissecting IIB requires retraction of the nerve, which can cause shoulder dysfunction. Level IIB is often spared in oral cancer with a negative IIA. The digastric marks the upper limit of the dissection.",
+    "pearl": "Spinal accessory nerve splits level II."
+  },
+  {
+    "id": "SB068-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 68 · Diseases of the Breast",
+    "topic": "Diseases of the Breast",
+    "stem": "A 52-year-old has a 2.5-cm invasive ductal carcinoma treated with lumpectomy. Two of three sentinel nodes contain macrometastases. She will have whole-breast radiotherapy. What is the management of the axilla?",
+    "options": [
+      "Repeat sentinel node biopsy with dual tracer",
+      "No further axillary surgery",
+      "Axillary radiotherapy instead of breast RT",
+      "Completion axillary dissection"
+    ],
+    "answer": "B",
+    "reason": "ACOSOG Z0011 showed no benefit from dissection for 1–2 positive nodes after lumpectomy and whole-breast RT.",
+    "explanation": "Z0011 applied to T1–T2, clinically node-negative patients with breast conservation and systemic therapy. It did not include mastectomy or neoadjuvant chemotherapy. Tangential breast fields treat part of the low axilla.",
+    "pearl": "One or two positive sentinel nodes after lumpectomy: stop there."
+  },
+  {
+    "id": "SB068-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 68 · Diseases of the Breast",
+    "topic": "Diseases of the Breast",
+    "stem": "In the AMAROS trial, how did axillary radiotherapy compare with axillary dissection after a positive sentinel node?",
+    "options": [
+      "Similar lymphoedema with better survival",
+      "Similar axillary control with less lymphoedema",
+      "Worse axillary control but less arm pain",
+      "Better survival but more lymphoedema"
+    ],
+    "answer": "B",
+    "reason": "Axillary RT controlled the axilla as well as dissection with about half the lymphoedema.",
+    "explanation": "Axillary recurrence was very low in both arms. This supports radiotherapy as an alternative to dissection, including after mastectomy. Lymphoedema remains the main long-term morbidity of axillary treatment.",
+    "pearl": "Radiate rather than dissect when the axilla needs treatment."
+  },
+  {
+    "id": "SB068-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 68 · Diseases of the Breast",
+    "topic": "Diseases of the Breast",
+    "stem": "A woman with biopsy-proven node-positive breast cancer had the positive node clipped. After neoadjuvant chemotherapy the axilla is clinically negative. What is the preferred axillary surgery?",
+    "options": [
+      "Completion axillary dissection in every case",
+      "Axillary radiotherapy without any surgery",
+      "No axillary surgery after complete response",
+      "Sentinel node biopsy with removal of the clipped node"
+    ],
+    "answer": "D",
+    "reason": "Targeted axillary dissection lowers the false-negative rate.",
+    "explanation": "Retrieving the clipped node, using dual tracer and removing at least three nodes keeps the false-negative rate under 10%. If any node has residual disease, dissection or radiotherapy follows. Complete nodal response avoids dissection in many patients.",
+    "pearl": "Clip the positive node before chemotherapy."
+  },
+  {
+    "id": "SB068-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 68 · Diseases of the Breast",
+    "topic": "Diseases of the Breast",
+    "stem": "After lumpectomy and whole-breast radiotherapy for invasive breast cancer, what margin is adequate?",
+    "options": [
+      "No ink on tumour",
+      "At least 2 mm",
+      "At least 5 mm",
+      "At least 1 cm"
+    ],
+    "answer": "A",
+    "reason": "Wider margins do not lower local recurrence in invasive cancer.",
+    "explanation": "The SSO–ASTRO consensus adopted no ink on tumour for invasive disease. For pure DCIS, 2 mm is the standard margin. Re-excision rates fell after the guideline.",
+    "pearl": "Invasive cancer: no ink. DCIS: 2 mm."
+  },
+  {
+    "id": "SB068-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 68 · Diseases of the Breast",
+    "topic": "Diseases of the Breast",
+    "stem": "A 36-year-old BRCA1 carrier has completed her family. Which risk-reducing operation has shown an overall survival benefit?",
+    "options": [
+      "Bilateral nipple-sparing mastectomy",
+      "Bilateral salpingo-oophorectomy",
+      "Bilateral salpingectomy alone",
+      "Total abdominal hysterectomy"
+    ],
+    "answer": "B",
+    "reason": "Salpingo-oophorectomy prevents ovarian cancer and lowers all-cause mortality.",
+    "explanation": "It is recommended by age 35–40 for BRCA1 and 40–45 for BRCA2 carriers. Risk-reducing mastectomy greatly lowers breast cancer incidence, but survival benefit is less certain. Salpingectomy alone is still under study.",
+    "pearl": "BRCA1: take the ovaries by 40."
+  },
+  {
+    "id": "SB068-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 68 · Diseases of the Breast",
+    "topic": "Diseases of the Breast",
+    "stem": "Core biopsy of a 4-cm breast mass in a 38-year-old shows a borderline phyllodes tumour. What is the appropriate operation?",
+    "options": [
+      "Wide excision with sentinel node biopsy",
+      "Enucleation through a periareolar incision",
+      "Wide excision with clear margins only",
+      "Simple mastectomy with sentinel node biopsy"
+    ],
+    "answer": "C",
+    "reason": "Phyllodes tumours rarely spread to nodes, but they recur if margins are involved.",
+    "explanation": "Clear margins are the goal; a 1-cm margin was traditional for borderline and malignant tumours. Mastectomy is for tumours too large for local excision. Malignant phyllodes spreads through the blood, mostly to the lungs.",
+    "pearl": "Phyllodes needs margins, not nodes."
+  },
+  {
+    "id": "SB068-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 68 · Diseases of the Breast",
+    "topic": "Diseases of the Breast",
+    "stem": "A woman has inflammatory breast cancer (T4d) and a partial response after neoadjuvant chemotherapy. What is the appropriate surgery?",
+    "options": [
+      "Modified radical mastectomy with delayed reconstruction",
+      "Breast-conserving surgery with sentinel node biopsy",
+      "No surgery; radiotherapy alone",
+      "Skin-sparing mastectomy with immediate implant"
+    ],
+    "answer": "A",
+    "reason": "Inflammatory cancer needs complete removal of involved skin and axillary dissection.",
+    "explanation": "Treatment is chemotherapy, then modified radical mastectomy, then post-mastectomy radiotherapy. Sentinel node biopsy is unreliable because dermal lymphatics are blocked. Reconstruction is delayed until after radiotherapy.",
+    "pearl": "Inflammatory breast cancer: chemo, MRM, radiotherapy."
+  },
+  {
+    "id": "SB068-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 68 · Diseases of the Breast",
+    "topic": "Diseases of the Breast",
+    "stem": "A patient with HER2-positive breast cancer has residual invasive disease after neoadjuvant chemotherapy with trastuzumab. What adjuvant treatment is recommended?",
+    "options": [
+      "Trastuzumab alone for 1 year",
+      "Capecitabine for 6 months",
+      "Lapatinib for 1 year",
+      "Trastuzumab emtansine (T-DM1)"
+    ],
+    "answer": "D",
+    "reason": "The KATHERINE trial showed T-DM1 improved invasive disease-free survival in this setting.",
+    "explanation": "Patients with residual disease benefit from switching to the antibody–drug conjugate. Patients with complete response continue trastuzumab-based therapy. Capecitabine is used for residual triple-negative disease.",
+    "pearl": "Residual HER2-positive disease: switch to T-DM1."
+  },
+  {
+    "id": "SB068-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 68 · Diseases of the Breast",
+    "topic": "Diseases of the Breast",
+    "stem": "A 40-year-old has stage II triple-negative breast cancer. Which neoadjuvant regimen improved pathological complete response and event-free survival?",
+    "options": [
+      "Tamoxifen with ovarian suppression",
+      "Pembrolizumab with chemotherapy",
+      "Capecitabine alone",
+      "Trastuzumab with pertuzumab"
+    ],
+    "answer": "B",
+    "reason": "KEYNOTE-522 added pembrolizumab to platinum-containing chemotherapy.",
+    "explanation": "Pembrolizumab continues after surgery for a total of a year. The benefit was seen regardless of PD-L1 status. Immune-related adverse effects such as thyroiditis and adrenal insufficiency need monitoring.",
+    "pearl": "Triple-negative early cancer now includes immunotherapy."
+  },
+  {
+    "id": "SB068-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 68 · Diseases of the Breast",
+    "topic": "Diseases of the Breast",
+    "stem": "Eight years after reconstruction with textured breast implants, a woman develops a large swelling of one breast due to a fluid collection. What is the next step?",
+    "options": [
+      "Aspirate fluid for cytology and CD30 testing",
+      "Replace the implant with a smooth one",
+      "Reassure and review in 6 months",
+      "Antibiotics for presumed infection"
+    ],
+    "answer": "A",
+    "reason": "A late seroma around a textured implant suggests breast implant–associated ALCL.",
+    "explanation": "BIA-ALCL is a CD30-positive, ALK-negative T-cell lymphoma. Treatment is removal of the implant with total capsulectomy. Most cases confined to the capsule are cured by surgery.",
+    "pearl": "Late seroma around a textured implant: test for CD30."
   }
 ]
