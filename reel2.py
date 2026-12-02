@@ -430,17 +430,6 @@ def frame(Ly, tl, t, d):
             ImageDraw.Draw(fr).rounded_rectangle((L - 8, c["y"] - 8, R + 8, c["y"] + c["h"] + 8), 30,
                                                  outline=TH["hot"], width=7)
 
-    # bounce outline between the last two options
-    if tl["bounce"] and 0 <= rev_t < tl["correct"] + 0.05:
-        cur = None
-        for bt, idx in tl["bounce"]:
-            if rev_t >= bt:
-                cur = idx
-        if cur is not None:
-            c = cards[cur]
-            ImageDraw.Draw(fr).rounded_rectangle((L - 8, c["y"] - 8, R + 8, c["y"] + c["h"] + 8), 30,
-                                                 outline=TH["hot"], width=7)
-
     if rev_t >= tl["correct"]:
         put(fr, Ly["hdr"], L, TOP, out_cubic(prog(rev_t, tl["correct"], 0.25)))
     if tl["note"] and Ly.get("note"):
