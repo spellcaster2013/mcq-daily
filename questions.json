@@ -2227,7 +2227,14 @@
     "answer": "A",
     "reason": "Low-output leaks are managed conservatively first.",
     "explanation": "Medium-chain triglycerides are absorbed directly into the portal circulation, bypassing lymphatics, so they reduce chyle flow. Low-output leaks usually close with diet, drainage and sometimes octreotide. High-output or persistent leaks need re-exploration or lymphatic embolisation.",
-    "pearl": "Output above about 1 litre a day usually needs intervention."
+    "pearl": "Output above about 1 litre a day usually needs intervention.",
+    "hook": "Milky drain fluid after left neck dissection. Next step?",
+    "clues": [
+      "left neck dissection"
+    ],
+    "key_clue": "400 mL per day",
+    "trap": "B",
+    "takehome": "Low-output chyle leak: MCT diet or nil by mouth with drainage.\nAbove about 1 L a day: think intervention."
   },
   {
     "id": "SB026-10",
@@ -2263,7 +2270,14 @@
     "answer": "D",
     "reason": "Fried criteria are physical; cognition is not one of them.",
     "explanation": "The Fried phenotype includes unintentional weight loss, self-reported exhaustion, weak grip strength, slow walking speed and low physical activity. Three or more criteria mean frailty, one or two pre-frailty. Frailty predicts complications, institutional discharge and death.",
-    "pearl": "Deficit-accumulation indices, by contrast, include cognitive items."
+    "pearl": "Deficit-accumulation indices, by contrast, include cognitive items.",
+    "hook": "Fried frailty has five criteria. One option isn't one.",
+    "clues": [
+      "five"
+    ],
+    "key_clue": "Fried frailty phenotype",
+    "trap": "B",
+    "takehome": "Fried: weight loss, exhaustion, low activity, slow gait, weak grip.\nNo cognition item."
   },
   {
     "id": "SB027-02",
@@ -2299,7 +2313,14 @@
     "answer": "A",
     "reason": "Norpethidine accumulates and causes delirium and seizures.",
     "explanation": "Pethidine is metabolised to norpethidine, which accumulates with reduced renal function and causes agitation, delirium and seizures. The Beers criteria list it among drugs to avoid in older adults.",
-    "pearl": "Start opioids low and go slow; age reduces clearance."
+    "pearl": "Start opioids low and go slow; age reduces clearance.",
+    "hook": "Pain relief in the elderly. One opioid to avoid.",
+    "clues": [
+      "older surgical patients"
+    ],
+    "key_clue": "neurotoxic metabolites",
+    "trap": "D",
+    "takehome": "Avoid pethidine in older patients:\nnorpethidine causes seizures and delirium."
   },
   {
     "id": "SB027-04",
@@ -2335,7 +2356,14 @@
     "answer": "C",
     "reason": "Quiet, withdrawn patients are often overlooked.",
     "explanation": "Hypoactive delirium presents with lethargy, reduced movement and withdrawal and is often mistaken for depression or fatigue. It carries a worse prognosis than hyperactive delirium, partly because it is recognised late.",
-    "pearl": "Screen routinely with a validated tool, not just when agitation appears."
+    "pearl": "Screen routinely with a validated tool, not just when agitation appears.",
+    "hook": "The delirium that hides in plain sight.",
+    "clues": [
+      "postoperative delirium"
+    ],
+    "key_clue": "most often missed",
+    "trap": "D",
+    "takehome": "Hypoactive delirium is the commonest and the most missed.\nScreen with CAM."
   },
   {
     "id": "SB027-06",
@@ -2371,7 +2399,15 @@
     "answer": "A",
     "reason": "Low muscle mass hides reduced GFR.",
     "explanation": "Creatinine production falls with muscle mass, so a normal serum creatinine can hide a substantially reduced GFR in older, small patients. Drug dosing should use an estimated clearance such as Cockcroft-Gault.",
-    "pearl": "Renally cleared drugs such as enoxaparin and some antibiotics need adjusting."
+    "pearl": "Renally cleared drugs such as enoxaparin and some antibiotics need adjusting.",
+    "hook": "Creatinine 0.9 at age 84. Normal kidneys?",
+    "clues": [
+      "84-year-old woman",
+      "45 kg"
+    ],
+    "key_clue": "serum creatinine of 0.9 mg/dL",
+    "trap": "D",
+    "takehome": "Low muscle mass hides renal impairment.\nEstimate GFR before dosing drugs."
   },
   {
     "id": "SB027-08",
@@ -2407,7 +2443,14 @@
     "answer": "B",
     "reason": "Early surgery reduces mortality and complications.",
     "explanation": "Delay beyond 36 to 48 hours is associated with higher mortality, pressure sores, pneumonia and delirium. Correctable problems such as anaemia, electrolytes and anticoagulation are addressed quickly, without delaying for non-essential tests.",
-    "pearl": "Orthogeriatric co-management improves outcomes."
+    "pearl": "Orthogeriatric co-management improves outcomes.",
+    "hook": "Elderly hip fracture. How long can surgery wait?",
+    "clues": [
+      "older patient"
+    ],
+    "key_clue": "hip fracture",
+    "trap": "A",
+    "takehome": "Hip fracture: operate within 36 to 48 hours.\nDelay raises mortality."
   },
   {
     "id": "SB027-10",
@@ -2443,7 +2486,14 @@
     "answer": "B",
     "reason": "Organogenesis is complete and the uterus is not yet large.",
     "explanation": "The first trimester carries the highest risk of teratogenic effects and miscarriage. In the third trimester the large uterus hinders access and preterm labour is more likely. The second trimester balances these risks. Urgent surgery should never be delayed for trimester.",
-    "pearl": "Delaying needed surgery increases fetal loss more than the operation itself."
+    "pearl": "Delaying needed surgery increases fetal loss more than the operation itself.",
+    "hook": "Surgery in pregnancy. Which trimester is safest?",
+    "clues": [
+      "semi-elective operation"
+    ],
+    "key_clue": "cannot wait until after delivery",
+    "trap": "D",
+    "takehome": "Second trimester: organogenesis is over\nand the uterus is not yet in the way."
   },
   {
     "id": "SB028-02",
@@ -2479,7 +2529,14 @@
     "answer": "D",
     "reason": "Appendicitis tops the list, followed by biliary disease.",
     "explanation": "Appendicitis occurs in about 1 in 1,000 to 1,500 pregnancies. The appendix is displaced upward by the uterus, so pain may be in the right flank or upper quadrant. Biliary disease is the second most common indication for surgery.",
-    "pearl": "Perforation markedly increases fetal loss."
+    "pearl": "Perforation markedly increases fetal loss.",
+    "hook": "Pregnant, with abdominal pain. The commonest surgical cause?",
+    "clues": [
+      "in pregnancy"
+    ],
+    "key_clue": "non-obstetric surgical emergency",
+    "trap": "C",
+    "takehome": "Appendicitis is the commonest non-obstetric surgical emergency in pregnancy."
   },
   {
     "id": "SB028-04",
@@ -2515,7 +2572,14 @@
     "answer": "A",
     "reason": "Avoid aortocaval compression by the uterus.",
     "explanation": "In the supine position the gravid uterus compresses the inferior vena cava and aorta, reducing venous return and cardiac output and causing maternal hypotension and fetal hypoxia. Left uterine displacement with a wedge or table tilt relieves it.",
-    "pearl": "Manual left uterine displacement is used during CPR."
+    "pearl": "Manual left uterine displacement is used during CPR.",
+    "hook": "Pregnant patient on the table at 24 weeks. Position?",
+    "clues": [
+      "on the operating table"
+    ],
+    "key_clue": "Beyond about 20 weeks of gestation",
+    "trap": "D",
+    "takehome": "After 20 weeks: left uterine displacement\nto relieve aortocaval compression."
   },
   {
     "id": "SB028-06",
@@ -2551,7 +2615,14 @@
     "answer": "C",
     "reason": "Recurrent symptoms favour cholecystectomy whatever the trimester.",
     "explanation": "Conservative management of symptomatic gallstones in pregnancy has high rates of recurrence, cholecystitis and pancreatitis, which threaten the fetus. SAGES guidance supports laparoscopic cholecystectomy in any trimester for symptomatic disease.",
-    "pearl": "Gallstone pancreatitis carries the greatest fetal risk."
+    "pearl": "Gallstone pancreatitis carries the greatest fetal risk.",
+    "hook": "Biliary colic in the first trimester. Operate or wait?",
+    "clues": [
+      "three attacks of biliary colic"
+    ],
+    "key_clue": "first trimester",
+    "trap": "A",
+    "takehome": "Laparoscopic cholecystectomy is reasonable in any trimester.\nRecurrent attacks favour surgery."
   },
   {
     "id": "SB028-08",
@@ -2587,7 +2658,14 @@
     "answer": "D",
     "reason": "Start at 4 minutes to deliver by 5.",
     "explanation": "Emptying the uterus relieves aortocaval compression and improves the effectiveness of maternal CPR, as well as giving the best chance of fetal survival. It is performed at the site of arrest without moving the patient, beginning about 4 minutes after arrest.",
-    "pearl": "Perform it whenever the fundus is at or above the umbilicus."
+    "pearl": "Perform it whenever the fundus is at or above the umbilicus.",
+    "hook": "Maternal cardiac arrest at 30 weeks. When to deliver?",
+    "clues": [
+      "30 weeks"
+    ],
+    "key_clue": "no return of circulation",
+    "trap": "B",
+    "takehome": "Perimortem caesarean: start at 4 minutes, deliver by 5.\nIt helps resuscitate the mother."
   },
   {
     "id": "SB028-10",
@@ -2623,7 +2701,14 @@
     "answer": "A",
     "reason": "TNF-alpha peaks within about 90 minutes.",
     "explanation": "TNF-alpha is released by macrophages within minutes and peaks around 60 to 90 minutes, then triggers IL-1 and IL-6. It causes fever, catabolism, coagulation activation and, in excess, shock. Its short half-life makes levels hard to measure later.",
-    "pearl": "IL-6 levels correlate best with injury severity."
+    "pearl": "IL-6 levels correlate best with injury severity.",
+    "hook": "Injury hits. Which cytokine spikes first?",
+    "clues": [
+      "endotoxin exposure"
+    ],
+    "key_clue": "rises earliest",
+    "trap": "B",
+    "takehome": "TNF-alpha peaks first, within about 90 minutes.\nIL-1 and IL-6 follow."
   },
   {
     "id": "SB032-02",
@@ -2659,7 +2744,14 @@
     "answer": "A",
     "reason": "Mitochondria resemble bacteria, so their DNA activates TLR9.",
     "explanation": "Mitochondria evolved from bacteria, and their DNA contains unmethylated CpG motifs recognised by TLR9 on neutrophils. After major trauma, released mitochondrial DAMPs can cause a sepsis-like systemic inflammatory response without infection.",
-    "pearl": "HMGB1 is another classic DAMP released by necrotic cells."
+    "pearl": "HMGB1 is another classic DAMP released by necrotic cells.",
+    "hook": "Sterile trauma, yet the immune system fires. Why?",
+    "clues": [
+      "injured cells"
+    ],
+    "key_clue": "Mitochondrial DNA",
+    "trap": "D",
+    "takehome": "Mitochondrial DNA is a DAMP:\nits bacteria-like CpG motifs activate TLR9."
   },
   {
     "id": "SB032-04",
@@ -2695,7 +2787,14 @@
     "answer": "D",
     "reason": "IL-10 dampens macrophage cytokine production.",
     "explanation": "IL-10 is released by macrophages and lymphocytes to limit inflammation, inhibiting TNF-alpha, IL-1 and IL-6. It is part of the compensatory anti-inflammatory response. IL-8 is a neutrophil chemokine and IL-12 drives Th1 responses.",
-    "pearl": "Excess compensation can leave patients immunosuppressed and prone to infection."
+    "pearl": "Excess compensation can leave patients immunosuppressed and prone to infection.",
+    "hook": "The brake on inflammation. Which cytokine?",
+    "clues": [
+      "anti-inflammatory mediator"
+    ],
+    "key_clue": "suppresses TNF-alpha production",
+    "trap": "B",
+    "takehome": "IL-10 is the main anti-inflammatory cytokine:\nit switches off TNF-alpha."
   },
   {
     "id": "SB032-06",
@@ -2731,7 +2830,14 @@
     "answer": "D",
     "reason": "LPS binds TLR4 with its co-receptors.",
     "explanation": "LPS is carried by LPS-binding protein to CD14 and then to the TLR4-MD2 complex, activating NF-kappaB and cytokine production. TLR2 recognises lipoproteins and peptidoglycan from gram-positive bacteria, TLR9 recognises CpG DNA and NOD2 recognises muramyl dipeptide.",
-    "pearl": "NOD2 mutations are associated with Crohn disease."
+    "pearl": "NOD2 mutations are associated with Crohn disease.",
+    "hook": "Gram-negative sepsis. Which receptor sees it first?",
+    "clues": [
+      "Gram-negative"
+    ],
+    "key_clue": "lipopolysaccharide",
+    "trap": "A",
+    "takehome": "LPS is sensed by TLR4 (with CD14 and MD-2).\nTLR2 senses Gram-positive lipoproteins."
   },
   {
     "id": "SB032-08",
@@ -2767,7 +2873,14 @@
     "answer": "B",
     "reason": "Inflammasomes process pro-IL-1 beta into active IL-1 beta.",
     "explanation": "The inflammasome is an intracellular sensor of danger signals such as ATP, crystals and DAMPs. Once assembled it activates caspase-1, which cleaves pro-IL-1 beta and pro-IL-18 into active cytokines and can trigger pyroptotic cell death.",
-    "pearl": "Gout crystals activate NLRP3, explaining the IL-1 driven inflammation."
+    "pearl": "Gout crystals activate NLRP3, explaining the IL-1 driven inflammation.",
+    "hook": "The inflammasome. What does it actually do?",
+    "clues": [
+      "promotes inflammation"
+    ],
+    "key_clue": "NLRP3 inflammasome",
+    "trap": "D",
+    "takehome": "NLRP3 activates caspase-1,\nwhich makes active IL-1 beta and IL-18."
   },
   {
     "id": "SB032-10",
@@ -2858,7 +2971,14 @@
     "answer": "B",
     "reason": "Calcium stabilises the myocardial membrane within minutes.",
     "explanation": "Calcium does not lower potassium but protects against arrhythmia. It is followed by measures that shift potassium into cells (insulin with glucose, salbutamol) and then those that remove it (diuretics, binders, dialysis).",
-    "pearl": "Stabilise, shift, then remove."
+    "pearl": "Stabilise, shift, then remove.",
+    "hook": "K+ 7.1 with a wide QRS. First drug?",
+    "clues": [
+      "peaked T waves"
+    ],
+    "key_clue": "widened QRS",
+    "trap": "A",
+    "takehome": "Hyperkalaemia with ECG changes: calcium first.\nStabilise, shift, then remove."
   },
   {
     "id": "SB033-05",
@@ -2912,7 +3032,14 @@
     "answer": "A",
     "reason": "Saline has 154 mmol/L chloride, far above plasma.",
     "explanation": "The chloride load lowers the strong ion difference and plasma bicarbonate, producing a normal anion gap acidosis. Balanced crystalloids such as Ringer's lactate or Plasma-Lyte avoid this and were associated with fewer kidney events in large trials.",
-    "pearl": "Prefer balanced crystalloids for large-volume resuscitation."
+    "pearl": "Prefer balanced crystalloids for large-volume resuscitation.",
+    "hook": "Litres of normal saline later. Check the gas.",
+    "clues": [
+      "large volumes"
+    ],
+    "key_clue": "0.9% saline",
+    "trap": "C",
+    "takehome": "Large-volume saline: hyperchloraemic, normal anion gap acidosis.\nPrefer balanced crystalloids."
   },
   {
     "id": "SB033-08",
@@ -2984,7 +3111,15 @@
     "answer": "B",
     "reason": "Refeeding drives phosphate into cells with insulin release.",
     "explanation": "Carbohydrate after starvation triggers insulin, which pushes phosphate, potassium and magnesium into cells. Low phosphate depletes ATP, causing muscle weakness, respiratory failure and cardiac failure. Start feeding slowly and give thiamine first.",
-    "pearl": "Start at about 10 kcal/kg/day in high-risk patients and build up."
+    "pearl": "Start at about 10 kcal/kg/day in high-risk patients and build up.",
+    "hook": "Day 3 of feeding. The patient collapses. Why?",
+    "clues": [
+      "malnourished patient",
+      "weakness and heart failure"
+    ],
+    "key_clue": "starts parenteral nutrition",
+    "trap": "D",
+    "takehome": "Refeeding syndrome = falling phosphate.\nStart slow and give thiamine first."
   },
   {
     "id": "SB034-02",
@@ -3038,7 +3173,14 @@
     "answer": "C",
     "reason": "Critical illness increases protein breakdown well beyond normal needs.",
     "explanation": "Healthy adults need about 0.8 g/kg/day. After major surgery, sepsis or trauma, needs rise to 1.5–2.0 g/kg/day, and burns or open abdomens with large losses may need more.",
-    "pearl": "Protein delivery matters more than total calories in the ICU."
+    "pearl": "Protein delivery matters more than total calories in the ICU.",
+    "hook": "Protein for the critically ill. How much a day?",
+    "clues": [
+      "critically ill"
+    ],
+    "key_clue": "daily protein intake",
+    "trap": "B",
+    "takehome": "Critically ill surgical patients need\n1.5 to 2.0 g/kg/day of protein."
   },
   {
     "id": "SB034-05",
@@ -3092,7 +3234,14 @@
     "answer": "D",
     "reason": "The ebb phase is a period of hypometabolism and low perfusion.",
     "explanation": "After injury there is an early ebb phase with low cardiac output and oxygen use. It is followed by the flow phase, with hypermetabolism, catabolism, insulin resistance and negative nitrogen balance, and then an anabolic recovery phase.",
-    "pearl": "The flow phase is when nutrition support matters most."
+    "pearl": "The flow phase is when nutrition support matters most.",
+    "hook": "First 48 hours after major injury. Ebb or flow?",
+    "clues": [
+      "first 24–48 hours"
+    ],
+    "key_clue": "ebb phase",
+    "trap": "A",
+    "takehome": "Ebb phase: low cardiac output and oxygen use.\nFlow phase: hypermetabolism and catabolism."
   },
   {
     "id": "SB034-08",
@@ -3164,7 +3313,14 @@
     "answer": "B",
     "reason": "Mortality rises with every hour of delay to debridement.",
     "explanation": "Antibiotics cannot reach thrombosed necrotic tissue. Debridement must remove all dead tissue back to bleeding, healthy fascia, with a planned second look within 24 hours.",
-    "pearl": "If in doubt, take the patient to theatre: surgery is both diagnostic and curative."
+    "pearl": "If in doubt, take the patient to theatre: surgery is both diagnostic and curative.",
+    "hook": "Necrotising fasciitis. What actually saves the patient?",
+    "clues": [
+      "single most important treatment"
+    ],
+    "key_clue": "necrotising fasciitis",
+    "trap": "A",
+    "takehome": "Necrotising fasciitis: urgent radical debridement.\nAntibiotics cannot reach dead tissue."
   },
   {
     "id": "SB035-02",
@@ -3218,7 +3374,14 @@
     "answer": "C",
     "reason": "The testes have a separate blood supply from the aorta.",
     "explanation": "The testicular arteries arise from the aorta and run in the spermatic cord, independent of the perineal vessels. Orchidectomy is rarely needed, and the testes can be placed in thigh pouches if scrotal skin is lost.",
-    "pearl": "Look for the source: perianal abscess or urethral pathology."
+    "pearl": "Look for the source: perianal abscess or urethral pathology.",
+    "hook": "Fournier gangrene. What is usually spared?",
+    "clues": [
+      "Fournier gangrene"
+    ],
+    "key_clue": "usually spared",
+    "trap": "A",
+    "takehome": "Testes are spared in Fournier gangrene:\ntheir blood supply comes from the aorta."
   },
   {
     "id": "SB035-05",
@@ -3272,7 +3435,14 @@
     "answer": "B",
     "reason": "Deep tissue involvement causes severe pain before skin signs appear.",
     "explanation": "Crepitus, bullae, skin necrosis and anaesthesia are late signs, appearing once nerves and skin vessels thrombose. Early cases look like simple cellulitis, so severe pain and systemic toxicity should prompt surgery.",
-    "pearl": "Late signs mean late diagnosis."
+    "pearl": "Late signs mean late diagnosis.",
+    "hook": "Looks like cellulitis. One clue says otherwise.",
+    "clues": [
+      "necrotising fasciitis"
+    ],
+    "key_clue": "earliest clinical clue",
+    "trap": "A",
+    "takehome": "Pain out of proportion is the earliest sign.\nCrepitus and bullae come late."
   },
   {
     "id": "SB035-08",
@@ -3344,7 +3514,14 @@
     "answer": "B",
     "reason": "Unstable with intra-abdominal fluid means bleeding needing surgery.",
     "explanation": "CT is only for haemodynamically stable patients. A positive FAST in an unstable patient is enough to justify laparotomy, ideally with damage control principles.",
-    "pearl": "The CT scanner is no place for an unstable patient."
+    "pearl": "The CT scanner is no place for an unstable patient.",
+    "hook": "Unstable, FAST positive. Scanner or theatre?",
+    "clues": [
+      "does not respond to fluids"
+    ],
+    "key_clue": "FAST positive in Morison's pouch",
+    "trap": "A",
+    "takehome": "Unstable with a positive FAST = laparotomy.\nCT is only for stable patients."
   },
   {
     "id": "SB036-02",
@@ -3398,7 +3575,14 @@
     "answer": "C",
     "reason": "CRASH-2 showed benefit only when given within 3 hours.",
     "explanation": "Tranexamic acid 1 g over 10 minutes, then 1 g over 8 hours, reduced death from bleeding when started early. Given after 3 hours it was associated with increased risk of death from bleeding.",
-    "pearl": "Early is everything with tranexamic acid."
+    "pearl": "Early is everything with tranexamic acid.",
+    "hook": "Tranexamic acid in trauma. When does it stop helping?",
+    "clues": [
+      "bleeding trauma patient"
+    ],
+    "key_clue": "to improve survival",
+    "trap": "A",
+    "takehome": "Give tranexamic acid within 3 hours of injury.\nAfter 3 hours it may harm (CRASH-2)."
   },
   {
     "id": "SB036-05",
@@ -3452,7 +3636,14 @@
     "answer": "B",
     "reason": "Lap-belt flexion crushes bowel against the spine.",
     "explanation": "The combination of a seat-belt sign and flexion-distraction fracture carries a high rate of hollow viscus injury. CT can miss early bowel injury, so serial examinations or a low threshold for laparoscopy are needed.",
-    "pearl": "Free fluid without solid organ injury on CT: suspect bowel injury."
+    "pearl": "Free fluid without solid organ injury on CT: suspect bowel injury.",
+    "hook": "Seat-belt sign plus a Chance fracture. What's hiding?",
+    "clues": [
+      "restrained driver"
+    ],
+    "key_clue": "Chance fracture of L1",
+    "trap": "A",
+    "takehome": "Seat-belt sign + Chance fracture:\nactively look for bowel and mesenteric injury."
   },
   {
     "id": "SB036-08",
@@ -3524,7 +3715,12 @@
     "answer": "B",
     "reason": "ACS requires both raised pressure and organ failure.",
     "explanation": "Intra-abdominal hypertension is a sustained pressure of 12 mmHg or more. When it exceeds 20 mmHg with new organ dysfunction (oliguria, high airway pressures, hypotension) it is compartment syndrome, and decompression is usually needed.",
-    "pearl": "Clinical examination is unreliable: measure bladder pressure."
+    "pearl": "Clinical examination is unreliable: measure bladder pressure.",
+    "hook": "Tense abdomen in ICU. When is it compartment syndrome?",
+    "clues": [],
+    "key_clue": "abdominal compartment syndrome",
+    "trap": "A",
+    "takehome": "ACS = IAP above 20 mmHg with new organ dysfunction.\nIAH starts at 12 mmHg."
   },
   {
     "id": "SB037-02",
@@ -3578,7 +3774,14 @@
     "answer": "B",
     "reason": "Negative pressure controls fluid and limits fascial retraction.",
     "explanation": "Negative-pressure systems, especially with dynamic fascial traction, achieve the highest closure rates. Each day the abdomen stays open increases the risk of fistula and frozen abdomen.",
-    "pearl": "Aim for fascial closure within 7 days."
+    "pearl": "Aim for fascial closure within 7 days.",
+    "hook": "Open abdomen. Which dressing gets the fascia closed?",
+    "clues": [
+      "open abdomen"
+    ],
+    "key_clue": "primary fascial closure",
+    "trap": "C",
+    "takehome": "Negative-pressure therapy gives the best fascial closure rates.\nAim to close within 7 days."
   },
   {
     "id": "SB037-05",
@@ -3632,7 +3835,14 @@
     "answer": "D",
     "reason": "Distal obstruction keeps effluent flowing through the fistula.",
     "explanation": "Factors against closure are summarised as FRIENDS: foreign body, radiation, inflammatory bowel disease, epithelialisation, neoplasm, distal obstruction and sepsis or steroids. A long tract and low output favour closure.",
-    "pearl": "Most fistulas that will close do so within 4–6 weeks once sepsis is controlled."
+    "pearl": "Most fistulas that will close do so within 4–6 weeks once sepsis is controlled.",
+    "hook": "Enterocutaneous fistula. Will it close on its own?",
+    "clues": [
+      "enterocutaneous fistula"
+    ],
+    "key_clue": "will not close spontaneously",
+    "trap": "B",
+    "takehome": "Fistulas that won't close: FRIENDS.\nForeign body, radiation, IBD, epithelium, neoplasm, distal obstruction, sepsis."
   },
   {
     "id": "SB037-08",
@@ -3704,7 +3914,14 @@
     "answer": "D",
     "reason": "Hard signs mean immediate surgical exploration.",
     "explanation": "Hard signs are pulsatile bleeding, expanding or pulsatile haematoma, absent distal pulses, a bruit or thrill, and distal ischaemia. Soft signs, such as proximity or a stable haematoma, need further assessment with ABI or CT angiography.",
-    "pearl": "Hard signs: operate. Soft signs: investigate."
+    "pearl": "Hard signs: operate. Soft signs: investigate.",
+    "hook": "Stab wound to the thigh. Hard sign or soft sign?",
+    "clues": [
+      "penetrating thigh wound"
+    ],
+    "key_clue": "hard sign of arterial injury",
+    "trap": "B",
+    "takehome": "Hard signs = straight to theatre:\npulsatile bleeding, expanding haematoma, absent pulse, bruit, ischaemia."
   },
   {
     "id": "SB038-02",
@@ -3758,7 +3975,14 @@
     "answer": "B",
     "reason": "Two incisions can release all four compartments.",
     "explanation": "The anterolateral incision releases the anterior and lateral compartments, avoiding the superficial peroneal nerve. The posteromedial incision releases the superficial and deep posterior compartments, protecting the saphenous vein and nerve.",
-    "pearl": "Missing the deep posterior compartment is a common error."
+    "pearl": "Missing the deep posterior compartment is a common error.",
+    "hook": "Four compartments in the leg. How many incisions?",
+    "clues": [
+      "lower leg"
+    ],
+    "key_clue": "four-compartment fasciotomy",
+    "trap": "C",
+    "takehome": "Two incisions release all four compartments:\nanterolateral and posteromedial."
   },
   {
     "id": "SB038-05",
@@ -3812,7 +4036,14 @@
     "answer": "D",
     "reason": "The isthmus is fixed by the ligamentum arteriosum.",
     "explanation": "Rapid deceleration creates shear stress where the mobile arch meets the fixed descending aorta. Survivors usually have a contained tear and are diagnosed by CT angiography.",
-    "pearl": "A widened mediastinum on chest X-ray is a classic clue."
+    "pearl": "A widened mediastinum on chest X-ray is a classic clue.",
+    "hook": "High-speed deceleration. Where does the aorta tear?",
+    "clues": [
+      "blunt thoracic aortic injury"
+    ],
+    "key_clue": "most commonly located",
+    "trap": "A",
+    "takehome": "The isthmus, just past the left subclavian,\nis held by the ligamentum arteriosum."
   },
   {
     "id": "SB038-08",
@@ -3884,7 +4115,14 @@
     "answer": "C",
     "reason": "Blood at the meatus suggests urethral injury.",
     "explanation": "Blind catheterisation can convert a partial tear into a complete one. A retrograde urethrogram is done first. If the urethra is injured, a suprapubic catheter is placed.",
-    "pearl": "A high-riding prostate is unreliable; the urethrogram decides."
+    "pearl": "A high-riding prostate is unreliable; the urethrogram decides.",
+    "hook": "Pelvic fracture, blood at the meatus. Catheter now?",
+    "clues": [
+      "pelvic fracture"
+    ],
+    "key_clue": "blood at the urethral meatus",
+    "trap": "D",
+    "takehome": "Blood at the meatus: retrograde urethrogram first.\nNo blind catheter."
   },
   {
     "id": "SB039-02",
@@ -3938,7 +4176,14 @@
     "answer": "A",
     "reason": "Urine leaking into the peritoneum causes peritonitis and does not seal.",
     "explanation": "Intraperitoneal rupture often follows a blow to a full bladder and needs open or laparoscopic two-layer repair. Most extraperitoneal ruptures heal with 10–14 days of catheter drainage.",
-    "pearl": "Bone fragments in the bladder or bladder neck injury need repair even if extraperitoneal."
+    "pearl": "Bone fragments in the bladder or bladder neck injury need repair even if extraperitoneal.",
+    "hook": "Bladder rupture into the peritoneum. Catheter or theatre?",
+    "clues": [
+      "bladder rupture"
+    ],
+    "key_clue": "intraperitoneal",
+    "trap": "B",
+    "takehome": "Intraperitoneal rupture: repair.\nMost extraperitoneal ruptures: catheter drainage."
   },
   {
     "id": "SB039-05",
@@ -3992,7 +4237,14 @@
     "answer": "C",
     "reason": "Gynaecological, colorectal and urological operations cause most ureteric injuries.",
     "explanation": "Ureteric injury is often missed at surgery and presents later with flank pain, fever, urinoma or fistula. Recognition at the time of surgery allows immediate repair over a stent.",
-    "pearl": "Identify the ureter before ligating pelvic vessels."
+    "pearl": "Identify the ureter before ligating pelvic vessels.",
+    "hook": "Ureteric injury. Who usually causes it?",
+    "clues": [
+      "ureteric injury"
+    ],
+    "key_clue": "most common cause",
+    "trap": "A",
+    "takehome": "Most ureteric injuries are iatrogenic, during pelvic surgery.\nIdentify the ureter first."
   },
   {
     "id": "SB039-08",
@@ -4064,7 +4316,14 @@
     "answer": "C",
     "reason": "Early antibiotics reduce deep infection rates.",
     "explanation": "A first-generation cephalosporin is given for all open fractures, with gram-negative cover for severe injuries. Tetanus status is checked, the wound covered with a sterile dressing and the fracture splinted.",
-    "pearl": "Antibiotic timing matters more than time to debridement."
+    "pearl": "Antibiotic timing matters more than time to debridement.",
+    "hook": "Open fracture in casualty. When do antibiotics start?",
+    "clues": [
+      "open fracture"
+    ],
+    "key_clue": "When should antibiotics be given",
+    "trap": "A",
+    "takehome": "Open fracture: antibiotics as soon as possible,\nideally within 1 hour."
   },
   {
     "id": "SB040-02",
@@ -4118,7 +4377,15 @@
     "answer": "C",
     "reason": "The classic triad is respiratory, neurological and skin changes.",
     "explanation": "Fat embolism usually appears 24–72 hours after long bone fractures. Treatment is supportive. Early stabilisation of long bone fractures reduces its incidence.",
-    "pearl": "Petechiae in the axillae and conjunctivae are a key clue."
+    "pearl": "Petechiae in the axillae and conjunctivae are a key clue.",
+    "hook": "Day 2 after a femur fracture: hypoxic, confused, spotty.",
+    "clues": [
+      "hypoxaemia, confusion and petechiae",
+      "48 hours"
+    ],
+    "key_clue": "femoral shaft fracture",
+    "trap": "A",
+    "takehome": "Hypoxia + confusion + petechiae after a long-bone fracture\n= fat embolism syndrome."
   },
   {
     "id": "SB040-05",
@@ -4172,7 +4439,14 @@
     "answer": "C",
     "reason": "MESS combines tissue injury, ischaemia, shock and age.",
     "explanation": "A score of 7 or above was linked with amputation in early studies. Later work showed no score reliably predicts outcome, so the decision considers the whole patient and the limb.",
-    "pearl": "No scoring system should decide amputation alone."
+    "pearl": "No scoring system should decide amputation alone.",
+    "hook": "Mangled limb. Which score has meant amputation?",
+    "clues": [
+      "predicted amputation"
+    ],
+    "key_clue": "Mangled Extremity Severity Score",
+    "trap": "B",
+    "takehome": "MESS of 7 or more was linked to amputation,\nbut no score decides alone."
   },
   {
     "id": "SB040-08",
@@ -4244,7 +4518,14 @@
     "answer": "C",
     "reason": "This is the Cushing reflex.",
     "explanation": "Rising ICP reduces cerebral perfusion, triggering a sympathetic surge that raises BP. Baroreceptors then slow the heart, and brainstem compression disturbs breathing. It is a late sign.",
-    "pearl": "Pupillary dilatation on the side of the mass is another sign of herniation."
+    "pearl": "Pupillary dilatation on the side of the mass is another sign of herniation.",
+    "hook": "Head injury, BP rising, pulse falling. What's coming?",
+    "clues": [
+      "raised intracranial pressure"
+    ],
+    "key_clue": "impending herniation",
+    "trap": "B",
+    "takehome": "Cushing triad: hypertension, bradycardia, irregular breathing.\nIt is a late sign."
   },
   {
     "id": "SB041-02",
@@ -4298,7 +4579,14 @@
     "answer": "C",
     "reason": "Patients 50–69 years: SBP ≥100; 15–49 or over 70: SBP ≥110.",
     "explanation": "A single episode of hypotension or hypoxia greatly worsens outcome after TBI. Target SpO2 is at least 94% and PaCO2 35–45 mmHg, with hyperventilation reserved for impending herniation.",
-    "pearl": "Permissive hypotension does not apply to head injury."
+    "pearl": "Permissive hypotension does not apply to head injury.",
+    "hook": "Severe TBI at 55. What BP do you defend?",
+    "clues": [
+      "severe TBI"
+    ],
+    "key_clue": "55-year-old",
+    "trap": "B",
+    "takehome": "Brain Trauma Foundation: SBP 100 or more at 50–69 years,\n110 or more otherwise."
   },
   {
     "id": "SB041-05",
@@ -4352,7 +4640,14 @@
     "answer": "D",
     "reason": "Central fibres for the arms are affected more than lateral fibres for the legs.",
     "explanation": "Hyperextension in a spondylotic spine compresses the cord centrally. It is the most common incomplete cord syndrome and often recovers partly, with the legs, bladder and finally the hands improving in that order.",
-    "pearl": "Anterior cord syndrome spares only proprioception and vibration."
+    "pearl": "Anterior cord syndrome spares only proprioception and vibration.",
+    "hook": "Elderly fall, arms weaker than legs. Which cord syndrome?",
+    "clues": [
+      "hyperextends his neck"
+    ],
+    "key_clue": "weakness much worse in the arms than the legs",
+    "trap": "A",
+    "takehome": "Central cord syndrome: hyperextension in an old spine.\nArms worse than legs."
   },
   {
     "id": "SB041-08",
@@ -4424,7 +4719,14 @@
     "answer": "D",
     "reason": "Trauma kills more children than all other causes combined.",
     "explanation": "Road traffic accidents, drowning, falls and non-accidental injury dominate. Head injury causes most trauma deaths in children.",
-    "pearl": "Prevention (car seats, helmets, pool fencing) saves the most lives."
+    "pearl": "Prevention (car seats, helmets, pool fencing) saves the most lives.",
+    "hook": "After age 1, what kills the most children?",
+    "clues": [
+      "children over 1 year of age"
+    ],
+    "key_clue": "leading cause of death",
+    "trap": "B",
+    "takehome": "Injury is the leading cause of death in children over 1.\nHead injury causes most of it."
   },
   {
     "id": "SB042-02",
@@ -4478,7 +4780,12 @@
     "answer": "D",
     "reason": "Children's elastic spines allow cord injury without fractures.",
     "explanation": "Ligamentous laxity lets the spine stretch more than the cord can. Plain films and CT may be normal, but MRI shows cord or ligament injury. Delayed onset of deficits is common.",
-    "pearl": "MRI is the investigation of choice."
+    "pearl": "MRI is the investigation of choice.",
+    "hook": "Child with cord signs, normal X-ray and CT. The name?",
+    "clues": [],
+    "key_clue": "SCIWORA",
+    "trap": "C",
+    "takehome": "SCIWORA: cord injury with normal X-ray and CT.\nMRI shows it."
   },
   {
     "id": "SB042-05",
@@ -4532,7 +4839,14 @@
     "answer": "C",
     "reason": "The handlebar compresses the pancreas and duodenum against the spine.",
     "explanation": "Symptoms may be delayed and early CT can be normal. A rising amylase or lipase prompts repeat imaging. Duodenal haematoma causes vomiting and usually resolves with nasogastric decompression.",
-    "pearl": "A handlebar mark on the abdomen is a warning sign."
+    "pearl": "A handlebar mark on the abdomen is a warning sign.",
+    "hook": "Handlebar to the belly. What can't you miss?",
+    "clues": [
+      "bicycle handlebars"
+    ],
+    "key_clue": "epigastric pain",
+    "trap": "A",
+    "takehome": "Handlebar injury: think pancreas and duodenum.\nEarly CT can be normal."
   },
   {
     "id": "SB042-08",
@@ -4604,7 +4918,15 @@
     "answer": "C",
     "reason": "4 × 70 × 40 = 11,200 mL in 24 h; half in the first 8 h.",
     "explanation": "The first half is given in the 8 hours from the time of burn, not from arrival. The rest is given over the next 16 hours. Fluid rates are then adjusted to urine output.",
-    "pearl": "Watch for fluid creep: over-resuscitation causes compartment syndromes."
+    "pearl": "Watch for fluid creep: over-resuscitation causes compartment syndromes.",
+    "hook": "Burns, 40% TBSA, 70 kg. The first 8 hours?",
+    "clues": [
+      "70-kg adult",
+      "40% TBSA burns"
+    ],
+    "key_clue": "first 8 hours from injury",
+    "trap": "D",
+    "takehome": "Parkland: 4 mL × kg × %TBSA in 24 hours.\nHalf in the first 8 hours from the burn."
   },
   {
     "id": "SB043-02",
@@ -4658,7 +4980,14 @@
     "answer": "B",
     "reason": "100% oxygen shortens the half-life of carbon monoxide.",
     "explanation": "In room air carbon monoxide's half-life is about 4–5 hours, falling to about 1 hour on 100% oxygen. Pulse oximetry falsely reads normal, so co-oximetry is needed. Hyperbaric oxygen is controversial.",
-    "pearl": "Pulse oximetry cannot tell carboxyhaemoglobin from oxyhaemoglobin."
+    "pearl": "Pulse oximetry cannot tell carboxyhaemoglobin from oxyhaemoglobin.",
+    "hook": "House fire, carboxyhaemoglobin 25%. First move?",
+    "clues": [
+      "house-fire victim"
+    ],
+    "key_clue": "carboxyhaemoglobin level of 25%",
+    "trap": "C",
+    "takehome": "Carbon monoxide: 100% oxygen first.\nPulse oximetry reads falsely normal."
   },
   {
     "id": "SB043-05",
@@ -4712,7 +5041,14 @@
     "answer": "C",
     "reason": "Mafenide inhibits carbonic anhydrase.",
     "explanation": "Mafenide penetrates eschar well and is useful for ear cartilage and deep burns. Silver sulfadiazine can cause transient leucopenia. Silver nitrate causes hyponatraemia and staining.",
-    "pearl": "Hyperchloraemic acidosis with mafenide: switch agents."
+    "pearl": "Hyperchloraemic acidosis with mafenide: switch agents.",
+    "hook": "A burn cream that drops the pH. Which one?",
+    "clues": [
+      "topical antimicrobial"
+    ],
+    "key_clue": "metabolic acidosis",
+    "trap": "A",
+    "takehome": "Mafenide inhibits carbonic anhydrase:\nmetabolic acidosis.\nSilver sulfadiazine: leucopenia."
   },
   {
     "id": "SB043-08",
@@ -4784,7 +5120,14 @@
     "answer": "C",
     "reason": "J waves are typical of hypothermia.",
     "explanation": "Hypothermia also causes bradycardia, prolonged intervals and atrial fibrillation. Below about 28 °C ventricular fibrillation becomes likely, and rough handling can trigger it.",
-    "pearl": "J waves get bigger as the temperature falls."
+    "pearl": "J waves get bigger as the temperature falls.",
+    "hook": "Hypothermia at 30 °C. Name the ECG sign.",
+    "clues": [
+      "hypothermic patient at 30 °C"
+    ],
+    "key_clue": "junction of the QRS and ST segment",
+    "trap": "D",
+    "takehome": "Osborn (J) waves in hypothermia\ngrow as the temperature falls."
   },
   {
     "id": "SB044-02",
@@ -4838,7 +5181,14 @@
     "answer": "A",
     "reason": "Pasteurella infection develops within 24 hours of a cat bite.",
     "explanation": "Cat bites are deep punctures and often infected. Amoxicillin–clavulanate covers Pasteurella, streptococci, staphylococci and anaerobes. Capnocytophaga follows dog bites, especially in splenectomised patients.",
-    "pearl": "Cat bites over the hand deserve prophylactic antibiotics."
+    "pearl": "Cat bites over the hand deserve prophylactic antibiotics.",
+    "hook": "Cat bite on the hand. Which organism?",
+    "clues": [
+      "classically transmitted"
+    ],
+    "key_clue": "cat bites",
+    "trap": "D",
+    "takehome": "Cat bite: Pasteurella multocida.\nTreat with amoxicillin-clavulanate."
   },
   {
     "id": "SB044-05",
@@ -4892,7 +5242,14 @@
     "answer": "A",
     "reason": "Early excision does not help and can worsen scarring.",
     "explanation": "Loxoscelism causes a painful necrotic ulcer from sphingomyelinase D. Wait for the lesion to demarcate over weeks before debridement and grafting.",
-    "pearl": "Systemic loxoscelism can cause haemolysis and kidney injury."
+    "pearl": "Systemic loxoscelism can cause haemolysis and kidney injury.",
+    "hook": "Necrotic spider bite. Cut it out now?",
+    "clues": [
+      "necrotic wound"
+    ],
+    "key_clue": "brown recluse spider bite",
+    "trap": "B",
+    "takehome": "Brown recluse necrosis: local care and wait.\nExcise only after demarcation."
   },
   {
     "id": "SB044-08",
@@ -4964,7 +5321,14 @@
     "answer": "C",
     "reason": "Visible fat without deeper exposure is stage 3.",
     "explanation": "Stage 1 is non-blanching erythema. Stage 2 is partial-thickness loss with exposed dermis. Stage 4 exposes fascia, muscle, tendon or bone. An unstageable injury is covered by slough or eschar.",
-    "pearl": "Reposition at risk patients at least every 2 hours."
+    "pearl": "Reposition at risk patients at least every 2 hours.",
+    "hook": "Fat visible, no bone or tendon. Which stage?",
+    "clues": [
+      "full-thickness skin loss"
+    ],
+    "key_clue": "visible fat",
+    "trap": "D",
+    "takehome": "Stage 3: full thickness, fat visible.\nStage 4: bone, tendon or muscle exposed."
   },
   {
     "id": "SB045-02",
@@ -5018,7 +5382,14 @@
     "answer": "D",
     "reason": "Malignant change in chronic wounds is usually squamous cell carcinoma.",
     "explanation": "Marjolin ulcers occur in old burn scars, chronic osteomyelitis sinuses and long-standing ulcers. They are aggressive and metastasise more often than other skin SCCs. Biopsy any non-healing chronic wound.",
-    "pearl": "Biopsy chronic wounds that change or fail to heal."
+    "pearl": "Biopsy chronic wounds that change or fail to heal.",
+    "hook": "An old burn scar that won't heal. Worry?",
+    "clues": [
+      "non-healing ulcer"
+    ],
+    "key_clue": "chronic burn scar",
+    "trap": "A",
+    "takehome": "Marjolin ulcer = squamous cell carcinoma in a chronic wound.\nBiopsy it."
   },
   {
     "id": "SB045-05",
@@ -5072,7 +5443,14 @@
     "answer": "D",
     "reason": "Calcified, non-compressible arteries falsely raise ABI.",
     "explanation": "Toe arteries are usually spared from calcification. A toe pressure below 30 mmHg predicts poor healing. Transcutaneous oxygen and duplex scanning add information.",
-    "pearl": "An ABI above 1.3 is unreliable."
+    "pearl": "An ABI above 1.3 is unreliable.",
+    "hook": "Diabetic foot, ABI 1.4. Reassuring?",
+    "clues": [
+      "diabetic with a foot ulcer"
+    ],
+    "key_clue": "ABI of 1.4",
+    "trap": "A",
+    "takehome": "Calcified vessels falsely raise ABI in diabetes.\nUse toe pressures."
   },
   {
     "id": "SB045-08",
@@ -5144,7 +5522,15 @@
     "answer": "C",
     "reason": "Berlin: mild 200–300, moderate 100–200, severe 100 or less.",
     "explanation": "ARDS requires onset within 1 week, bilateral opacities, a cause other than heart failure and PEEP of at least 5 cmH2O.",
-    "pearl": "Severity is graded on the PaO2/FiO2 ratio."
+    "pearl": "Severity is graded on the PaO2/FiO2 ratio.",
+    "hook": "P/F ratio 150 on PEEP 8. How bad is it?",
+    "clues": [
+      "bilateral infiltrates",
+      "not explained by heart failure"
+    ],
+    "key_clue": "PaO2/FiO2 ratio of 150",
+    "trap": "D",
+    "takehome": "Berlin ARDS: mild 200–300, moderate 100–200,\nsevere 100 or less, on PEEP 5 or more."
   },
   {
     "id": "SB046-02",
@@ -5198,7 +5584,14 @@
     "answer": "A",
     "reason": "Sepsis-3 focuses on organ dysfunction, not inflammation.",
     "explanation": "qSOFA (respiratory rate 22 or more, altered mental state, systolic BP 100 or less) is a bedside screening tool. Septic shock needs vasopressors for MAP 65 and lactate above 2 mmol/L despite fluids.",
-    "pearl": "SIRS is no longer part of the definition."
+    "pearl": "SIRS is no longer part of the definition.",
+    "hook": "Sepsis-3 dropped SIRS. So what is sepsis now?",
+    "clues": [
+      "Sepsis-3"
+    ],
+    "key_clue": "How is sepsis defined",
+    "trap": "B",
+    "takehome": "Sepsis-3: infection with organ dysfunction,\na SOFA rise of 2 or more."
   },
   {
     "id": "SB046-05",
@@ -5252,7 +5645,14 @@
     "answer": "B",
     "reason": "Head-up positioning reduces aspiration.",
     "explanation": "Other measures in the VAP bundle are daily sedation breaks, spontaneous breathing trials, oral care and subglottic secretion drainage.",
-    "pearl": "Wean from the ventilator as early as possible."
+    "pearl": "Wean from the ventilator as early as possible.",
+    "hook": "Ventilated patient. One simple thing cuts pneumonia.",
+    "clues": [
+      "reduces"
+    ],
+    "key_clue": "ventilator-associated pneumonia",
+    "trap": "D",
+    "takehome": "Head up 30–45 degrees,\ndaily sedation breaks and early weaning."
   },
   {
     "id": "SB046-08",
@@ -5324,7 +5724,14 @@
     "answer": "D",
     "reason": "A respiratory rate above 30 means immediate.",
     "explanation": "START checks walking, breathing, rate above 30, radial pulse or capillary refill over 2 seconds, and ability to follow commands. Any abnormal finding makes the patient immediate.",
-    "pearl": "Triage takes under 60 seconds per patient."
+    "pearl": "Triage takes under 60 seconds per patient.",
+    "hook": "Mass casualty. Breathing at 34 a minute. Which tag?",
+    "clues": [
+      "START triage"
+    ],
+    "key_clue": "respiratory rate of 34 per minute",
+    "trap": "A",
+    "takehome": "START: respiratory rate above 30 = Immediate (red)."
   },
   {
     "id": "SB048-02",
@@ -5378,7 +5785,14 @@
     "answer": "A",
     "reason": "Secondary injury is caused by projectiles.",
     "explanation": "Primary is the pressure wave, secondary is fragments, tertiary is the body being thrown, and quaternary covers burns, crush and toxic exposure. Secondary injuries are the most common.",
-    "pearl": "Fragment wounds may hide deep injuries."
+    "pearl": "Fragment wounds may hide deep injuries.",
+    "hook": "Bomb blast injuries. What does secondary mean?",
+    "clues": [
+      "blast injury"
+    ],
+    "key_clue": "secondary",
+    "trap": "B",
+    "takehome": "Primary: pressure wave. Secondary: fragments.\nTertiary: thrown. Quaternary: burns and the rest."
   },
   {
     "id": "SB048-05",
@@ -5432,7 +5846,14 @@
     "answer": "A",
     "reason": "Over-triage overwhelms resources needed by the sickest.",
     "explanation": "Sending minor injuries to the trauma bay delays care for critical patients. In mass casualties over-triage correlates with critical mortality, so senior surgeons should lead triage.",
-    "pearl": "Experienced triage officers reduce over-triage."
+    "pearl": "Experienced triage officers reduce over-triage.",
+    "hook": "Mass casualty: send everyone to resus. Good idea?",
+    "clues": [
+      "mass casualty event"
+    ],
+    "key_clue": "excessive over-triage",
+    "trap": "C",
+    "takehome": "Over-triage swamps resources\nand raises deaths among the critically injured."
   },
   {
     "id": "SB048-08",
@@ -5504,7 +5925,14 @@
     "answer": "D",
     "reason": "Hyperacute rejection is antibody mediated and immediate.",
     "explanation": "Preformed antibodies bind graft endothelium and activate complement, causing thrombosis. It is prevented by ABO matching and a negative crossmatch, and the graft must be removed.",
-    "pearl": "Crossmatching has made hyperacute rejection rare."
+    "pearl": "Crossmatching has made hyperacute rejection rare.",
+    "hook": "The kidney turns blue on the table. Why?",
+    "clues": [
+      "kidney graft turns cyanotic and mottled"
+    ],
+    "key_clue": "within minutes of reperfusion",
+    "trap": "A",
+    "takehome": "Hyperacute rejection: preformed antibodies (ABO or HLA).\nPrevented by crossmatching."
   },
   {
     "id": "SB049-02",
@@ -5558,7 +5986,14 @@
     "answer": "A",
     "reason": "mTOR inhibitors slow fibroblast proliferation.",
     "explanation": "Sirolimus and everolimus inhibit mTOR. They are less nephrotoxic than calcineurin inhibitors but cause poor healing, lymphoceles, hyperlipidaemia and pneumonitis. They are often delayed until wounds have healed.",
-    "pearl": "mTOR inhibitors also have anti-tumour effects."
+    "pearl": "mTOR inhibitors also have anti-tumour effects.",
+    "hook": "Transplant patient, wound won't heal. Which drug?",
+    "clues": [
+      "impaired wound healing"
+    ],
+    "key_clue": "lymphocele formation",
+    "trap": "B",
+    "takehome": "mTOR inhibitors (sirolimus, everolimus):\npoor wound healing and lymphoceles."
   },
   {
     "id": "SB049-05",
@@ -5612,7 +6047,14 @@
     "answer": "A",
     "reason": "Tacrolimus is more diabetogenic.",
     "explanation": "Ciclosporin causes more hirsutism, gum hyperplasia and hypertension. Both cause nephrotoxicity, hyperkalaemia, hypomagnesaemia and tremor.",
-    "pearl": "Remember: ciclosporin changes the face (hair and gums)."
+    "pearl": "Remember: ciclosporin changes the face (hair and gums).",
+    "hook": "Tacrolimus or ciclosporin? Spot the side effect.",
+    "clues": [
+      "Compared with ciclosporin"
+    ],
+    "key_clue": "more common with tacrolimus",
+    "trap": "D",
+    "takehome": "Tacrolimus: more diabetes.\nCiclosporin: hirsutism and gum hyperplasia."
   },
   {
     "id": "SB049-08",
@@ -5684,7 +6126,14 @@
     "answer": "D",
     "reason": "Classic series show about 10%, 30% and 80% for classes A, B and C.",
     "explanation": "Elective surgery is generally avoided in class C. MELD and the Mayo risk score give more precise estimates. Optimise ascites, nutrition and coagulation before any operation.",
-    "pearl": "Consider transplant referral rather than elective surgery in class C."
+    "pearl": "Consider transplant referral rather than elective surgery in class C.",
+    "hook": "Child–Pugh C. Elective laparotomy. The risk?",
+    "clues": [
+      "elective abdominal surgery"
+    ],
+    "key_clue": "Child–Pugh class C",
+    "trap": "C",
+    "takehome": "Historic mortality: Child A about 10%, B about 30%, C about 80%."
   },
   {
     "id": "SB051-02",
@@ -5738,7 +6187,14 @@
     "answer": "A",
     "reason": "Lower portal pressure reduces bleeding and ascitic leak.",
     "explanation": "Preoperative TIPS is used for selected patients with portal hypertension. It can worsen encephalopathy and liver function, so it is avoided in advanced liver failure.",
-    "pearl": "TIPS is a bridge, not a cure."
+    "pearl": "TIPS is a bridge, not a cure.",
+    "hook": "Cirrhotic needs surgery. Does a TIPS help?",
+    "clues": [
+      "cirrhotic needing abdominal surgery"
+    ],
+    "key_clue": "preoperative TIPS",
+    "trap": "B",
+    "takehome": "Preoperative TIPS lowers portal pressure and ascites\nin selected cirrhotics."
   },
   {
     "id": "SB051-05",
@@ -5792,7 +6248,14 @@
     "answer": "A",
     "reason": "mTOR inhibitors impair wound healing.",
     "explanation": "Switching to a calcineurin inhibitor several weeks before surgery reduces dehiscence, hernia and lymphocele. Changes should be made with the transplant team.",
-    "pearl": "Always involve the transplant team in perioperative drug changes."
+    "pearl": "Always involve the transplant team in perioperative drug changes.",
+    "hook": "Transplant patient for elective surgery. Which drug to switch?",
+    "clues": [
+      "elective surgery"
+    ],
+    "key_clue": "wound complications",
+    "trap": "B",
+    "takehome": "Switch sirolimus before elective surgery\nto cut wound problems."
   },
   {
     "id": "SB051-08",
@@ -5864,7 +6327,14 @@
     "answer": "C",
     "reason": "The external iliac artery is accessible in the extraperitoneal iliac fossa.",
     "explanation": "The renal vein is joined to the external iliac vein. The ureter is implanted into the bladder over a stent using an extravesical technique.",
-    "pearl": "The right iliac fossa is often chosen because the iliac vein is more superficial."
+    "pearl": "The right iliac fossa is often chosen because the iliac vein is more superficial.",
+    "hook": "New kidney in the iliac fossa. Plumbed into what?",
+    "clues": [
+      "kidney transplant"
+    ],
+    "key_clue": "renal artery",
+    "trap": "A",
+    "takehome": "Renal artery to external iliac artery,\nvein to external iliac vein."
   },
   {
     "id": "SB052-02",
@@ -5926,7 +6396,14 @@
     "answer": "D",
     "reason": "The distal ureter has a fragile blood supply.",
     "explanation": "The ureter depends on blood from the renal artery, so distal ischaemia causes leaks and strictures. Management is drainage with a catheter and stent, with surgical revision if needed.",
-    "pearl": "Preserve the tissue around the lower pole of the graft to protect ureteric blood flow."
+    "pearl": "Preserve the tissue around the lower pole of the graft to protect ureteric blood flow.",
+    "hook": "Urine leak after a kidney transplant. Where?",
+    "clues": [
+      "after kidney transplant"
+    ],
+    "key_clue": "urinary leaks",
+    "trap": "A",
+    "takehome": "Leaks occur at the ureteroneocystostomy:\nthe distal ureter has the poorest blood supply."
   },
   {
     "id": "SB052-05",
@@ -5980,7 +6457,14 @@
     "answer": "B",
     "reason": "No antiviral is reliably effective against BK virus.",
     "explanation": "BK polyomavirus causes interstitial nephritis that mimics rejection. Screening for BK viraemia allows early dose reduction, but rejection risk rises when immunosuppression is lowered.",
-    "pearl": "Biopsy with SV40 staining confirms the diagnosis."
+    "pearl": "Biopsy with SV40 staining confirms the diagnosis.",
+    "hook": "BK virus in the graft. What's the fix?",
+    "clues": [
+      "kidney transplant recipient"
+    ],
+    "key_clue": "BK virus nephropathy",
+    "trap": "C",
+    "takehome": "BK nephropathy: reduce immunosuppression.\nNo reliable antiviral."
   },
   {
     "id": "SB052-08",
@@ -6052,7 +6536,14 @@
     "answer": "D",
     "reason": "Alcohol has overtaken hepatitis C since direct-acting antivirals.",
     "explanation": "Effective hepatitis C treatment reduced HCV listings. Metabolic dysfunction-associated steatotic liver disease is rising fast. Selected patients with severe alcohol-associated hepatitis are transplanted early.",
-    "pearl": "Hepatitis B and C both respond to antiviral therapy now."
+    "pearl": "Hepatitis B and C both respond to antiviral therapy now.",
+    "hook": "Top reason for liver transplant in the US now?",
+    "clues": [
+      "United States"
+    ],
+    "key_clue": "most common indication",
+    "trap": "A",
+    "takehome": "Alcohol-associated liver disease has overtaken hepatitis C\nas the top US indication."
   },
   {
     "id": "SB053-02",
@@ -6106,7 +6597,14 @@
     "answer": "B",
     "reason": "There is no collateral arterial supply after transplant.",
     "explanation": "In the native liver collaterals exist, but the transplanted liver depends on the anastomosed hepatic artery. Ischaemia causes bile leaks, strictures and abscesses.",
-    "pearl": "Unexplained bile leak after transplant: check the hepatic artery."
+    "pearl": "Unexplained bile leak after transplant: check the hepatic artery.",
+    "hook": "Hepatic artery clots after transplant. Why do bile ducts die?",
+    "clues": [
+      "after liver transplant"
+    ],
+    "key_clue": "hepatic artery thrombosis",
+    "trap": "A",
+    "takehome": "Donor bile ducts rely only on the hepatic artery.\nUnexplained bile leak: check the artery."
   },
   {
     "id": "SB053-05",
@@ -6160,7 +6658,14 @@
     "answer": "A",
     "reason": "Biliary complications are the commonest technical problem after transplant.",
     "explanation": "Strictures are treated with ERCP and stenting. Non-anastomotic strictures are linked to ischaemia and are harder to treat.",
-    "pearl": "Biliary complications are called the Achilles heel of liver transplant."
+    "pearl": "Biliary complications are called the Achilles heel of liver transplant.",
+    "hook": "Liver transplant's weak spot. Which bile duct problem?",
+    "clues": [
+      "after liver transplant"
+    ],
+    "key_clue": "biliary anastomosis",
+    "trap": "B",
+    "takehome": "Anastomotic stricture is the commonest biliary complication.\nTreat with ERCP and stenting."
   },
   {
     "id": "SB053-08",
@@ -6232,7 +6737,14 @@
     "answer": "C",
     "reason": "Most recipients have type 1 diabetes with end-stage kidney disease.",
     "explanation": "SPK has the best pancreas graft survival, partly because kidney rejection can be used as a marker. It also improves survival compared with kidney transplant alone in suitable patients.",
-    "pearl": "Kidney creatinine is a surrogate marker of pancreas rejection in SPK."
+    "pearl": "Kidney creatinine is a surrogate marker of pancreas rejection in SPK.",
+    "hook": "Pancreas transplant. Which type is commonest?",
+    "clues": [
+      "pancreas transplant"
+    ],
+    "key_clue": "most common type",
+    "trap": "A",
+    "takehome": "Simultaneous pancreas–kidney (SPK) is the commonest\nand has the best graft survival."
   },
   {
     "id": "SB054-02",
@@ -6286,7 +6798,14 @@
     "answer": "D",
     "reason": "Rejection reduces exocrine output before endocrine failure.",
     "explanation": "Urinary amylase falls before hyperglycaemia develops. Enteric-drained grafts lack this marker, so serum lipase, kidney function in SPK and biopsy are used.",
-    "pearl": "Hyperglycaemia is a late sign of rejection."
+    "pearl": "Hyperglycaemia is a late sign of rejection.",
+    "hook": "Bladder-drained pancreas. Which test flags rejection?",
+    "clues": [
+      "bladder-drained pancreas transplant"
+    ],
+    "key_clue": "early rejection",
+    "trap": "A",
+    "takehome": "Falling urinary amylase is an early rejection sign.\nHigh glucose comes late."
   },
   {
     "id": "SB054-05",
@@ -6340,7 +6859,14 @@
     "answer": "A",
     "reason": "Insulin reaches the liver first, as in normal physiology.",
     "explanation": "Systemic drainage into the iliac vein causes high peripheral insulin levels. No clear clinical difference in outcomes has been proven, so both approaches are used.",
-    "pearl": "Systemic venous drainage is technically easier."
+    "pearl": "Systemic venous drainage is technically easier.",
+    "hook": "Pancreas graft into the portal vein. Why bother?",
+    "clues": [
+      "pancreas graft"
+    ],
+    "key_clue": "portal venous drainage",
+    "trap": "B",
+    "takehome": "Portal drainage sends insulin to the liver first,\navoiding peripheral hyperinsulinaemia."
   },
   {
     "id": "SB054-08",
