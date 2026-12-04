@@ -6,6 +6,9 @@ on:
       qid:
         description: "MCQ id to narrate"
         default: "SB027-01"
+      variants:
+        description: "Comma list of b1,b2,b3,b4"
+        default: "b1,b2,b3,b4"
 
 permissions:
   contents: write
@@ -25,13 +28,13 @@ jobs:
           pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install chatterbox-tts
       - name: Render samples
-        run: python lab/voice_lab.py "${{ inputs.qid }}"
+        run: python lab/voice_lab.py "${{ inputs.qid }}" "${{ inputs.variants }}"
       - name: Save samples on the voice-lab branch
         if: always()
         run: |
           git config user.name "mcq-daily-bot"
           git config user.email "actions@users.noreply.github.com"
           git checkout -B voice-lab
-          git add -f lab/out/*.mp3 || true
+          git add -f lab/out || true
           git commit -m "Voice lab samples for ${{ inputs.qid }}" || exit 0
           git push -f origin voice-lab
