@@ -120,9 +120,60 @@ def say(text, voice):
     return np.tanh(a * 1.3) / 1.3                                # soft-limit the peaks
 
 
+TIMINGS = {}   # {"take": [(start, end), ...]} per displayed explanation word, seconds from clip start
+
+
+def _raw(text, voice):
+    lang = "en-gb" if voice.startswith("b") else "en-us"
+    samples, sr = model().create(text, voice=voice, speed=SPEED, lang=lang)
+    a = resample_poly(np.asarray(samples, dtype=np.float32), SR, sr).astype(np.float32)
+    nz = np.flatnonzero(np.abs(a) > 0.01)
+    return a[max(0, nz[0] - 600): nz[-1] + 1800] if len(nz) else a
+
+
+def _weight(word, lang):
+    ph = model().tokenizer.phonemize(spoken(word), lang)
+    return len([c for c in ph if c not in "ˈˌː .,;:!?-"]) + 1.5
+
+
+def say_timed(text, voice):
+    """Speak text clause by clause and estimate when each displayed word is said.
+    Clause starts are exact; words inside a clause share its time by phoneme count."""
+    lang = "en-gb" if voice.startswith("b") else "en-us"
+    words = text.split()
+    chunks, cur = [], []
+    for i, w in enumerate(words):
+        cur.append(i)
+        if re.search(r"[,;:.?!]$", w) or i == len(words) - 1:
+            chunks.append(cur); cur = []
+    parts, times, t = [], [], 0.0
+    for ch in chunks:
+        a = _raw(spoken(" ".join(words[i] for i in ch)), voice)
+        dur = len(a) / SR
+        ws = [_weight(words[i], lang) for i in ch]
+        lead = min(0.06, dur * 0.05)
+        acc = t + lead
+        for wgt in ws:
+            span = (dur - lead) * wgt / sum(ws)
+            times.append((acc, acc + span)); acc += span
+        pause = 0.28 if re.search(r"[.?!]$", words[ch[-1]]) else 0.12
+        parts += [a, np.zeros(int(pause * SR), np.float32)]
+        t += dur + pause
+    a = np.concatenate(parts)
+    a = a / (np.sqrt(np.mean(a[np.abs(a) > 0.005] ** 2)) + 1e-9) * 0.13
+    return np.tanh(a * 1.3) / 1.3, times
+
+
 def prepare(q, voice):
     """Synthesise the three clips; returns {name: samples at 44.1 kHz}."""
-    return {k: say(v, voice) for k, v in lines(q).items()}
+    TIMINGS.clear()
+    ln = lines(q)
+    clips = {k: say(ln[k], voice) for k in ("hook", "answer")}
+    if TAKE[0] == "explanation":
+        clips["take"], TIMINGS["take"] = say_timed(q.get("explanation") or q["reason"], voice)
+    else:
+        clips["take"] = say(ln["take"], voice)
+    return clips
 
 
 def durations(clips):

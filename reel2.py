@@ -291,6 +291,10 @@ def build_layers(q, d):
 STRIP_BOX = [None]
 
 
+EXPL_BOXES = [None]   # explanation word positions on the pearl panel
+WORD_T = [None]       # (start, end) reel time of each spoken explanation word, when the voice reads it
+
+
 def pearl_panel(q, d):
     acc = d["accent"]
     img, dr = canvas()
@@ -313,6 +317,14 @@ def pearl_panel(q, d):
     for esz in (40, 38, 36, 34, 32, 30):
         if y + text_block(dr, (0, 0), expl, "Regular", esz, CW, dry=True, spacing=1.36) <= 1250:
             break
+    fe, stepe, boxes = font("Regular", esz), int(esz * 1.36), []
+    for li, ln in enumerate(bot.wrap(dr, expl, fe, CW)):
+        x = L
+        for w in ln.split(" "):
+            ww = dr.textlength(w, font=fe)
+            boxes.append((w, x, y + li * stepe, ww))
+            x += ww + dr.textlength(" ", font=fe)
+    EXPL_BOXES[0] = dict(boxes=boxes, size=esz)
     y = text_block(dr, (L, y), expl, "Regular", esz, CW, fill=TH["body"], spacing=1.36)
     # follow strip sits right under the content (no empty gap), never below the safe zone
     fy = min(max(y + 50, 1000), 1340)
@@ -494,6 +506,14 @@ def frame(Ly, tl, t, d):
         p = in_out(prog(t, tl["pearl"], 0.4))
         y = RH * (1 - p)
         fr.paste(Ly["pearl"], (0, round(y)))
+        if WORD_T[0] and EXPL_BOXES[0] and p >= 1:
+            i = next((k for k, (a, b) in enumerate(WORD_T[0]) if a <= t < b), None)
+            if i is not None and i < len(EXPL_BOXES[0]["boxes"]):
+                w, x, wy, ww = EXPL_BOXES[0]["boxes"][i]
+                sz = EXPL_BOXES[0]["size"]
+                dd = ImageDraw.Draw(fr)
+                dd.rounded_rectangle((x - 6, wy - 2, x + ww + 6, wy + sz + 10), 8, fill=TH["clue"])
+                dd.text((x, wy), w, font=font("Regular", sz), fill=TH["key"])
         pt = t - tl["pearl"] - 2.1
         if 0 <= pt < 0.5 and Ly.get("strip"):
             sc = 1 + 0.04 * math.sin(math.pi * pt / 0.5)
@@ -603,6 +623,12 @@ def _build(q, d, out):
         import voice
         clips = voice.prepare(q, VOICE[0])
     tl = timeline(q, voice.durations(clips) if clips else None)
+    WORD_T[0] = None
+    if clips and voice.TIMINGS.get("take"):
+        t0 = voice.place(tl, clips)["take"]
+        ts = voice.TIMINGS["take"]
+        # keep the last word lit through short pauses so the highlight never flickers off mid-sentence
+        WORD_T[0] = [(t0 + a, t0 + (ts[k + 1][0] if k + 1 < len(ts) else b)) for k, (a, b) in enumerate(ts)]
     Ly = build_layers(q, d)
     Ly["frame0"] = frame(Ly, tl, 0.0, d)
     wav = out.with_suffix(".wav")
