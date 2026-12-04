@@ -603,6 +603,9 @@ def make_reel(q, d, number):
     reel2.MUSIC[0] = d.get("reel_music", "chill")
     reel2.THEME[0] = d.get("reel_theme", "lime")
     reel2.VOICE[0] = d.get("reel_voice") or None       # Kokoro voice-over; None = music only
+    if reel2.VOICE[0]:
+        import voice
+        voice.TAKE[0] = d.get("reel_voice_reads", "explanation")
     OUT.mkdir(exist_ok=True)
     out, tl = reel2.build(q, d, OUT / f"reel_{number:03d}_{q['id']}.mp4")
     return out, reel2.reel_caption(q, d), int(min(tl["timer"] + 1.0, 3.0) * 1000)

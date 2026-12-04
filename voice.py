@@ -33,7 +33,7 @@ WORD_ACRONYMS = {"GIST", "GISTs", "ERAS", "HIPEC", "ECMO", "TIPS", "MELD", "NICE
                  "FOLFIRINOX", "CAPOX", "MAP", "TACE", "PIPAC", "STRASS", "AMAROS", "KATHERINE", "SWOG", "NAVIGATOR",
                  "DYNAMIC", "COMBI-AD", "ACOSOG", "EORTC", "RTOG", "SPECT", "PET", "LASER", "BRCA", "HER", "KEYNOTE",
                  "DESTINY", "CREATE-X", "OlympiA", "ASA", "NOAC", "DOAC", "ARDS", "SMA", "SMV", "IMA", "IMV"}
-SPELL_OUT = {"ARDS": "A R D S", "SMA": "S M A", "SMV": "S M V", "IMA": "I M A", "IMV": "I M V", "ASA": "A S A",
+SPELL_OUT = {"ARDS": "eigh R D S", "SMA": "S M eigh", "SMV": "S M V", "IMA": "I M eigh", "IMV": "I M V", "ASA": "eigh S eigh",
              "NOAC": "noh-ack", "DOAC": "dee-oh-ack", "BRCA": "bracka", "HER": "her", "EORTC": "E O R T C", "RTOG": "R T O G",
              "SWOG": "swog", "SPECT": "spect", "PET": "pet", "ACOSOG": "acko-sog"}
 REPL = [
@@ -52,7 +52,7 @@ REPL = [
     (r"PaO2\s*/\s*FiO2", "P F ratio"), (r"\bD\+\s*/\s*R−", "donor positive, recipient negative"),
     (r"\bIV\b(?!\s*(?:collapse))", "I.V."), (r"\bGA\b", "general anaesthesia"), (r"\bLA\b", "local anaesthesia"),
     (r"\bOT\b", "theatre"), (r"\bpt\b", "patient"),
-    (r"&", " and "), (r"\s*/\s*", " or "),
+    (r"&", " and "), (r"\s*/\s*", " or "), (r"(\w)–(\w)", r"\1-\2"), (r"\s*–\s*", ", "),
 ]
 
 
@@ -77,12 +77,18 @@ def spoken(text):
     return " ".join(t.split())
 
 
+TAKE = ["explanation"]     # what the last line reads: "explanation" (the full text) or "takehome" (the lime box)
+
+
 def lines(q):
     """The three lines spoken in a reel."""
     import reel2
     letter = q["answer"]
     opt = q["options"]["ABCD".index(letter)]
-    take = q.get("takehome") or q["pearl"]
+    if TAKE[0] == "explanation":
+        take = q["explanation"]
+    else:
+        take = q.get("takehome") or q["pearl"]
     return {"hook": spoken(reel2.hook_text(q)),
             "answer": spoken(f"Answer, {letter}. {opt}."),
             "take": spoken(take)}

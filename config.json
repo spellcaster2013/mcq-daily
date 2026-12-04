@@ -79,7 +79,8 @@
       "reel_voice": null,
       "skip_dates": [
         "2026-12-04"
-      ]
+      ],
+      "reel_voice_reads": "explanation"
     }
   }
 }
