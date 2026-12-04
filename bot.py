@@ -853,6 +853,10 @@ def main():
     ig_before = list(state["posted"].get("instagram", []))
     for k in keys:
         d = cfg["destinations"][k]
+        ist_today = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).date().isoformat()
+        if ist_today in d.get("skip_dates", []) and not args.preview:
+            print(f"{d['channel_name']}: skipped today ({ist_today}) by skip_dates")
+            continue
         if d["kind"] == "instagram" and not ig_token and not args.preview:
             print("instagram: not connected yet (no IG_ACCESS_TOKEN), skipped")
             continue
