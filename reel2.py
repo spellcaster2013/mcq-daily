@@ -347,7 +347,7 @@ def pearl_panel(q, d):
     dr.rounded_rectangle((L, fy, R, fy + 100), 50, fill=TH["strip_bg"], outline=TH["strip_line"], width=3 if TH["strip_line"] else 0)
     STRIP_BOX[0] = (L - 10, fy - 10, R + 10, fy + 110)
     dr.text(((RW - dr.textlength(t, font=f)) / 2, fy + 25), t, font=f, fill=TH["strip_text"])
-    sub = "2 surgery MCQs daily  \u00b7  Save for revision"
+    sub = "4 surgery MCQs daily  \u00b7  Save for revision"
     f2 = font("SemiBold", 30)
     dr.text(((RW - dr.textlength(sub, font=f2)) / 2, fy + 122), sub, font=f2, fill=TH["muted"])
     draw_source(dr, q)
@@ -615,7 +615,7 @@ def reel_caption(q, d):
     """Caption for the posted reel: hook, source, follow line, hashtags."""
     return (f"{hook_text(q)}\n\n"
             f"{source_text(q).replace('  ', ' ')}\n"
-            f"Follow @scalpelxlab for 2 NEET SS \u00b7 INI SS surgery MCQs daily. Save this for revision.\n\n"
+            f"Follow @scalpelxlab for 4 NEET SS \u00b7 INI SS surgery MCQs daily. Save this for revision.\n\n"
             f"{d.get('reel_hashtags', '#residency #neetss #iniss #surgery #neet')}")
 
 

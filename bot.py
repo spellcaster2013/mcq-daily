@@ -598,6 +598,13 @@ def host_video(path, number, qid):
     return url
 
 
+NOTES = []   # things the owner should hear about after the run
+
+
+def ist_now():
+    return dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30)))
+
+
 def make_reel(q, d, number):
     import reel2
     pre = ROOT / "prebuilt" / f"{number:03d}_{q['id']}.mp4"
@@ -609,16 +616,27 @@ def make_reel(q, d, number):
         return out, reel2.reel_caption(q, d), 3000
     reel2.MUSIC[0] = d.get("reel_music", "chill")
     reel2.THEME[0] = d.get("reel_theme", "lime")
-    reel2.VOICE[0] = d.get("reel_voice") or None       # Kokoro voice-over; None = music only
-    if reel2.VOICE[0]:
+    rv = d.get("reel_voice") or None                   # a voice name, or {"morning": ..., "evening": ...}
+    if isinstance(rv, dict):
+        rv = rv.get("morning" if ist_now().hour < 14 else "evening")
+    reel2.VOICE[0] = rv
+    if rv:
         import voice
         voice.TAKE[0] = d.get("reel_voice_reads", "explanation")
     OUT.mkdir(exist_ok=True)
-    out, tl = reel2.build(q, d, OUT / f"reel_{number:03d}_{q['id']}.mp4")
+    try:
+        out, tl = reel2.build(q, d, OUT / f"reel_{number:03d}_{q['id']}.mp4")
+    except Exception as e:                             # never lose a post to the voice-over
+        if not rv:
+            raise
+        print(f"voice-over failed ({e}); posting #{number:03d} with music only")
+        NOTES.append(f"Reel #{number:03d} went out without voice: {e}")
+        reel2.VOICE[0] = None
+        out, tl = reel2.build(q, d, OUT / f"reel_{number:03d}_{q['id']}.mp4")
     return out, reel2.reel_caption(q, d), int(min(tl["timer"] + 1.0, 3.0) * 1000)
 
 
-def post_reel(token, q, d, cfg, number, publish=True):
+def post_reel(token, q, d, cfg, number, publish=True, not_before=0.0):
     """Render the MCQ reel, upload it as an Instagram Reel, and publish it."""
     ig_id = os.environ.get("IG_USER_ID") or cfg.get("ig_user_id")
     path, caption, thumb = make_reel(q, d, number)
@@ -639,6 +657,9 @@ def post_reel(token, q, d, cfg, number, publish=True):
         return None
     if status != "FINISHED":
         raise RuntimeError(f"Instagram reel not ready after 5 min (status {status})")
+    if not_before > time.time():
+        print(f"waiting {not_before - time.time():.0f}s to keep the gap between reels")
+        time.sleep(not_before - time.time())
     return ig_call(cfg, "POST", f"{ig_id}/media_publish", creation_id=box, access_token=token)["id"]
 
 
@@ -870,6 +891,7 @@ def main():
         if d["kind"] == "instagram" and not ig_token and not args.preview:
             print("instagram: not connected yet (no IG_ACCESS_TOKEN), skipped")
             continue
+        last_reel = 0.0
         for rep in range(int(d.get("per_run", 1))):
             left = stock(qs, state, k, d)
             number = len(state["posted"].get(k, [])) + 1
@@ -897,7 +919,9 @@ def main():
                     if d.get("answer_in_comment"):
                         reveal_instagram(ig_token, cfg, state, qs, d, alerts)
                     if is_reel:
-                        media_id, poll_on = post_reel(ig_token, q, d, cfg, number), False
+                        gap = int(d.get("gap_seconds", 300)) if rep else 0
+                        media_id, poll_on = post_reel(ig_token, q, d, cfg, number, not_before=last_reel + gap), False
+                        last_reel = time.time()
                         state.setdefault("ig_answered", []).append(q["id"])   # reel shows the answer itself
                         state.setdefault("reels", []).append(
                             {"number": number, "qid": q["id"], "media": media_id,
@@ -948,7 +972,7 @@ def main():
     today = dt.date.today().isoformat()
     if failed:
         tell_owner(tg_token, "MCQ bot problem:\n" + "\n".join(failed))
-    for a in alerts:
+    for a in alerts + NOTES:
         tell_owner(tg_token, a)
     if low:  # once a day per destination until the stock is topped up
         tell_owner(tg_token, "⚠️ MCQs running low. Ask Claude to write the next batch.\n\n" + "\n".join(low))

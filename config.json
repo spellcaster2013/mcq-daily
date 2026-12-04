@@ -64,21 +64,25 @@
       "accent": "#B4432F",
       "dark": "#2A1410",
       "hashtags": "#neetss #iniss #surgerymcq #generalsurgery #msgeneralsurgery #surgerypg #mchentrance #sabiston #surgeryresident #scalpelxlab",
-      "posts_per_day": 2,
+      "posts_per_day": 4,
       "swipe_text": "Answer in the poll, then swipe  →",
       "cta_label": "2 MORE EVERY DAY, FREE ON TELEGRAM",
       "poll": true,
       "answer_footer": "See how many got it right in the Poll",
       "cta_line": "Follow @scalpelxlab for 2 NEET SS · INI SS surgery MCQs daily, chapter by chapter from Sabiston.",
       "style": "teaser",
-      "per_run": 1,
+      "per_run": 2,
       "reel_hashtags": "#residency #neetss #iniss #surgery #neet",
       "format": "reel",
       "reel_music": "chill",
       "reel_theme": "lime",
-      "reel_voice": null,
+      "reel_voice": {
+        "morning": "chatterbox:b2",
+        "evening": "chatterbox:b3"
+      },
       "skip_dates": [],
-      "reel_voice_reads": "explanation"
+      "reel_voice_reads": "explanation",
+      "gap_seconds": 300
     }
   }
 }

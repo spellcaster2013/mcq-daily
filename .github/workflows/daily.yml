@@ -2,8 +2,8 @@ name: MCQ Daily bot
 
 on:
   # Timed by cron-job.org (exact times, Asia/Kolkata):
-  #   10:00 -> subject "all"       (2 Surgery MCQs on Telegram + Instagram reel)
-  #   18:30 -> subject "instagram" (Instagram reel)
+  #   10:00 -> subject "all"       (2 Surgery MCQs on Telegram, then 2 Instagram reels 5 min apart, B2 voice)
+  #   18:30 -> subject "instagram" (2 Instagram reels 5 min apart, B3 voice)
   #   19:00 -> subject "surgery"   (2 Surgery MCQs on Telegram)
   # GitHub's own schedule was removed because it ran hours late.
   workflow_dispatch:
@@ -33,24 +33,12 @@ jobs:
           python-version: "3.12"
       - run: pip install pillow requests numpy scipy
       - run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
-      - name: Voice-over engine (only when config sets reel_voice)
-        id: voice
-        run: |
-          if python -c "import json,sys; sys.exit(0 if json.load(open('config.json'))['destinations']['instagram'].get('reel_voice') else 1)"; then
-            pip install kokoro-onnx soundfile
-            echo "on=true" >> "$GITHUB_OUTPUT"
-          fi
-      - name: Cache the voice model
-        if: steps.voice.outputs.on == 'true'
-        uses: actions/cache@v4
-        with:
-          path: models
-          key: kokoro-onnx-v1.0
       - name: Git identity
         run: |
           git config user.name "mcq-daily-bot"
           git config user.email "actions@users.noreply.github.com"
-      - name: Post
+      - name: Post Telegram
+        id: tg
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           SURGERY_CHAT_ID: ${{ secrets.SURGERY_CHAT_ID }}
@@ -60,13 +48,39 @@ jobs:
         run: |
           ARGS=""
           if [ "${{ inputs.preview_only }}" = "true" ]; then ARGS="--preview"; fi
-          SUBJ="${{ inputs.subject }}"
-          case "${{ github.event.schedule }}" in
-            "0 13 * * *") SUBJ=instagram ;;
-            "30 13 * * *") SUBJ=surgery ;;
+          SUBJ="${{ inputs.subject }}"; [ -z "$SUBJ" ] && SUBJ=all
+          echo "subj=$SUBJ" >> "$GITHUB_OUTPUT"; echo "args=$ARGS" >> "$GITHUB_OUTPUT"
+          case "$SUBJ" in
+            all|both) python bot.py $ARGS --only surgery ;;
+            instagram|reeltest) echo "reels run in the next steps" ;;
+            *) python bot.py $ARGS --only $SUBJ ;;
           esac
-          if [ -n "$SUBJ" ] && [ "$SUBJ" != "all" ] && [ "$SUBJ" != "both" ]; then ARGS="$ARGS --only $SUBJ"; fi
-          python bot.py $ARGS
+      - name: Voice-over engine (Chatterbox, CPU)
+        id: voice
+        if: ${{ !cancelled() && contains(fromJSON('["all","both","instagram","reeltest"]'), steps.tg.outputs.subj) }}
+        run: |
+          if python -c "import json,sys; v=json.dumps(json.load(open('config.json'))['destinations']['instagram'].get('reel_voice')); sys.exit(0 if 'chatterbox' in v else 1)"; then
+            pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+            pip install chatterbox-tts
+            pip install --no-deps kokoro-onnx && pip install espeakng-loader phonemizer onnxruntime colorlog
+            echo "on=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Cache the voice model
+        if: ${{ !cancelled() && steps.voice.outputs.on == 'true' }}
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: chatterbox-hf-v1
+      - name: Post reels
+        if: ${{ !cancelled() && contains(fromJSON('["all","both","instagram","reeltest"]'), steps.tg.outputs.subj) }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          SURGERY_CHAT_ID: ${{ secrets.SURGERY_CHAT_ID }}
+          OWNER_CHAT_ID: ${{ secrets.OWNER_CHAT_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          ONLY=instagram; [ "${{ steps.tg.outputs.subj }}" = "reeltest" ] && ONLY=reeltest
+          python bot.py ${{ steps.tg.outputs.args }} --only $ONLY
       - name: Remember what was posted
         if: always()
         run: |

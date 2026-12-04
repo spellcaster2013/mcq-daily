@@ -131,8 +131,20 @@ def _raw(text, voice):
     return a[max(0, nz[0] - 600): nz[-1] + 1800] if len(nz) else a
 
 
+_TOK = [None]
+
+
+def _tok():
+    if _K[0] is not None:
+        return _K[0].tokenizer
+    if _TOK[0] is None:
+        from kokoro_onnx.tokenizer import Tokenizer
+        _TOK[0] = Tokenizer()
+    return _TOK[0]
+
+
 def _weight(word, lang):
-    ph = model().tokenizer.phonemize(spoken(word), lang)
+    ph = _tok().phonemize(spoken(word), lang)
     return len([c for c in ph if c not in "ˈˌː .,;:!?-"]) + 1.5
 
 
@@ -276,9 +288,90 @@ def say_human(text, voice):
     return np.tanh(a * 1.3) / 1.3, times
 
 
+# ---------- Chatterbox (MIT, Resemble AI): expressive, human-sounding ----------
+CB = {}
+CB_STYLES = {   # the styles picked from the voice lab samples
+    "b1": dict(exaggeration=0.5, cfg_weight=0.5),
+    "b2": dict(exaggeration=0.7, cfg_weight=0.3),                                   # its own voice, expressive
+    "b3": dict(audio_prompt_path=str(ROOT / "lab" / "ref_voice1.wav"), exaggeration=0.6, cfg_weight=0.4),  # voice 1
+}
+
+
+def light(text):
+    """Chatterbox reads plain English well; only fix numerals, units and symbols."""
+    t = " ".join(text.replace("\n", ". ").split())
+    t = re.sub(rf"\b({ROMAN_AFTER})\s+([IVX]+)([a-c]?)\b",
+               lambda m: f"{m.group(1)} {ROMAN.get(m.group(2), m.group(2))}{(' ' + m.group(3).upper()) if m.group(3) else ''}"
+               if m.group(2) in ROMAN else m.group(0), t, flags=re.I)
+    for a, b in REPL:
+        t = re.sub(a, b, t)
+    return " ".join(t.split())
+
+
+def sentence_groups(text):
+    words, out, cur = text.split(), [], []
+    for i, w in enumerate(words):
+        cur.append(w)
+        if (w[-1] in ".?!" and w not in ("e.g.", "i.e.", "vs.", "Dr.")) or i == len(words) - 1:
+            out.append(cur); cur = []
+    return out
+
+
+def _trim(a):
+    nz = np.flatnonzero(np.abs(a) > 0.01)
+    return a[max(0, nz[0] - 600): nz[-1] + 1800] if len(nz) else a
+
+
+def _norm(a):
+    a = a / (np.sqrt(np.mean(a[np.abs(a) > 0.005] ** 2)) + 1e-9) * 0.13
+    return np.tanh(a * 1.3) / 1.3
+
+
+def _cb_say(text, style, seed):
+    import torch
+    if "m" not in CB:
+        torch.set_num_threads(os.cpu_count() or 4)
+        from chatterbox.tts import ChatterboxTTS
+        CB["m"] = ChatterboxTTS.from_pretrained(device="cpu")
+    m, said = CB["m"], light(text)
+    for attempt in range(3):           # re-roll the rare take that runs on or cuts short
+        torch.manual_seed(seed + attempt)
+        wav = m.generate(said, **CB_STYLES[style])
+        a = _trim(resample_poly(wav.squeeze(0).numpy().astype(np.float32), SR, m.sr).astype(np.float32))
+        per_char = len(a) / SR / max(1, len(said))
+        if 0.025 <= per_char <= 0.11:
+            break
+        print(f"chatterbox: retake ({per_char:.3f} s/char): {said[:50]}")
+    return a
+
+
+def _cb_prepare(q, style):
+    import hashlib
+    import reel2
+    seed = int(hashlib.md5(q["id"].encode()).hexdigest()[:6], 16)
+    letter = q["answer"]
+    opt = q["options"]["ABCD".index(letter)]
+    if len(opt) > 1 and opt[1].islower():
+        opt = opt[0].lower() + opt[1:]
+    hook = _cb_say(reel2.hook_text(q), style, seed)
+    ans = _cb_say(f"The answer is {letter}, {opt}.", style, seed + 1)
+    parts, times, t = [], [], 0.0
+    groups = sentence_groups(q.get("explanation") or q["reason"])
+    for i, g in enumerate(groups):
+        a = _cb_say(" ".join(g), style, seed + 10 * (i + 1))
+        times += [(t + x, t + y) for x, y in align_words(a, g)]
+        parts.append(a); t += len(a) / SR
+        if i < len(groups) - 1:
+            parts.append(np.zeros(int(0.55 * SR), np.float32)); t += 0.55
+    TIMINGS["take"] = times
+    return {"hook": _norm(hook), "answer": _norm(ans), "take": _norm(np.concatenate(parts))}
+
+
 def prepare(q, voice):
     """Synthesise the three clips; returns {name: samples at 44.1 kHz}."""
     TIMINGS.clear()
+    if voice.startswith("chatterbox:"):
+        return _cb_prepare(q, voice.split(":", 1)[1])
     ln = lines(q)
     clips = {k: say(ln[k], voice) for k in ("hook", "answer")}
     if TAKE[0] == "explanation":
