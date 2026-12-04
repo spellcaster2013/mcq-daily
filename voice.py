@@ -229,6 +229,33 @@ def _sentence(words, voice, lang, pace):
     return np.concatenate(out), times
 
 
+def align_words(a, words, lang="en-us"):
+    """Estimate (start, end) of each word in a recorded sentence: clause marks are pinned to the
+    nearest pause in the audio, words in between share the time by phoneme count."""
+    ws = [_weight(w, lang) for w in words]
+    dur = len(a) / SR
+    runs = [(r0 * FRAME, r1 * FRAME) for r0, r1 in _quiet_runs(a, db_below=30) if r1 - r0 >= 4]
+    lead = next((r1 for r0, r1 in runs if r0 <= 0.02), 0.0)          # leading silence
+    tail = next((r0 for r0, r1 in reversed(runs) if r1 >= dur - 0.02), dur)
+    bounds, w0, t0 = [], 0, lead
+    for k, w in enumerate(words[:-1]):
+        if not re.search(r"[,;:]$", w):
+            continue
+        est = t0 + (tail - t0) * sum(ws[w0:k + 1]) / sum(ws[w0:])
+        near = [(abs((r0 + r1) / 2 - est), r0, r1) for r0, r1 in runs if t0 < r0 and r1 < tail and abs((r0 + r1) / 2 - est) < 0.6]
+        if near:
+            _, r0, r1 = min(near)
+            bounds.append((w0, k + 1, t0, r0)); w0, t0 = k + 1, r1
+    bounds.append((w0, len(words), t0, tail))
+    times = [None] * len(words)
+    for b0, b1, s0, s1 in bounds:
+        tot, acc = sum(ws[b0:b1]) or 1, s0
+        for k in range(b0, b1):
+            span = (s1 - s0) * ws[k] / tot
+            times[k] = (acc, acc + span); acc += span
+    return times
+
+
 def say_human(text, voice):
     lang = "en-gb" if voice.startswith("b") else "en-us"
     words = text.split()
