@@ -600,6 +600,13 @@ def host_video(path, number, qid):
 
 def make_reel(q, d, number):
     import reel2
+    pre = ROOT / "prebuilt" / f"{number:03d}_{q['id']}.mp4"
+    if pre.exists():                       # a reel rendered ahead of time (e.g. with a Chatterbox voice-over)
+        OUT.mkdir(exist_ok=True)
+        out = OUT / f"reel_{number:03d}_{q['id']}.mp4"
+        shutil.copy(pre, out)
+        print(f"reel #{number:03d}: using prebuilt {pre.name}")
+        return out, reel2.reel_caption(q, d), 3000
     reel2.MUSIC[0] = d.get("reel_music", "chill")
     reel2.THEME[0] = d.get("reel_theme", "lime")
     reel2.VOICE[0] = d.get("reel_voice") or None       # Kokoro voice-over; None = music only

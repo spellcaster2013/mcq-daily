@@ -77,9 +77,7 @@
       "reel_music": "chill",
       "reel_theme": "lime",
       "reel_voice": null,
-      "skip_dates": [
-        "2026-12-04"
-      ],
+      "skip_dates": [],
       "reel_voice_reads": "explanation"
     }
   }
