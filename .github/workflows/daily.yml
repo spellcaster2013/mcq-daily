@@ -33,6 +33,19 @@ jobs:
           python-version: "3.12"
       - run: pip install pillow requests numpy scipy
       - run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Voice-over engine (only when config sets reel_voice)
+        id: voice
+        run: |
+          if python -c "import json,sys; sys.exit(0 if json.load(open('config.json'))['destinations']['instagram'].get('reel_voice') else 1)"; then
+            pip install kokoro-onnx soundfile
+            echo "on=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Cache the voice model
+        if: steps.voice.outputs.on == 'true'
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-onnx-v1.0
       - name: Git identity
         run: |
           git config user.name "mcq-daily-bot"

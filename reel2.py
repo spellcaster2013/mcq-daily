@@ -369,10 +369,13 @@ def _last_wrong(q):
 
 REVEAL_MODE = ["fifty"]
 MUSIC = [False]
+VOICE = [None]            # Kokoro voice name (e.g. "af_heart") for a voice-over, or None for music only
 THEME = ["lime"]          # "lime" (dark navy + lime, from the reference reel) or "light"          # True: generated music bed (music.py) instead of plain sound effects   # "fifty": 2 wrong out, pause, last wrong out | "slow": one by one
 
 
-def timeline(q):
+def timeline(q, vd=None):
+    """vd: voice clip durations in seconds ({"answer": s, "take": s}) - scenes stretch to fit them."""
+    vd = vd or {}
     T = timer_secs(q)
     t_opts = 0.9                       # options start
     t_timer = t_opts + 4 * 0.2 + 0.3   # timer starts once D is in
@@ -388,8 +391,8 @@ def timeline(q):
     else:
         elim = {wrong[0]: 0.3, wrong[1]: 1.3, wrong[2]: 2.3}
         correct, note = 3.1, None
-    t_pearl = t_rev + correct + 2.6
-    t_loop = t_pearl + 4.2
+    t_pearl = t_rev + correct + max(2.6, 0.35 + vd.get("answer", 0) + 0.5)
+    t_loop = t_pearl + max(4.2, 0.45 + vd.get("take", 0) + 1.3)
     total = t_loop + 0.2
     # "bounce" outline between the two remaining cards, speeding up, landing on the answer
     bounce = []
@@ -595,7 +598,11 @@ def build(q, d, out):
 
 def _build(q, d, out):
     out = Path(out); out.parent.mkdir(parents=True, exist_ok=True)
-    tl = timeline(q)
+    clips = None
+    if VOICE[0]:
+        import voice
+        clips = voice.prepare(q, VOICE[0])
+    tl = timeline(q, voice.durations(clips) if clips else None)
     Ly = build_layers(q, d)
     Ly["frame0"] = frame(Ly, tl, 0.0, d)
     wav = out.with_suffix(".wav")
@@ -604,6 +611,8 @@ def _build(q, d, out):
         (music.write_chill if MUSIC[0] == "chill" else music.write)(wav, tl)
     else:
         soundtrack(wav, tl)
+    if clips:
+        voice.mix(wav, tl, clips)
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                            "-s", f"{RW}x{RH}", "-r", str(FPS), "-i", "-", "-i", str(wav),
                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
