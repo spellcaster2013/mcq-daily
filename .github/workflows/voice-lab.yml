@@ -1,0 +1,37 @@
+name: Voice lab (samples only, posts nothing)
+
+on:
+  workflow_dispatch:
+    inputs:
+      qid:
+        description: "MCQ id to narrate"
+        default: "SB027-01"
+
+permissions:
+  contents: write
+
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Install Chatterbox (CPU)
+        run: |
+          pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install chatterbox-tts
+      - name: Render samples
+        run: python lab/voice_lab.py "${{ inputs.qid }}"
+      - name: Save samples on the voice-lab branch
+        if: always()
+        run: |
+          git config user.name "mcq-daily-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -B voice-lab
+          git add -f lab/out/*.mp3 || true
+          git commit -m "Voice lab samples for ${{ inputs.qid }}" || exit 0
+          git push -f origin voice-lab

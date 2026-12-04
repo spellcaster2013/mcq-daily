@@ -164,6 +164,91 @@ def say_timed(text, voice):
     return np.tanh(a * 1.3) / 1.3, times
 
 
+# ---------- "human" delivery: whole sentences, real pauses, varied pace ----------
+COMMA_PAUSE, COLON_PAUSE, SENTENCE_PAUSE = 0.30, 0.40, 0.55
+PACE = [1.0, 0.96, 1.03, 0.98, 1.01]     # sentence-to-sentence pace drift, like a person talking
+FRAME = 0.01
+
+
+def _quiet_runs(a, db_below=32):
+    n = len(a) // int(FRAME * SR)
+    fr = a[: n * int(FRAME * SR)].reshape(n, -1)
+    db = 20 * np.log10(np.sqrt(np.mean(fr ** 2, axis=1)) + 1e-9)
+    quiet = db < db.max() - db_below
+    runs, i = [], 0
+    while i < n:
+        if quiet[i]:
+            j = i
+            while j < n and quiet[j]:
+                j += 1
+            runs.append((i, j)); i = j
+        else:
+            i += 1
+    return runs
+
+
+def _sentence(words, voice, lang, pace):
+    """One sentence spoken in one go (so the intonation flows), with comma pauses lengthened
+    inside the short silences the model leaves. Returns audio and (start, end) per word."""
+    text = spoken(" ".join(words))
+    samples, sr = model().create(text, voice=voice, speed=SPEED * pace, lang=lang, sentence_pause=0, clause_pause=0)
+    a = resample_poly(np.asarray(samples, dtype=np.float32), SR, sr).astype(np.float32)
+    nz = np.flatnonzero(np.abs(a) > 0.01)
+    a = a[max(0, nz[0] - 600): nz[-1] + 1800] if len(nz) else a
+    ws = [_weight(w, lang) for w in words]
+    dur = len(a) / SR
+    # where each clause mark should fall, by phoneme share
+    marks = [k for k, w in enumerate(words[:-1]) if re.search(r"[,;:]$", w)]
+    runs = _quiet_runs(a)
+    cuts = []                                    # (sample index, extra silence, word index)
+    for k in marks:
+        est = dur * sum(ws[: k + 1]) / sum(ws)
+        near = [(abs((r0 + r1) / 2 * FRAME - est), r0, r1) for r0, r1 in runs if abs((r0 + r1) / 2 * FRAME - est) < 0.45]
+        if not near:
+            continue
+        _, r0, r1 = min(near)
+        want = COLON_PAUSE if words[k][-1] in ";:" else COMMA_PAUSE
+        extra = want - (r1 - r0) * FRAME
+        if extra > 0:
+            cuts.append((int((r0 + r1) / 2 * FRAME * SR), extra, k))
+    # splice the pauses in and work out word times segment by segment
+    out, times, pos, seg_start_word, t_out = [], [None] * len(words), 0, 0, 0.0
+    bounds = []                                   # (word range, start s, end s) in the output
+    for at, extra, k in sorted(cuts):
+        out.append(a[pos:at]); seg_dur = (at - pos) / SR
+        bounds.append((seg_start_word, k + 1, t_out, t_out + seg_dur))
+        out.append(np.zeros(int(extra * SR), np.float32))
+        t_out += seg_dur + extra; pos = at; seg_start_word = k + 1
+    out.append(a[pos:]); bounds.append((seg_start_word, len(words), t_out, t_out + (len(a) - pos) / SR))
+    for w0, w1, s0, s1 in bounds:
+        tot = sum(ws[w0:w1]) or 1
+        acc = s0 + min(0.05, (s1 - s0) * 0.05)
+        for k in range(w0, w1):
+            span = (s1 - acc) * ws[k] / tot if k == w0 else (s1 - s0) * ws[k] / tot
+            times[k] = (acc, min(s1, acc + span)); acc += span
+    return np.concatenate(out), times
+
+
+def say_human(text, voice):
+    lang = "en-gb" if voice.startswith("b") else "en-us"
+    words = text.split()
+    sents, cur = [], []
+    for i, w in enumerate(words):
+        cur.append(w)
+        if re.search(r"[.?!]$", w) and not re.fullmatch(r"(e\.g|i\.e|vs|Dr|approx)\.", w) or i == len(words) - 1:
+            sents.append(cur); cur = []
+    parts, times, t = [], [], 0.0
+    for si, sw in enumerate(sents):
+        pace = 0.95 if si == len(sents) - 1 and len(sents) > 1 else PACE[si % len(PACE)]
+        a, wt = _sentence(sw, voice, lang, pace)
+        times += [(t + x, t + y) for x, y in wt]
+        parts += [a, np.zeros(int(SENTENCE_PAUSE * SR), np.float32)]
+        t += len(a) / SR + SENTENCE_PAUSE
+    a = np.concatenate(parts[:-1])
+    a = a / (np.sqrt(np.mean(a[np.abs(a) > 0.005] ** 2)) + 1e-9) * 0.13
+    return np.tanh(a * 1.3) / 1.3, times
+
+
 def prepare(q, voice):
     """Synthesise the three clips; returns {name: samples at 44.1 kHz}."""
     TIMINGS.clear()
