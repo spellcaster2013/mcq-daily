@@ -39,8 +39,12 @@ TH = dict(THEMES["light"])
 _BG_IMG = [None]
 
 
+READ_BG = {"lime": "#05080C"}
+
+
 def apply_theme(name, d):
     TH.clear(); TH.update(THEMES[name])
+    TH.setdefault("read_bg", READ_BG.get(name, "#05080C"))
     for k in ("acc", "hook", "strip_bg"):
         if TH[k] is None:
             TH[k] = d["accent"]
@@ -314,18 +318,28 @@ def pearl_panel(q, d):
     a = q["answer"]
     y = text_block(dr, (L, y), f"Answer {a}: {q['options'][LETTERS.index(a)]}", "Bold", 44, CW, fill=TH["answer_text"], spacing=1.22) + 24
     expl = q.get("explanation") or q["reason"]
+    reading = WORD_T[0] is not None          # voice reads the explanation: bright text on a dark card
+    ip = 30 if reading else 0                # inner padding of that card
+    ex, ew = L + ip, CW - 2 * ip
     for esz in (40, 38, 36, 34, 32, 30):
-        if y + text_block(dr, (0, 0), expl, "Regular", esz, CW, dry=True, spacing=1.36) <= 1250:
+        if y + 2 * ip + text_block(dr, (0, 0), expl, "Regular", esz, ew, dry=True, spacing=1.36) <= 1250:
             break
     fe, stepe, boxes = font("Regular", esz), int(esz * 1.36), []
-    for li, ln in enumerate(bot.wrap(dr, expl, fe, CW)):
-        x = L
+    elines = bot.wrap(dr, expl, fe, ew)
+    if reading:
+        bottom = y + ip + (len(elines) - 1) * stepe + esz + 14 + ip
+        dr.rounded_rectangle((L, y, R, bottom), 24, fill=TH["read_bg"], outline=TH["line"], width=2)
+        y += ip
+    for li, ln in enumerate(elines):
+        x = ex
         for w in ln.split(" "):
             ww = dr.textlength(w, font=fe)
             boxes.append((w, x, y + li * stepe, ww))
             x += ww + dr.textlength(" ", font=fe)
     EXPL_BOXES[0] = dict(boxes=boxes, size=esz)
-    y = text_block(dr, (L, y), expl, "Regular", esz, CW, fill=TH["body"], spacing=1.36)
+    y = text_block(dr, (ex, y), expl, "Regular", esz, ew, fill=TH["ink"] if reading else TH["body"], spacing=1.36)
+    if reading:
+        y = bottom
     # follow strip sits right under the content (no empty gap), never below the safe zone
     fy = min(max(y + 50, 1000), 1340)
     f = font("Bold", 40)
@@ -512,8 +526,8 @@ def frame(Ly, tl, t, d):
                 w, x, wy, ww = EXPL_BOXES[0]["boxes"][i]
                 sz = EXPL_BOXES[0]["size"]
                 dd = ImageDraw.Draw(fr)
-                dd.rounded_rectangle((x - 6, wy - 2, x + ww + 6, wy + sz + 10), 8, fill=TH["clue"])
-                dd.text((x, wy), w, font=font("Regular", sz), fill=TH["key"])
+                dd.rounded_rectangle((x - 7, wy - 3, x + ww + 7, wy + sz + 11), 9, fill=TH["key"])
+                dd.text((x, wy), w, font=font("Regular", sz), fill=TH["key_text"])
         pt = t - tl["pearl"] - 2.1
         if 0 <= pt < 0.5 and Ly.get("strip"):
             sc = 1 + 0.04 * math.sin(math.pi * pt / 0.5)
