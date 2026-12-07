@@ -1,7 +1,7 @@
 """MeloTTS (MIT, MyShell) accent voices for the voice lab.
 
 python lab/melo_lab.py SCRIPT.json
-For each accent (Australian, American; both female) writes
+For the American female voice writes
   lab/out/<script>_melo_<acc>/<key>.wav   the script read directly by MeloTTS
   lab/out/ref_<acc>.wav                   a ~12 s reference clip that Chatterbox clones (voice_lab.py au / us)
 Runs in its own Python 3.10 venv in GitHub Actions (see .github/workflows/voice-accents.yml).
@@ -19,7 +19,7 @@ NAME = Path(sys.argv[1]).stem
 REF_TEXT = ("Good morning, everyone. Today we will walk through a short case, step by step, "
             "and then look at what the evidence actually says. Take your time, and jot down "
             "anything that surprises you. We'll come back to it at the end.")
-ACCENTS = {"au": "EN-AU", "us": "EN-US"}
+ACCENTS = {"us": "EN-US"}            # Australian (EN-AU) was tried on 2026-12-07 and dropped
 
 m = TTS(language="EN", device="cpu")
 spk = m.hps.data.spk2id

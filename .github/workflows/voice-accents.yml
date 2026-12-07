@@ -1,8 +1,8 @@
 name: Voice accents (samples only, posts nothing)
 
-# Australian and American female narration for a script:
-#   1. MeloTTS (MIT) reads it directly in EN-AU and EN-US, and writes a reference clip per accent
-#   2. Chatterbox (MIT) clones each reference clip and reads the script again (more expressive)
+# American female narration for a script (Australian was tried and dropped):
+#   1. MeloTTS (MIT) reads it directly in EN-US, and writes a reference clip
+#   2. Chatterbox (MIT) clones the reference clip and reads the script again (more expressive)
 #   3. an accent classifier scores every set, so the closest-sounding one can be picked
 # Everything lands on the voice-lab branch under lab/out.
 
@@ -44,15 +44,15 @@ jobs:
         run: |
           python3.11 -m pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           python3.11 -m pip install -q chatterbox-tts
-      - name: Chatterbox clones of the two accents
-        run: python3.11 lab/voice_lab.py "${{ inputs.script }}" "au,us"
+      - name: Chatterbox clone of the US voice
+        run: python3.11 lab/voice_lab.py "${{ inputs.script }}" "us"
 
       - name: Accent check
         continue-on-error: true
         run: |
           python3.11 -m pip install -q speechbrain
           S=$(basename "${{ inputs.script }}" .json)
-          python3.11 lab/accent_check.py ${S}_melo_au ${S}_au ${S}_melo_us ${S}_us
+          python3.11 lab/accent_check.py ${S}_melo_us ${S}_us
 
       - name: Save samples on the voice-lab branch
         if: always()
