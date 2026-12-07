@@ -6,7 +6,13 @@ import bot
 cfg = json.loads(Path("config.json").read_text())
 tok = os.environ["IG_ACCESS_TOKEN"]
 uid = os.environ.get("IG_USER_ID") or cfg["ig_user_id"]
-acc = bot.ig_call(cfg, "GET", uid, fields="username,followers_count,follows_count,media_count,biography,website,name", access_token=tok)
+if tok.startswith("EA"):  # show what the token may do (never the token itself)
+    try:
+        d = bot.ig_call(cfg, "GET", "debug_token", input_token=tok, access_token=tok).get("data", {})
+        print("TOKEN app", d.get("app_id"), "expires", d.get("expires_at"), "scopes", ",".join(d.get("scopes", [])))
+    except Exception as e:
+        print("token check failed:", e)
+acc =bot.ig_call(cfg, "GET", uid, fields="username,followers_count,follows_count,media_count,biography,website,name", access_token=tok)
 print("ACCOUNT", json.dumps(acc))
 res = bot.ig_call(cfg, "GET", f"{uid}/media", fields="id,timestamp,media_type,like_count,comments_count,caption,permalink", limit=60, access_token=tok)
 for m in res.get("data", []):
