@@ -28,7 +28,6 @@ YELLOW = "#FFD60A"
 TH.update(bg="#000000", card="#141414", line="#2B2B2B", muted="#9A9A9A", acc=YELLOW, on_acc="#000000",
           hot=YELLOW, clue="#2E2600")
 reel2._BG_IMG[0] = Image.new("RGB", (reel2.RW, reel2.RH), "#000000")
-NAVY, SLIDE_INK, SLIDE_MUTED, SLIDE_ROW = "#111111", "#1A1A1A", "#6B6B6B", "#F2F2F2"
 URL = "slide.scalpelxlab.com"
 
 LINES = {
@@ -82,77 +81,40 @@ def step_tag(dr, y, n, text):
     dr.text((L + 76, y + 10), text, font=f, fill=TH["acc"])
 
 
-def slide_card(w, title, kind, sub=None):
-    """A 16:9 PrepX-style slide rendered as an image."""
-    h = int(w * 9 / 16)
-    s = w / 860
+# ---------- real slides from the PrepX Slide deck "Gastric carcinoma" (rendered from the .pptx) ----------
+ASSETS = ROOT / "ads" / "assets" / "gastric"
+
+
+def real_slide(n, w):
+    """Slide n of the deck at width w, with rounded corners."""
+    im = Image.open(ASSETS / f"slide{n:02d}.jpg").convert("RGBA")
+    im = im.resize((w, round(w * im.height / im.width)), Image.LANCZOS)
+    m = Image.new("L", im.size, 0)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, im.width - 1, im.height - 1), max(8, int(18 * w / 860)), fill=255)
+    im.putalpha(m)
+    return im
+
+
+def title_box(n, w):
+    """Bounding box (x0, y0, x1, y1) of the slide title's dark ink, at width w."""
+    g = np.asarray(Image.open(ASSETS / f"slide{n:02d}.jpg").convert("L"), dtype=np.int16)
+    H, W = g.shape
+    band = g[int(H * 0.11): int(H * 0.22), int(W * 0.03): int(W * 0.85)] < 90
+    ys, xs = np.nonzero(band)
+    k = w / W
+    return ((xs.min() + W * 0.03) * k, (ys.min() + H * 0.11) * k, (xs.max() + W * 0.03) * k, (ys.max() + H * 0.11) * k)
+
+
+def plain_card(w, h, fill):
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    dr = ImageDraw.Draw(img)
-    dr.rounded_rectangle((0, 0, w - 1, h - 1), int(18 * s), fill="#FFFFFF")
-    if kind == "title":
-        dr.rounded_rectangle((0, 0, w - 1, h - 1), int(18 * s), fill="#0B0B0B", outline="#2B2B2B", width=max(1, int(2 * s)))
-        dr.rectangle((int(56 * s), int(300 * s), int(176 * s), int(306 * s)), fill=YELLOW)
-        dr.text((int(56 * s), int(170 * s)), title, font=font("ExtraBold", int(64 * s)), fill="#FFFFFF")
-        dr.text((int(56 * s), int(330 * s)), sub, font=font("SemiBold", int(28 * s)), fill="#D0D0D0")
-        dr.text((int(56 * s), int(430 * s)), "PrepX Slide", font=font("Bold", int(22 * s)), fill="#8A8A8A")
-        return img
-    dr.rounded_rectangle((0, 0, w - 1, int(96 * s)), int(18 * s), fill=NAVY)
-    dr.rectangle((0, int(60 * s), w - 1, int(96 * s)), fill=NAVY)
-    dr.text((int(40 * s), int(24 * s)), title, font=font("Bold", int(40 * s)), fill="#FFFFFF")
-    if kind == "bullets":
-        y = int(138 * s)
-        for b in sub:
-            dr.ellipse((int(44 * s), y + int(14 * s), int(58 * s), y + int(28 * s)), fill=NAVY)
-            dr.text((int(76 * s), y), b, font=font("SemiBold", int(32 * s)), fill=SLIDE_INK)
-            y += int(78 * s)
-    elif kind == "table":
-        cols = [int(30 * s), int(250 * s), int(580 * s), int(830 * s)]
-        y = int(126 * s)
-        rows = sub
-        for i, row in enumerate(rows):
-            rh = int(70 * s)
-            fill = NAVY if i == 0 else (SLIDE_ROW if i % 2 else "#FFFFFF")
-            dr.rectangle((cols[0], y, cols[-1], y + rh), fill=fill)
-            for j, cell in enumerate(row):
-                dr.text((cols[j] + int(18 * s), y + int(18 * s)), cell,
-                        font=font("Bold" if i == 0 else "SemiBold", int(26 * s)),
-                        fill="#FFFFFF" if i == 0 else SLIDE_INK)
-            y += rh
-        dr.text((int(40 * s), y + int(22 * s)), "Speaker notes: key points flagged for checking",
-                font=font("SemiBold", int(22 * s)), fill=SLIDE_MUTED)
-    elif kind == "flow":
-        boxes = sub
-        bw, bh, gap = int(170 * s), int(96 * s), int(26 * s)
-        x = int(30 * s)
-        y = int(170 * s)
-        for i, b in enumerate(boxes):
-            dr.rounded_rectangle((x, y, x + bw, y + bh), int(14 * s), outline=NAVY, width=max(2, int(4 * s)),
-                                 fill="#FFFFFF" if i < len(boxes) - 1 else "#FFF1A8")
-            lines = b.split("\n")
-            for k, ln in enumerate(lines):
-                fz = font("Bold", int(24 * s))
-                dr.text((x + (bw - dr.textlength(ln, font=fz)) / 2, y + int((26 + 30 * k - 15 * (len(lines) - 1)) * s) + int(8 * s)),
-                        ln, font=fz, fill=SLIDE_INK)
-            if i < len(boxes) - 1:
-                ax = x + bw
-                dr.line((ax + int(4 * s), y + bh // 2, ax + gap - int(4 * s), y + bh // 2), fill=NAVY, width=max(2, int(4 * s)))
-                dr.polygon([(ax + gap - int(2 * s), y + bh // 2), (ax + gap - int(12 * s), y + bh // 2 - int(8 * s)),
-                            (ax + gap - int(12 * s), y + bh // 2 + int(8 * s))], fill=NAVY)
-            x += bw + gap
-        dr.text((int(40 * s), int(330 * s)), "Flowchart: editable boxes and arrows",
-                font=font("SemiBold", int(22 * s)), fill=SLIDE_MUTED)
+    ImageDraw.Draw(img).rounded_rectangle((0, 0, w - 1, h - 1), 18, fill=fill)
     return img
 
 
-SLIDES = [
-    slide_card(860, "Carcinoma stomach", "title", "Diagnosis and management  ·  PG resident teaching"),
-    slide_card(860, "How gastric cancer presents", "bullets",
-               ["Dyspepsia, early satiety, weight loss", "Anaemia; dysphagia if proximal", "Virchow node or ascites when advanced"]),
-    slide_card(860, "Treatment by stage", "table",
-               [("Stage", "Treatment", "Key point"), ("Early (T1a)", "Endoscopic resection", "Strict criteria"),
-                ("Resectable", "FLOT + D2 gastrectomy", "Perioperative"), ("Metastatic", "Systemic therapy", "Biomarker-led")]),
-    slide_card(860, "Suspected gastric cancer", "flow", ["Endoscopy\n+ biopsy", "CT chest,\nabdomen", "Staging\nlaparoscopy", "MDT\nplan"]),
-]
+DECK = [1, 2, 13, 6]                    # title, definition + histology, total gastrectomy flowchart, nodal stations
+EDIT_SLIDE, EDIT_W = 7, 960             # "Presentation and signs" with the Virchow node CT
+NOTE = ("SPEAKER NOTES", "Link the arterial supply to the nodal stations, which follow the named arteries, "
+        "then define D1 and D2 and the node yield.")      # slide 6's own note
 
 
 def shadowed(img, blur=26, alpha=110):
@@ -165,9 +127,11 @@ def shadowed(img, blur=26, alpha=110):
     return sh, pad
 
 
-SLIDES_SH = [shadowed(s) for s in SLIDES]
-BLANK_SH = shadowed(slide_card(860, "", "bullets", []))
-CTA_SLIDE = shadowed(slide_card(560, "Carcinoma stomach", "title", "Diagnosis and management  ·  PG resident teaching"))
+SLIDES_SH = [shadowed(real_slide(n, 860)) for n in DECK]
+BLANK_SH = shadowed(plain_card(860, SLIDES_SH[1][0].height - 2 * SLIDES_SH[1][1], "#F7EDEE"))
+EDIT_SH = shadowed(real_slide(EDIT_SLIDE, EDIT_W))
+EDIT_TITLE = title_box(EDIT_SLIDE, EDIT_W)
+CTA_SLIDE = shadowed(real_slide(1, 560))
 
 
 def paste(fr, im, x, y, alpha=1.0):
@@ -206,7 +170,7 @@ def s_hook(fr, dr, lt, D, v, vd):
         dr.text((L, sy + 540), t3, font=f3, fill=TH["muted"])
 
 
-TOPIC = "Carcinoma stomach"
+TOPIC = "Gastric carcinoma"
 
 
 def s_topic(fr, dr, lt, D, v, vd):
@@ -259,7 +223,9 @@ def s_topic(fr, dr, lt, D, v, vd):
         dr.text((L, yy + 96), "Curriculum: India · US · UK", font=font("SemiBold", 28), fill=TH["muted"])
 
 
-OUTLINE = ["Epidemiology and risk factors", "How gastric cancer presents", "Staging: TNM", "Endoscopy and imaging", "Surgery: D2 gastrectomy", "Perioperative chemotherapy"]
+# the deck's own sections; rows 3 and 4 start swapped and the drag puts them in the deck's order
+OUTLINE = ["Definition", "Classification", "Surgical anatomy", "Aetiology and pathogenesis", "Clinical features", "Investigations"]
+MORE = "+ 4 more: management, operative steps, complications, prognosis"
 
 
 def s_outline(fr, dr, lt, D, v, vd):
@@ -267,7 +233,7 @@ def s_outline(fr, dr, lt, D, v, vd):
     headline(dr, 480, [("Rename, reorder,\nremove. ", "#FFFFFF"), ("Your call.", TH["acc"])], 72)
     y0 = 730
     rh = 104
-    swap = ease(prog(lt, 1.9, 0.6))        # "Imaging" moves above "Alvarado score"
+    swap = ease(prog(lt, 1.9, 0.6))        # "Aetiology and pathogenesis" moves above "Surgical anatomy"
     for i, name in enumerate(OUTLINE):
         a = ease(prog(lt, 0.15 + 0.12 * i, 0.3))
         if a <= 0:
@@ -288,6 +254,9 @@ def s_outline(fr, dr, lt, D, v, vd):
         # drag handle
         for k in range(3):
             dr.rounded_rectangle((R - 70, y + 38 + 12 * k, R - 34, y + 42 + 12 * k), 2, fill=TH["muted"])
+    a = ease(prog(lt, 0.9, 0.35))
+    if a > 0:
+        dr.text((L + 4, y0 + 6 * (rh + 16) + 14 + 16 * (1 - a)), MORE, font=font("SemiBold", 30), fill=TH["muted"])
 
 
 FEATURES = ["Clinical outline", "Tables", "Flowcharts", "Speaker notes"]
@@ -296,33 +265,46 @@ FEATURES = ["Clinical outline", "Tables", "Flowcharts", "Speaker notes"]
 def s_deck(fr, dr, lt, D, v, vd):
     step_tag(dr, 400, 3, "GET THE DECK")
     headline(dr, 480, [("Editable deck in\n", "#FFFFFF"), ("under 2 minutes", TH["acc"])], 72)
-    # slides arrive one by one onto a stack
+    # real slides arrive one by one onto a stack, timed to the narration
+    # (flowchart slide in front for "flowcharts", nodal-stations slide in front for "speaker notes")
+    arrive = [0.3, v + vd * 0.22, v + vd * 0.58, v + vd * 0.78]
     n = len(SLIDES_SH)
-    slot = max(1.0, (D - 1.2) / n)
     y_slide = 760
+    front = None
     for i, (im, pad) in enumerate(SLIDES_SH):
-        t0 = 0.3 + i * slot
-        p = prog(lt, t0, 0.55)
+        p = prog(lt, arrive[i], 0.55)
         if p <= 0:
             break
         e = back(p) if p < 1 else 1
-        settled = lt > t0 + slot          # older slides tuck behind, slightly up and smaller
-        depth = sum(1 for j in range(i + 1, n) if lt > 0.3 + j * slot + 0.3)
+        depth = sum(1 for j in range(i + 1, n) if lt > arrive[j] + 0.3)
         scale = 1 - 0.05 * depth
         src = im if depth == 0 else BLANK_SH[0]          # behind the front slide: plain card, no half-hidden text
         im2 = src if scale == 1 else src.resize((int(src.width * scale), int(src.height * scale)), Image.LANCZOS)
         x = (RW - im2.width) / 2 + (1 - e) * 700
         y = y_slide - pad - 34 * depth
         paste(fr, im2, x, y, 1.0 if depth < 3 else 0.0)
+        if depth == 0:
+            front = (i, x + pad, y + pad, im.width - 2 * pad, im.height - 2 * pad)
+    # the speaker notes of the front slide slide up over its lower half
+    t_note = max(v + vd * 0.87, arrive[-1] + 0.7)
+    if front and front[0] == n - 1 and lt > t_note:
+        a = ease(prog(lt, t_note, 0.4))
+        _, sx, sy, sw, sh = front
+        nh = 200
+        ny = sy + sh - nh + 30 + 40 * (1 - a)
+        dr.rounded_rectangle((sx - 10, ny, sx + sw + 10, ny + nh), 22, fill=TH["card"], outline=TH["acc"], width=3)
+        dr.text((sx + 26, ny + 22), NOTE[0], font=font("Bold", 24), fill=TH["acc"])
+        nf = font("SemiBold", 30)
+        for k, ln in enumerate(wrap(dr, NOTE[1], nf, sw - 40)[:3]):
+            dr.text((sx + 26, ny + 62 + 40 * k), ln, font=nf, fill="#FFFFFF")
     # feature chips light up while the voice lists them
     y = 1290
     x = L
-    rows = [[], []]
     cf = font("Bold", 30)
     for k, ftxt in enumerate(FEATURES):
         w = dr.textlength(ftxt, font=cf) + 56
         if x + w > R:
-            x = L; rows[0], rows[1] = rows[0], rows[1]
+            x = L
             y += 86
         on_at = v + vd * (0.48 + 0.13 * k)
         on = lt >= on_at
@@ -335,16 +317,17 @@ def s_deck(fr, dr, lt, D, v, vd):
 
 def s_edit(fr, dr, lt, D, v, vd):
     headline(dr, 400, [("Edit. ", "#FFFFFF"), ("Download.\n", TH["acc"]), ("Present.", "#FFFFFF")], 84)
-    im, pad = SLIDES_SH[1]
-    paste(fr, im, (RW - im.width) / 2, 680 - pad)
-    # live edit: a caret moves into the title and a word gets highlighted
+    im, pad = EDIT_SH
+    sx, sy = (RW - im.width) / 2 + pad, 680
+    paste(fr, im, sx - pad, sy - pad)
+    # live edit: the title gets selected, with a blinking caret at its end
     if lt > 0.6:
-        a = ease(prog(lt, 0.6, 0.3))
-        sx = (RW - im.width) / 2 + pad            # slide's left edge on the frame
-        tw = dr.textlength("How gastric cancer presents", font=font("Bold", 40))
-        dr.rounded_rectangle((sx + 28, 680 + 14, sx + 40 + tw + 14, 680 + 80), 8, outline=TH["acc"], width=4)
+        x0, y0, x1, y1 = EDIT_TITLE
+        dr.rounded_rectangle((sx + x0 - 14, sy + y0 - 10, sx + x1 + 18, sy + y1 + 10), 8, outline=TH["acc"], width=4)
+        if int((lt - 0.6) * 2.4) % 2 == 0:
+            dr.rectangle((sx + x1 + 6, sy + y0 - 4, sx + x1 + 9, sy + y1 + 6), fill="#000000")
     # download button -> file chip
-    y = 1210
+    y = 1260
     pressed = lt > 2.0
     bw = 520
     dr.rounded_rectangle(((RW - bw) / 2, y, (RW + bw) / 2, y + 96), 48,
