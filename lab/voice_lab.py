@@ -1,7 +1,7 @@
 """Voice lab: narrate an MCQ with Chatterbox (MIT, Resemble AI).
 
 python lab/voice_lab.py QID [variants]
-  variants: comma list of b1,b2,b3,b4,au,us (default: b1,b2,b3,b4; au/us need melo_lab.py first)
+  variants: comma list of b1,b2,b3 (Stella),stella,b4,au,us (default: b1,b2,b3,b4; au/us need melo_lab.py first)
 Writes lab/out/<QID>_<variant>/hook.wav, answer.wav, s1.wav ... (one file per explanation sentence),
 plus a joined preview <QID>_<variant>.mp3. Runs in GitHub Actions (the model comes from Hugging Face).
 """
@@ -32,6 +32,7 @@ VARIANTS = {   # name: (model, settings)
     "b2": ("std", dict(exaggeration=0.7, cfg_weight=0.3)),
     "b3": ("std", dict(audio_prompt_path=REF, exaggeration=0.6, cfg_weight=0.4)),
     "b4": ("turbo", dict(audio_prompt_path=REF)),
+    "stella": ("std", dict(audio_prompt_path=REF, exaggeration=0.6, cfg_weight=0.4)),   # Stella = b3
     # accents: clone the MeloTTS reference clips written by melo_lab.py (Australian / American female)
     "au": ("std", dict(audio_prompt_path=str(OUT / "ref_au.wav"), exaggeration=0.5, cfg_weight=0.5)),
     "us": ("std", dict(audio_prompt_path=str(OUT / "ref_us.wav"), exaggeration=0.5, cfg_weight=0.5)),

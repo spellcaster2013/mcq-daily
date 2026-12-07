@@ -295,6 +295,7 @@ CB_STYLES = {   # the styles picked from the voice lab samples
     "b2": dict(exaggeration=0.7, cfg_weight=0.3),                                   # its own voice, expressive
     "b3": dict(audio_prompt_path=str(ROOT / "lab" / "ref_voice1.wav"), exaggeration=0.6, cfg_weight=0.4),  # voice 1
 }
+CB_STYLES["stella"] = CB_STYLES["b3"]      # "Stella": the female voice (B3), named by the owner
 
 
 def light(text):

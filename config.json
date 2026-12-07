@@ -78,7 +78,7 @@
       "reel_theme": "lime",
       "reel_voice": {
         "morning": "chatterbox:b2",
-        "evening": "chatterbox:b3"
+        "evening": "chatterbox:stella"
       },
       "skip_dates": [],
       "reel_voice_reads": "explanation",
