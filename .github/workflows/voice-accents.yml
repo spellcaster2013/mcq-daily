@@ -1,0 +1,65 @@
+name: Voice accents (samples only, posts nothing)
+
+# Australian and American female narration for a script:
+#   1. MeloTTS (MIT) reads it directly in EN-AU and EN-US, and writes a reference clip per accent
+#   2. Chatterbox (MIT) clones each reference clip and reads the script again (more expressive)
+#   3. an accent classifier scores every set, so the closest-sounding one can be picked
+# Everything lands on the voice-lab branch under lab/out.
+
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Script json in the repo"
+        default: "lab/ad_slide.json"
+
+permissions:
+  contents: write
+
+jobs:
+  accents:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: |
+            3.10
+            3.11
+      - run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+
+      - name: Install MeloTTS (own venv, Python 3.10)
+        run: |
+          python3.10 -m venv /tmp/melo
+          /tmp/melo/bin/pip install -q --upgrade pip
+          /tmp/melo/bin/pip install -q torch==2.2.2 torchaudio==2.2.2 --index-url https://download.pytorch.org/whl/cpu
+          /tmp/melo/bin/pip install -q "numpy<2" git+https://github.com/myshell-ai/MeloTTS.git
+          /tmp/melo/bin/python -m unidic download
+          /tmp/melo/bin/python -m nltk.downloader -q averaged_perceptron_tagger averaged_perceptron_tagger_eng cmudict
+      - name: MeloTTS lines and reference clips
+        run: /tmp/melo/bin/python lab/melo_lab.py "${{ inputs.script }}"
+
+      - name: Install Chatterbox (CPU)
+        run: |
+          python3.11 -m pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python3.11 -m pip install -q chatterbox-tts
+      - name: Chatterbox clones of the two accents
+        run: python3.11 lab/voice_lab.py "${{ inputs.script }}" "au,us"
+
+      - name: Accent check
+        continue-on-error: true
+        run: |
+          python3.11 -m pip install -q speechbrain
+          S=$(basename "${{ inputs.script }}" .json)
+          python3.11 lab/accent_check.py ${S}_melo_au ${S}_au ${S}_melo_us ${S}_us
+
+      - name: Save samples on the voice-lab branch
+        if: always()
+        run: |
+          git config user.name "mcq-daily-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -B voice-lab
+          git add -f lab/out || true
+          git commit -m "Voice accent samples for ${{ inputs.script }}" || exit 0
+          git push -f origin voice-lab
