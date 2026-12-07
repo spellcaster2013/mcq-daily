@@ -544,6 +544,18 @@ def git(*args):
     return subprocess.run(["git", *args], cwd=ROOT, check=True, capture_output=True, text=True).stdout.strip()
 
 
+def git_push():
+    """Push, and if someone else pushed meanwhile, rebase onto their work and try again."""
+    for attempt in range(3):
+        try:
+            git("push", "origin", "HEAD")
+            return
+        except subprocess.CalledProcessError:
+            if attempt == 2:
+                raise
+            git("pull", "--rebase", "origin", "main")
+
+
 def host_images(paths, key, number, qid):
     """Save JPEG copies under ig/, push them, and return public raw URLs."""
     IGDIR.mkdir(exist_ok=True)
@@ -560,7 +572,7 @@ def host_images(paths, key, number, qid):
         names.append(name)
     git("add", "-A", "ig")
     git("commit", "-m", f"Instagram images for #{number:03d}")
-    git("push", "origin", "HEAD")
+    git_push()
     sha = git("rev-parse", "HEAD")
     repo = os.environ.get("GITHUB_REPOSITORY", "spellcaster2013/mcq-daily")
     urls = [f"https://raw.githubusercontent.com/{repo}/{sha}/ig/{n}" for n in names]
@@ -586,7 +598,7 @@ def host_video(path, number, qid):
     shutil.copy(path, IGDIR / name)
     git("add", "-A", "ig")
     git("commit", "-m", f"Instagram reel for #{number:03d}")
-    git("push", "origin", "HEAD")
+    git_push()
     sha = git("rev-parse", "HEAD")
     repo = os.environ.get("GITHUB_REPOSITORY", "spellcaster2013/mcq-daily")
     url = f"https://raw.githubusercontent.com/{repo}/{sha}/ig/{name}"
