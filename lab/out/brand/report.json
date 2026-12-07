@@ -1,0 +1,200 @@
+{
+ "ad1_l4": {
+  "best": {
+   "heard": "in under two minutes pre -pack slide writes the whole deck clinical outline tables flow charts and speaker notes",
+   "brand_heard": "-pack",
+   "ok": false,
+   "gap": 0.04,
+   "span": 0.5,
+   "score": 0.19,
+   "take": "prepx_11.wav",
+   "spelling": "PrepX Slide",
+   "seconds": 7.08
+  },
+  "takes": [
+   {
+    "heard": "in under two minutes prep -x slide writes the whole deck clinical outline tables flowcharts and speaker notes",
+    "brand_heard": "-x",
+    "ok": false,
+    "gap": 0.07,
+    "span": 0.5,
+    "score": 0.22,
+    "take": "prep_x_7.wav",
+    "spelling": "Prep X Slide",
+    "seconds": 7.28
+   },
+   {
+    "heard": "in under two minutes prep -x slide writes the whole deck clinical outline tables flowcharts and speaker notes",
+    "brand_heard": "-x",
+    "ok": false,
+    "gap": 0.04,
+    "span": 0.54,
+    "score": 0.202,
+    "take": "prep_x_11.wav",
+    "spelling": "Prep X Slide",
+    "seconds": 7.08
+   },
+   {
+    "heard": "in under two minutes prep -x lied right to the whole deck clinical outline tables flowcharts and speaker notes",
+    "ok": false,
+    "take": "prepx_7.wav",
+    "spelling": "PrepX Slide",
+    "seconds": 6.92
+   },
+   {
+    "heard": "in under two minutes pre -pack slide writes the whole deck clinical outline tables flow charts and speaker notes",
+    "brand_heard": "-pack",
+    "ok": false,
+    "gap": 0.04,
+    "span": 0.5,
+    "score": 0.19,
+    "take": "prepx_11.wav",
+    "spelling": "PrepX Slide",
+    "seconds": 7.08
+   },
+   {
+    "heard": "in under two minutes pre -pack slide writes the whole deck clinical outline tables flowcharts and speaker notes",
+    "brand_heard": "-pack",
+    "ok": false,
+    "gap": 0.05,
+    "span": 0.54,
+    "score": 0.212,
+    "take": "prepex_7.wav",
+    "spelling": "Prepex Slide",
+    "seconds": 7.44
+   },
+   {
+    "heard": "in under two minutes prefectslide writes the whole deck clinical outline tables flowcharts and speaker notes",
+    "ok": false,
+    "take": "prepex_11.wav",
+    "spelling": "Prepex Slide",
+    "seconds": 7.04
+   },
+   {
+    "heard": "in under two minutes prep -x slide writes the whole dac clinical outline tables flowcharts and speaker notes",
+    "brand_heard": "-x",
+    "ok": false,
+    "gap": 0.06,
+    "span": 0.54,
+    "score": 0.222,
+    "take": "hyphen_7.wav",
+    "spelling": "Prep-ex Slide",
+    "seconds": 7.08
+   },
+   {
+    "heard": "in under two minutes prep -x slide writes the whole deck clinical outline tables flowcharts and speaker notes",
+    "brand_heard": "-x",
+    "ok": false,
+    "gap": 0.05,
+    "span": 0.5,
+    "score": 0.2,
+    "take": "hyphen_11.wav",
+    "spelling": "Prep-ex Slide",
+    "seconds": 6.88
+   }
+  ]
+ },
+ "ad2_l3": {
+  "best": {
+   "heard": "prepex slide plans the outline add what you need like newer advances",
+   "brand_heard": "prepex",
+   "ok": true,
+   "gap": 0.22,
+   "span": 0.94,
+   "score": 0.502,
+   "take": "prepex_7.wav",
+   "spelling": "Prepex Slide",
+   "seconds": 4.88
+  },
+  "takes": [
+   {
+    "heard": "prepx slide plans the outline add what you need like newer advances",
+    "brand_heard": "prepx",
+    "ok": true,
+    "gap": 0.23,
+    "span": 0.96,
+    "score": 0.518,
+    "take": "prep_x_7.wav",
+    "spelling": "Prep X Slide",
+    "seconds": 5.28
+   },
+   {
+    "heard": "prep x slide plans the outline add what you need like newer advances",
+    "brand_heard": "prep x",
+    "ok": true,
+    "gap": 0.48,
+    "span": 1.6,
+    "score": 0.96,
+    "take": "prep_x_11.wav",
+    "spelling": "Prep X Slide",
+    "seconds": 5.12
+   },
+   {
+    "heard": "prep -x slide plans the outline add what you need like newer advances",
+    "brand_heard": "-x",
+    "ok": false,
+    "gap": 0.05,
+    "span": 0.5,
+    "score": 0.2,
+    "take": "prepx_7.wav",
+    "spelling": "PrepX Slide",
+    "seconds": 4.56
+   },
+   {
+    "heard": "prepx slide plans the outline add what you need like newer advances",
+    "brand_heard": "prepx",
+    "ok": true,
+    "gap": 0.25,
+    "span": 1.08,
+    "score": 0.574,
+    "take": "prepx_11.wav",
+    "spelling": "PrepX Slide",
+    "seconds": 4.88
+   },
+   {
+    "heard": "prepex slide plans the outline add what you need like newer advances",
+    "brand_heard": "prepex",
+    "ok": true,
+    "gap": 0.22,
+    "span": 0.94,
+    "score": 0.502,
+    "take": "prepex_7.wav",
+    "spelling": "Prepex Slide",
+    "seconds": 4.88
+   },
+   {
+    "heard": "pre -pack slide plans the outline add what you need like newer advances",
+    "brand_heard": "-pack",
+    "ok": false,
+    "gap": 0.05,
+    "span": 0.56,
+    "score": 0.218,
+    "take": "prepex_11.wav",
+    "spelling": "Prepex Slide",
+    "seconds": 4.76
+   },
+   {
+    "heard": "prepex slide plans the outline add what you need like newer advances",
+    "brand_heard": "prepex",
+    "ok": true,
+    "gap": 0.24,
+    "span": 1.9,
+    "score": 0.81,
+    "take": "hyphen_7.wav",
+    "spelling": "Prep-ex Slide",
+    "seconds": 5.84
+   },
+   {
+    "heard": "prepex slide plans the outline add what you need like newer advances",
+    "brand_heard": "prepex",
+    "ok": true,
+    "gap": 0.64,
+    "span": 1.76,
+    "score": 1.168,
+    "take": "hyphen_11.wav",
+    "spelling": "Prep-ex Slide",
+    "seconds": 5.92
+   }
+  ]
+ }
+}
