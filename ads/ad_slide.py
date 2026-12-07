@@ -1,6 +1,7 @@
 """Vertical ad reel for PrepX Slide (slide.scalpelxlab.com), in the same look as the MCQ reels.
 
-python ads/ad_slide.py VOICE_DIR out.mp4      VOICE_DIR holds l1.wav ... l6.wav (Chatterbox lines)
+python ads/ad_slide.py VOICE_DIR out.mp4 [TEMPO]   VOICE_DIR holds l1.wav ... l6.wav (Chatterbox lines);
+                                                  TEMPO > 1 speeds a slow voice up and trims long pauses
 python ads/ad_slide.py --kokoro out.mp4       draft with the local Kokoro voice
 """
 import math
@@ -409,14 +410,42 @@ def frame(rows, t):
 
 
 # ---------- sound ----------
-def load_clip(path):
-    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(path), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
+def load_clip(path, tempo=1.0, max_pause=None):
+    """A narration line, trimmed and levelled. tempo > 1 speeds it up without changing pitch (rubberband);
+    max_pause (s) shortens any pause inside the line that runs longer."""
+    af = ["-af", f"rubberband=tempo={tempo}:pitchq=quality"] if tempo != 1.0 else []
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(path), *af, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
                          capture_output=True, check=True).stdout
     a = np.frombuffer(raw, dtype=np.float32).copy()
     nz = np.flatnonzero(np.abs(a) > 0.01)
     a = a[max(0, nz[0] - 600): nz[-1] + 1800] if len(nz) else a
+    if max_pause:
+        a = tighten(a, max_pause)
     a = a / (np.sqrt(np.mean(a[np.abs(a) > 0.005] ** 2)) + 1e-9) * 0.13
     return np.tanh(a * 1.3) / 1.3
+
+
+def tighten(a, max_pause):
+    hop = SR // 100                                   # 10 ms frames
+    env = np.array([np.sqrt(np.mean(a[i:i + hop] ** 2)) for i in range(0, len(a) - hop, hop)])
+    quiet = env < 0.06 * np.percentile(env, 95)
+    keep = int(max_pause * 100)
+    out, last, i = [], 0, 0
+    while i < len(quiet):
+        if quiet[i]:
+            j = i
+            while j < len(quiet) and quiet[j]:
+                j += 1
+            if j - i > keep and i > 0 and j < len(quiet):
+                cut0 = (i + keep // 2) * hop
+                cut1 = (j - keep // 2) * hop
+                out.append(a[last:cut0])
+                last = cut1
+            i = j
+        else:
+            i += 1
+    out.append(a[last:])
+    return np.concatenate(out)
 
 
 def ad_music(total, starts):
@@ -505,6 +534,7 @@ if __name__ == "__main__":
         clips = kokoro_clips()
     else:
         d = Path(sys.argv[1])
-        clips = {k: load_clip(d / f"{k}.wav") for k in LINES}
+        tempo = float(sys.argv[3]) if len(sys.argv) > 3 else 1.0      # e.g. 1.15 for a slow voice
+        clips = {k: load_clip(d / f"{k}.wav", tempo, 0.25 if tempo != 1.0 else None) for k in LINES}
     rows, total = build(clips, sys.argv[2])
     print(sys.argv[2], round(total, 1), "s;", [(r[0], round(r[2], 1), round(r[3], 1)) for r in rows])
