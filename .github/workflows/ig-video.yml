@@ -1,0 +1,26 @@
+name: Post a video reel to Instagram
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Video path in the repo"
+        required: true
+        default: "ads/media/PrepX_Slide_ad1_Stella.mp4"
+      caption:
+        description: "Caption file path in the repo"
+        required: true
+        default: "ads/captions/ad1_stella.txt"
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow requests numpy scipy
+      - run: python post_video.py "${{ inputs.video }}" "${{ inputs.caption }}"
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
