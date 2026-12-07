@@ -19,7 +19,13 @@ HERE = Path(__file__).parent
 OUT = HERE / "out"
 QID = sys.argv[1] if len(sys.argv) > 1 else "SB027-01"
 WANT = (sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "b1,b2,b3,b4").split(",")
-q = next(x for x in json.load(open(HERE.parent / "questions.json")) if x["id"] == QID)
+SCRIPT = None
+if QID.endswith(".json"):            # a free script: [[key, text], ...] (used for ads)
+    SCRIPT = json.load(open(HERE.parent / QID))
+    QID = Path(QID).stem
+    q = None
+else:
+    q = next(x for x in json.load(open(HERE.parent / "questions.json")) if x["id"] == QID)
 REF = str(HERE / "ref_voice1.wav")
 VARIANTS = {   # name: (model, settings)
     "b1": ("std", dict(exaggeration=0.5, cfg_weight=0.5)),
@@ -39,10 +45,13 @@ def sentences(text):
     return out
 
 
-letter = q["answer"]
-opt = q["options"]["ABCD".index(letter)]
-LINES = [("hook", q["hook"]), ("answer", f"The answer is {letter}, {opt[0].lower() + opt[1:]}.")]
-LINES += [(f"s{i + 1}", s) for i, s in enumerate(sentences(q.get("explanation") or q["reason"]))]
+if SCRIPT:
+    LINES = [tuple(x) for x in SCRIPT]
+else:
+    letter = q["answer"]
+    opt = q["options"]["ABCD".index(letter)]
+    LINES = [("hook", q["hook"]), ("answer", f"The answer is {letter}, {opt[0].lower() + opt[1:]}.")]
+    LINES += [(f"s{i + 1}", s) for i, s in enumerate(sentences(q.get("explanation") or q["reason"]))]
 
 
 def render(name, model, kw):
