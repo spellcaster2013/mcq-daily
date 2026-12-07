@@ -3,7 +3,7 @@
 python lab/melo_lab.py SCRIPT.json
 For the American female voice writes
   lab/out/<script>_melo_<acc>/<key>.wav   the script read directly by MeloTTS
-  lab/out/ref_<acc>.wav                   a ~12 s reference clip that Chatterbox clones (voice_lab.py au / us)
+  lab/out/ref_<acc>.wav                   a ~12 s reference clip that Chatterbox clones (voice_lab.py us)
 Runs in its own Python 3.10 venv in GitHub Actions (see .github/workflows/voice-accents.yml).
 """
 import json
