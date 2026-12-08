@@ -108,7 +108,9 @@
    "SB039-09",
    "SB039-10",
    "SB040-02",
-   "SB040-03"
+   "SB040-03",
+   "SB040-05",
+   "SB040-06"
   ],
   "medicine": [
    "M001",
@@ -168,7 +170,9 @@
    "SB028-09",
    "SB032-01",
    "SB032-03",
-   "SB032-05"
+   "SB032-05",
+   "SB032-07",
+   "SB032-09"
   ]
  },
  "low_alert_on": "2026-11-19",
@@ -176,9 +180,9 @@
   "surgery": "2026-12"
  },
  "ig_token": {
-  "fp": "89b858170fd2",
-  "since": "2026-11-20",
-  "refreshed": "2026-11-20"
+  "fp": "c5ad5ff2301a",
+  "since": "2026-12-08",
+  "refreshed": "2026-12-08"
  },
  "ig_answered": [
   "SB004-01",
@@ -228,7 +232,9 @@
   "SB028-09",
   "SB032-01",
   "SB032-03",
-  "SB032-05"
+  "SB032-05",
+  "SB032-07",
+  "SB032-09"
  ],
  "ig_links": {
   "10": "https://www.instagram.com/p/DgDmeLXEkRR/",
@@ -269,7 +275,9 @@
   "45": "https://www.instagram.com/reel/Dgm7VpdhWgi/",
   "46": "https://www.instagram.com/reel/Dgoljibiyov/",
   "47": "https://www.instagram.com/reel/DgomATIvH60/",
-  "48": "https://www.instagram.com/reel/DgpgGdfMlfB/"
+  "48": "https://www.instagram.com/reel/DgpgGdfMlfB/",
+  "49": "https://www.instagram.com/reel/DgrKWTZha_k/",
+  "50": "https://www.instagram.com/reel/DgrKz4ehoRm/"
  },
  "ig_to_answer": [],
  "reels": [
@@ -396,7 +404,20 @@
    "number": 48,
    "qid": "SB032-05",
    "media": "18158427583549607",
-   "at": "2026-12-07T13:09:31+00:00"
+   "at": "2026-12-07T13:09:31+00:00",
+   "shared": true
+  },
+  {
+   "number": 49,
+   "qid": "SB032-07",
+   "media": "18035921900681544",
+   "at": "2026-12-08T04:37:38+00:00"
+  },
+  {
+   "number": 50,
+   "qid": "SB032-09",
+   "media": "18159707923612477",
+   "at": "2026-12-08T04:42:47+00:00"
   }
  ]
 }
