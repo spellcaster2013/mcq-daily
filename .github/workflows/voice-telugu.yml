@@ -1,0 +1,47 @@
+name: Voice Telugu (samples only, posts nothing)
+
+# Telugu narration with free open-source TTS: AI4Bharat Indic Parler-TTS and Meta MMS-TTS.
+# Runs on a push to the telugu-voice branch (or by hand). Results land on the telugu-voice-out branch.
+
+on:
+  push:
+    branches: [telugu-voice]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  telugu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Install
+        run: |
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q git+https://github.com/huggingface/parler-tts.git soundfile uroman
+      - name: MMS-TTS Telugu
+        continue-on-error: true
+        run: python lab/telugu_tts.py lab/telugu_delim.json mms
+      - name: Indic Parler-TTS Telugu
+        continue-on-error: true
+        run: python lab/telugu_tts.py lab/telugu_delim.json parler
+      - name: Score takes with Whisper
+        continue-on-error: true
+        run: |
+          pip install -q faster-whisper
+          python lab/telugu_asr.py lab/telugu_delim.json
+      - name: Save samples on the telugu-voice-out branch
+        if: always()
+        run: |
+          git config user.name "mcq-daily-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -B telugu-voice-out
+          git add -f lab/out || true
+          git commit -m "Telugu voice samples" || exit 0
+          git push -f origin telugu-voice-out
