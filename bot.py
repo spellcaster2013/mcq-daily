@@ -672,7 +672,42 @@ def post_reel(token, q, d, cfg, number, publish=True, not_before=0.0):
     if not_before > time.time():
         print(f"waiting {not_before - time.time():.0f}s to keep the gap between reels")
         time.sleep(not_before - time.time())
-    return ig_call(cfg, "POST", f"{ig_id}/media_publish", creation_id=box, access_token=token)["id"]
+    media = ig_call(cfg, "POST", f"{ig_id}/media_publish", creation_id=box, access_token=token)["id"]
+    share_reel_to_facebook(token, cfg, url, caption, number)
+    return media
+
+
+FB_SKIP = []   # set once the token turns out not to allow Page posting, so it is tried once per run
+
+
+def share_reel_to_facebook(token, cfg, url, caption, number):
+    """Post the same reel on the ScalpelXlab Facebook Page. Never stops the Instagram run."""
+    page = cfg.get("fb_page_id")
+    if not page or not str(token).startswith("EA") or FB_SKIP:
+        return None
+    import requests
+    v = cfg["graph_version"]
+    try:
+        ptok = ig_call(cfg, "GET", page, fields="access_token", access_token=token).get("access_token")
+        if not ptok:
+            raise PermissionError("no Page access token (needs pages_manage_posts)")
+        vid = ig_call(cfg, "POST", f"{page}/video_reels", upload_phase="start", access_token=ptok)["video_id"]
+        r = requests.post(f"https://rupload.facebook.com/video-upload/{v}/{vid}",
+                          headers={"Authorization": f"OAuth {ptok}", "file_url": url}, timeout=120).json()
+        if not r.get("success"):
+            raise RuntimeError(f"upload: {r}")
+        ig_call(cfg, "POST", f"{page}/video_reels", upload_phase="finish", video_id=vid,
+                video_state="PUBLISHED", description=caption, access_token=ptok)
+        print(f"facebook: reel #{number:03d} posted on the Page (video {vid})")
+        return vid
+    except Exception as e:
+        msg = str(e)
+        FB_SKIP.append(1)
+        if isinstance(e, PermissionError) or "permission" in msg.lower() or "(#200)" in msg or "(#10)" in msg:
+            print("facebook: skipped, the token cannot post to the Page yet:", msg[:160])
+        else:
+            NOTES.append(f"Reel #{number:03d} went to Instagram but not to the Facebook Page: {msg[:200]}")
+        return None
 
 
 def post_instagram(token, q, d, cfg, number, paths):
