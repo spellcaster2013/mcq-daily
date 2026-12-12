@@ -166,11 +166,24 @@ def main():
                     bot.tell_owner(tg_token, f"Instagram stopped the MCQ comment replies for now: {e}")
                     break
     print(f"{len(media)} posts checked, {seen} comments waiting, {sent} {'would be ' if dry else ''}replied")
+
+    # remind the owner once a day when the coming week's Instagram questions have no "why not" lines yet
+    upcoming = [q["id"] for q in qs.values() if q.get("route") == "instagram" and q["id"] not in posted][:28]
+    missing = [i for i in upcoming if i not in why]
+    today = time.strftime("%Y-%m-%d")
+    if missing and state.get("why_not_alert") != today:
+        msg = (f"{len(missing)} of the next {len(upcoming)} Instagram MCQs have no 'why not' lines for the comment "
+               f"replies (first: {missing[0]}). Ask Claude to add them to why_not.json.")
+        print("[owner]", msg)
+        if not dry:
+            bot.tell_owner(tg_token, msg)
+            state["why_not_alert"] = today
+            flagged.append("")          # make sure the state gets saved below
     if not dry and len(flagged) > n_flag0:
-        state["ig_flagged"] = flagged[-500:]
+        state["ig_flagged"] = [f for f in flagged if f][-500:]
         (ROOT / "state.json").write_text(json.dumps(state, indent=1))
         bot.git("add", "state.json")
-        bot.git("commit", "-m", "Record flagged Instagram comments")
+        bot.git("commit", "-m", "Record flagged Instagram comments / reminders")
         bot.git_push()
 
 
