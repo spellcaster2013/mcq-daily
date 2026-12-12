@@ -105,7 +105,6 @@
       "pre_comment": "🤔 What do you think the answer is? Comment A, B, C or D 👇 Every answer gets a reply.",
       "style": "teaser",
       "poll": true,
-      "answer_comment_after": 60,
       "opt_line": "Comment A, B, C or D. Let's see what everyone else thinks."
     }
   }
