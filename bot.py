@@ -372,7 +372,7 @@ def last_chapter(qs, d):
 
 
 def stock(qs, state, key, d):
-    done = set(state["posted"].get(key, []))
+    done = set(state["posted"].get(d.get("posted_key", key), []))
     route = d.get("route")
     return [q for q in qs if q["subject"] == d["subject"] and q.get("route") == route and q["id"] not in done]
 
@@ -914,7 +914,7 @@ def main():
         nq = stock(qs, state, "instagram", dd)[0]
         post_reel(ig_token, nq, dd, cfg, len(state["posted"].get("instagram", [])) + 1, publish=False)
         return
-    keys = ([] if args.only in ("answers", "igcomments") else [args.only]) if args.only else [k for k, v in cfg["destinations"].items() if v.get("enabled", True)]
+    keys = ([] if args.only in ("answers", "igcomments") else [args.only]) if args.only else [k for k, v in cfg["destinations"].items() if v.get("enabled", True) and not v.get("manual_only")]
 
     if errors:
         tell_owner(tg_token, "MCQ bot stopped: questions.json has problems.\n" + "\n".join(errors[:15]))
@@ -941,7 +941,8 @@ def main():
         last_reel = 0.0
         for rep in range(int(d.get("per_run", 1))):
             left = stock(qs, state, k, d)
-            number = len(state["posted"].get(k, [])) + 1
+            pk = d.get("posted_key", k)          # carousels share the Instagram numbering and queue
+            number = len(state["posted"].get(pk, [])) + 1
             if not left:
                 failed.append(f"{d['channel_name']}: no MCQs left, nothing posted")
                 break
@@ -975,6 +976,15 @@ def main():
                              "at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")})
                     else:
                         media_id, poll_on = post_instagram(ig_token, q, d, cfg, number, paths)
+                        if d.get("answer_in_slides"):       # the answer is in the post, like the reels
+                            state.setdefault("ig_answered", []).append(q["id"])
+                        if d.get("pre_comment"):
+                            try:
+                                ig_call(cfg, "POST", f"{media_id}/comments", message=d["pre_comment"],
+                                        access_token=ig_token)
+                                print(f"{k}: engagement comment added")
+                            except Exception as e:
+                                alerts.append(f"Instagram #{number:03d}: engagement comment not added: {e}")
                     try:  # grab the post link right away, so the Telegram answer can point to it
                         pl = ig_call(cfg, "GET", media_id, fields="permalink", access_token=ig_token).get("permalink")
                         if pl:
@@ -989,7 +999,7 @@ def main():
                         state.setdefault("ig_pending", []).append(
                             {"media": media_id, "qid": q["id"], "number": number, "poll": poll_on,
                              "at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")})
-                state["posted"].setdefault(k, []).append(q["id"])
+                state["posted"].setdefault(pk, []).append(q["id"])
                 save_state(state)
                 print(f"{k}: posted {q['id']} as #{number:03d}")
                 if d["kind"] == "telegram":
@@ -1004,7 +1014,7 @@ def main():
                 failed.append(f"{d['channel_name']}: reel link not sent: {e}")
         left = stock(qs, state, k, d)
         days = len(left) // d["posts_per_day"]
-        if left and days <= cfg["low_stock_days"] and state.get("low_alerts", {}).get(k) != dt.date.today().isoformat():
+        if left and not d.get("posted_key") and days <= cfg["low_stock_days"] and state.get("low_alerts", {}).get(k) != dt.date.today().isoformat():
             low.append(f"{d['channel_name']}: {len(left)} MCQs left (about {days} days). Last chapter written: {last_chapter(qs, d)}")
             state.setdefault("low_alerts", {})[k] = dt.date.today().isoformat()
 

@@ -4,7 +4,7 @@ on:
   # Timed by cron-job.org (exact times, Asia/Kolkata):
   #   10:00 -> subject "all"       (2 Surgery MCQs on Telegram, then 2 Instagram reels 5 min apart, B2 voice)
   #   18:30 -> subject "instagram" (2 Instagram reels 5 min apart, B3 voice)
-  #   19:00 -> subject "surgery"   (2 Surgery MCQs on Telegram)
+  #   19:00 -> subject "surgery"   (2 Surgery MCQs on Telegram, then 1 Instagram carousel with an engagement comment)
   # GitHub's own schedule was removed because it ran hours late.
   workflow_dispatch:
     inputs:
@@ -15,7 +15,7 @@ on:
       subject:
         description: "Where to post: all, surgery (Telegram), medicine (Telegram), instagram, or answers (only the pending Telegram answers)"
         type: choice
-        options: [all, surgery, medicine, instagram, answers, reeltest]
+        options: [all, surgery, medicine, instagram, carousel, answers, reeltest]
         default: all
 
 permissions:
@@ -52,6 +52,8 @@ jobs:
           echo "subj=$SUBJ" >> "$GITHUB_OUTPUT"; echo "args=$ARGS" >> "$GITHUB_OUTPUT"
           case "$SUBJ" in
             all|both) python bot.py $ARGS --only surgery ;;
+            surgery) rc=0; python bot.py $ARGS --only surgery || rc=1
+                     python bot.py $ARGS --only carousel || rc=1; exit $rc ;;
             instagram|reeltest) echo "reels run in the next steps" ;;
             *) python bot.py $ARGS --only $SUBJ ;;
           esac
