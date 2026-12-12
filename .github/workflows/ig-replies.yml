@@ -2,7 +2,7 @@ name: Instagram MCQ comment replies
 
 on:
   schedule:
-    - cron: "7,37 * * * *"     # every 30 min (GitHub may run it a little late; fine for replies)
+    - cron: "7,22,37,52 * * * *"   # every 15 min (GitHub may run it a little late; fine for replies)
   workflow_dispatch:
     inputs:
       dry:
