@@ -12,6 +12,7 @@ be remembered. Unclear comments that look like a doubt or a question go to the o
 (their ids are kept in state.json "ig_flagged").
 --dry prints what it would do and posts nothing.
 """
+import datetime as dt
 import hashlib
 import json
 import os
@@ -120,17 +121,37 @@ def main():
     flagged = state.setdefault("ig_flagged", [])
     n_flag0 = len(flagged)
 
-    media = pages(cfg, f"{uid}/media", token, fields="id,caption,comments_count,permalink", limit=50)
+    media = pages(cfg, f"{uid}/media", token, fields="id,caption,comments_count,permalink,media_type,timestamp",
+                  limit=50)
+    after_min = int(cfg["destinations"].get("carousel", {}).get("answer_comment_after", 0) or 0)
+    now = dt.datetime.now(dt.timezone.utc)
     sent = seen = 0
     for m in media:
         tag = TAG.search((m.get("caption") or "")[:80])
-        if not tag or not m.get("comments_count"):
+        if not tag:
             continue
         number = int(tag.group(1))
         if not 1 <= number <= len(posted) or posted[number - 1] not in qs:
             continue
         q = qs[posted[number - 1]]
-        for c in pages(cfg, f"{m['id']}/comments", token, fields="id,text,username,replies{username}", limit=50):
+        try:
+            age = (now - dt.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")).total_seconds() / 60
+        except (KeyError, ValueError):
+            age = 0
+        # question-only carousels: comment the answer once the post is an hour old (checked for 3 days)
+        due = after_min and m.get("media_type") == "CAROUSEL_ALBUM" and after_min <= age <= 3 * 24 * 60
+        if not m.get("comments_count") and not due:
+            continue
+        comments = pages(cfg, f"{m['id']}/comments", token, fields="id,text,username,replies{username}", limit=50)
+        if due and not any((c.get("username") or "").lower() == me and "Answer:" in (c.get("text") or "")
+                           for c in comments):
+            print(f"#{number:03d}: answer comment {'would be ' if dry else ''}added")
+            if not dry:
+                try:
+                    ig_call(cfg, "POST", f"{m['id']}/comments", message=bot.ig_answer_text(q), access_token=token)
+                except Exception as e:
+                    print("answer comment failed:", e)
+        for c in comments:
             user = (c.get("username") or "").lower()
             if not user or user == me:
                 continue
