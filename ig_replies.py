@@ -126,11 +126,13 @@ def main():
     after_min = int(cfg["destinations"].get("carousel", {}).get("answer_comment_after", 0) or 0)
     now = dt.datetime.now(dt.timezone.utc)
     sent = seen = 0
+    by_media = {v: int(k) for k, v in state.get("ig_media", {}).items()}
+    by_link = {v: int(k) for k, v in state.get("ig_links", {}).items()}
     for m in media:
         tag = TAG.search((m.get("caption") or "")[:80])
-        if not tag:
+        number = int(tag.group(1)) if tag else by_media.get(m["id"]) or by_link.get(m.get("permalink"))
+        if not number:
             continue
-        number = int(tag.group(1))
         if not 1 <= number <= len(posted) or posted[number - 1] not in qs:
             continue
         q = qs[posted[number - 1]]

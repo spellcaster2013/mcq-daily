@@ -206,7 +206,8 @@ def slide_cta(q, d, cfg, number):
     dr.text((M + 40, y + 144), d["link"], font=lf, fill=d["dark"])
     dr.text((M, y + 290), d.get("cta_footer", "Save this post.  Send it to a co-resident."),
             font=font("SemiBold", 32), fill="#FFFFFF")
-    dr.text((M, H - 92), cfg["disclaimer"], font=font("SemiBold", 24), fill="#9AA4AB")
+    if not d.get("no_disclaimer"):
+        dr.text((M, H - 92), cfg["disclaimer"], font=font("SemiBold", 24), fill="#9AA4AB")
     return img
 
 
@@ -309,6 +310,10 @@ def telegram_caption(q, d, cfg, number):
 
 
 def instagram_caption(q, d, cfg, number):
+    if d.get("short_caption"):   # the slides carry the question; the caption is only the nudge + hashtags
+        return ("Save it for revision and send it to a co-resident.\n\n"
+                f"Want instant answers? 2 more MCQs daily, free on Telegram: {d['link']} (link in bio)\n\n"
+                f"{d['hashtags']}")[:2200]
     where = q.get("chapter") or q["topic"]
     if d.get("style") == "teaser":
         ask = ""
@@ -985,6 +990,7 @@ def main():
                                 print(f"{k}: engagement comment added")
                             except Exception as e:
                                 alerts.append(f"Instagram #{number:03d}: engagement comment not added: {e}")
+                    state.setdefault("ig_media", {})[str(number)] = media_id   # post -> MCQ number, for comment replies
                     try:  # grab the post link right away, so the Telegram answer can point to it
                         pl = ig_call(cfg, "GET", media_id, fields="permalink", access_token=ig_token).get("permalink")
                         if pl:
