@@ -209,7 +209,8 @@
    "SB038-01",
    "SB038-04",
    "SB038-07",
-   "SB039-01"
+   "SB039-01",
+   "SB039-04"
   ]
  },
  "low_alert_on": "2026-11-19",
@@ -351,7 +352,8 @@
   "66": "https://www.instagram.com/reel/Dg1dnEzv3d3/",
   "67": "https://www.instagram.com/reel/Dg2X05ePc93/",
   "68": "https://www.instagram.com/reel/Dg2YTC-iqDZ/",
-  "69": "https://www.instagram.com/p/Dg2-74hlLUy/"
+  "69": "https://www.instagram.com/p/Dg2-74hlLUy/",
+  "70": "https://www.instagram.com/p/Dg3ABhODfoe/"
  },
  "ig_to_answer": [],
  "reels": [
@@ -619,5 +621,8 @@
    "media": "18223813240350928",
    "at": "2026-12-12T13:12:16+00:00"
   }
- ]
+ ],
+ "ig_media": {
+  "70": "18028561172717982"
+ }
 }
