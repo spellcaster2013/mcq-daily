@@ -1,0 +1,35 @@
+name: Instagram MCQ comment replies
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "Only list what it would reply, post nothing"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency: mcq-daily
+
+jobs:
+  reply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow requests numpy scipy
+      - name: Git identity
+        run: |
+          git config user.name "mcq-daily-bot"
+          git config user.email "actions@users.noreply.github.com"
+      - name: Reply to answers in the comments
+        run: python ig_replies.py ${{ (github.event_name == 'workflow_dispatch' && inputs.dry) && '--dry' || '' }}
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          OWNER_CHAT_ID: ${{ secrets.OWNER_CHAT_ID }}
