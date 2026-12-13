@@ -100,14 +100,16 @@
       "posts_per_day": 1,
       "per_run": 1,
       "swipe_text": "Comment your answer, then swipe  →",
-      "cta_label": "2 MORE EVERY DAY, FREE ON TELEGRAM",
-      "cta_line": "Follow @scalpelxlab for 2 NEET SS · INI SS surgery MCQs daily, chapter by chapter from Sabiston.",
+      "cta_label": "JOIN FREE ON TELEGRAM",
+      "cta_line": "2 more NEET SS · INI SS surgery MCQs every day, free on our Telegram channel.",
       "pre_comment": "🤔 What do you think the answer is? Comment A, B, C or D 👇",
-      "style": "teaser",
+      "style": "reveal",
       "poll": false,
-      "opt_line": "Comment A, B, C or D. Let's see what everyone else thinks.",
+      "opt_line": "Comment A, B, C or D, then swipe for the answer.",
       "no_disclaimer": true,
-      "short_caption": true
+      "short_caption": true,
+      "answer_in_slides": true,
+      "cta_title": "Got it right?"
     }
   }
 }

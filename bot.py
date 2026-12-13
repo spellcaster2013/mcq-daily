@@ -190,7 +190,7 @@ def slide_explanation(q, d, cfg, number, page="3 / 4"):
     dr.text((M + 36, box_top + 30), "HIGH-YIELD PEARL", font=font("Bold", 22), fill="#FFD166")
     text_block(dr, (M + 36, box_top + 74), q["pearl"], "SemiBold", pearl_size, inner, fill="#FFFFFF")
     ref = f"Topic ref: Sabiston 22e, {q['chapter'].split(' · ')[0]}. " if q.get("chapter") else ""
-    footer(dr, ref + cfg["disclaimer"])
+    footer(dr, (ref + ("" if d.get("no_disclaimer") else cfg["disclaimer"])).strip())
     return img
 
 
@@ -213,9 +213,9 @@ def slide_cta(q, d, cfg, number):
 
 # ---- Instagram teaser carousel (question / options / Telegram CTA) ----
 
-def slide_q_only(q, d, cfg, number):
+def slide_q_only(q, d, cfg, number, page="1 / 3"):
     img, dr = new_slide()
-    header(dr, d, number, "1 / 3")
+    header(dr, d, number, page)
     one_line(dr, (M, 170), tag_text(q, cfg), "SemiBold", W - 2 * M, (24, 22, 20, 18), MUTED)
     dr.text((M, 250), "QUESTION", font=font("Bold", 30), fill=d["accent"])
     size = fit(dr, q["stem"], "Bold", W - 2 * M, 760, (72, 66, 60, 56, 52, 48, 44, 40))
@@ -224,9 +224,9 @@ def slide_q_only(q, d, cfg, number):
     return img
 
 
-def slide_options_only(q, d, cfg, number):
+def slide_options_only(q, d, cfg, number, page="2 / 3"):
     img, dr = new_slide()
-    header(dr, d, number, "2 / 3")
+    header(dr, d, number, page)
     dr.text((M, 180), "OPTIONS", font=font("Bold", 30), fill=d["accent"])
     line = d.get("opt_line", "Answer the poll in the comments. Let's see what everyone else thinks.")
     top, bottom = 250, H - 130
@@ -284,6 +284,12 @@ def render(q, d, key, cfg, number):
     paths = []
     if d.get("style") == "teaser":
         slides = (slide_q_only, slide_options_only, slide_cta_teaser)
+    elif d.get("style") == "reveal":   # question, options (comment first), answer + why, explanation, Telegram
+        slides = (lambda *a: slide_q_only(*a, page="1 / 5"),
+                  lambda *a: slide_options_only(*a, page="2 / 5"),
+                  lambda *a: slide_answer(*a, page="3 / 5"),
+                  lambda *a: slide_explanation(*a, page="4 / 5"),
+                  slide_cta)
     elif d.get("no_cta"):
         slides = (lambda *a: slide_question(*a, total=3),
                   lambda *a: slide_answer(*a, page="2 / 3"),
@@ -312,7 +318,8 @@ def telegram_caption(q, d, cfg, number):
 def instagram_caption(q, d, cfg, number):
     if d.get("short_caption"):   # the slides carry the question; the caption is only the nudge + hashtags
         return ("Save it for revision and send it to a co-resident.\n\n"
-                f"Want instant answers? 2 more MCQs daily, free on Telegram: {d['link']} (link in bio)\n\n"
+                + ("" if d.get("style") == "reveal" else "Want instant answers? ")
+                + f"2 more MCQs daily, free on Telegram: {d['link']} (link in bio)\n\n"
                 f"{d['hashtags']}")[:2200]
     where = q.get("chapter") or q["topic"]
     if d.get("style") == "teaser":
