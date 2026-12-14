@@ -134,7 +134,9 @@
    "SB043-06",
    "SB043-08",
    "SB043-09",
-   "SB043-10"
+   "SB043-10",
+   "SB044-02",
+   "SB044-03"
   ],
   "medicine": [
    "M001",
@@ -223,7 +225,8 @@
    "SB040-07",
    "SB041-01",
    "SB041-04",
-   "SB041-07"
+   "SB041-07",
+   "SB042-01"
   ]
  },
  "low_alert_on": "2026-11-19",
@@ -312,7 +315,8 @@
   "SB040-07",
   "SB041-01",
   "SB041-04",
-  "SB041-07"
+  "SB041-07",
+  "SB042-01"
  ],
  "ig_links": {
   "10": "https://www.instagram.com/p/DgDmeLXEkRR/",
@@ -382,7 +386,8 @@
   "74": "https://www.instagram.com/reel/Dg485AeBCfP/",
   "75": "https://www.instagram.com/p/Dg4_eHKlOH8/",
   "76": "https://www.instagram.com/reel/Dg7hXRxt67g/",
-  "77": "https://www.instagram.com/reel/Dg7hwuEhf5r/"
+  "77": "https://www.instagram.com/reel/Dg7hwuEhf5r/",
+  "78": "https://www.instagram.com/p/Dg7kTzIjwyP/"
  },
  "ig_to_answer": [],
  "reels": [
@@ -701,6 +706,7 @@
   "74": "18053202836821498",
   "75": "18139912690709327",
   "76": "18083933399396084",
-  "77": "18005946215811104"
+  "77": "18005946215811104",
+  "78": "18616656211067698"
  }
 }
