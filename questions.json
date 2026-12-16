@@ -19142,5 +19142,525 @@
     "trap": "C",
     "takehome": "After endoscopic control of a high-risk ulcer:\nhigh-dose PPI for 72 hours.",
     "hardened": true
+  },
+  {
+    "id": "SB099-01",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 99 · Morbid Obesity",
+    "topic": "Morbid Obesity",
+    "stem": "An Indian man with a BMI of 29 has type 2 diabetes uncontrolled despite optimal medical therapy. Is metabolic surgery an option under the 2022 ASMBS/IFSO guidance?",
+    "options": [
+      "Yes; the BMI threshold is lower in Asian patients",
+      "No; BMI must be at least 40",
+      "No; BMI must be at least 35",
+      "Only after 10 years of insulin"
+    ],
+    "answer": "A",
+    "reason": "For Asian patients, surgery is considered from a BMI of 27.5, especially with uncontrolled type 2 diabetes.",
+    "explanation": "The 2022 guidance recommends surgery for BMI 35 or more regardless of comorbidity, and considers it from BMI 30 with metabolic disease. Asian populations develop metabolic disease at lower BMI, so thresholds are lowered to 27.5. Earlier surgery gives higher diabetes remission rates.",
+    "pearl": "Shorter diabetes duration and no insulin predict better remission after surgery.",
+    "hook": "BMI 29, uncontrolled diabetes. Too thin for surgery?",
+    "clues": [
+      "type 2 diabetes"
+    ],
+    "key_clue": "BMI of 29",
+    "trap": "C",
+    "takehome": "Asian patients: consider metabolic surgery\nfrom BMI 27.5 with uncontrolled diabetes.",
+    "hardened": true
+  },
+  {
+    "id": "SB099-02",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 99 · Morbid Obesity",
+    "topic": "Morbid Obesity",
+    "stem": "Two days after sleeve gastrectomy, a patient has a heart rate of 125 and left shoulder pain. Where is a leak most likely?",
+    "options": [
+      "Near the pylorus",
+      "Near the angle of His at the top of the staple line",
+      "At the mid-body",
+      "At the gastrojejunostomy"
+    ],
+    "answer": "B",
+    "reason": "The proximal staple line near the angle of His has high pressure and a poorer blood supply.",
+    "explanation": "Most sleeve leaks occur at the top of the staple line. A narrow incisura raises intragastric pressure and drives leaks. Treatment includes drainage, nutrition and endoscopic stents, clips or internal drainage.",
+    "pearl": "A sleeve has no gastrojejunostomy; that is a bypass anastomosis.",
+    "hook": "Sleeve leak. Where does it usually happen?",
+    "clues": [
+      "after sleeve gastrectomy"
+    ],
+    "key_clue": "heart rate of 125",
+    "trap": "A",
+    "takehome": "Sleeve leak: usually at the angle of His.\nPersistent tachycardia is the first sign.",
+    "hardened": true
+  },
+  {
+    "id": "SB099-03",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 99 · Morbid Obesity",
+    "topic": "Morbid Obesity",
+    "stem": "On the first night after gastric bypass, a patient has a persistent heart rate of 120 with normal BP and a soft abdomen. What next?",
+    "options": [
+      "Reassure; this is pain",
+      "Give a beta-blocker",
+      "Investigate urgently for a leak, with CT or return to theatre",
+      "Check thyroid function"
+    ],
+    "answer": "C",
+    "reason": "Sustained tachycardia over 120 may be the only early sign of a leak in obese patients.",
+    "explanation": "Abdominal signs are unreliable in severe obesity. A sustained heart rate above about 120 should prompt CT with oral contrast or diagnostic laparoscopy. Early return to theatre saves lives; a negative look is acceptable.",
+    "pearl": "Pulmonary embolism is the other key cause of tachycardia after bariatric surgery.",
+    "hook": "Heart rate 120 after bypass. Benign?",
+    "clues": [
+      "after gastric bypass"
+    ],
+    "key_clue": "persistent heart rate of 120",
+    "trap": "A",
+    "takehome": "After bariatric surgery, sustained HR over 120\n= leak until proven otherwise.",
+    "hardened": true
+  },
+  {
+    "id": "SB099-04",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 99 · Morbid Obesity",
+    "topic": "Morbid Obesity",
+    "stem": "Two years after Roux-en-Y gastric bypass and 40 kg of weight loss, a woman has colicky pain. CT shows a mesenteric swirl. What is needed?",
+    "options": [
+      "Analgesia and review in clinic",
+      "Barium follow-through",
+      "Endoscopy",
+      "Urgent laparoscopy to reduce an internal hernia and close the defects"
+    ],
+    "answer": "D",
+    "reason": "A swirl sign after bypass suggests an internal hernia, which can strangulate quickly.",
+    "explanation": "Weight loss widens mesenteric defects, such as Petersen space and the jejunojejunostomy defect. CT may be normal between episodes. Low threshold for laparoscopy and closing all defects prevents bowel loss.",
+    "pearl": "Pregnancy after bypass raises the risk of internal hernia.",
+    "hook": "Post-bypass, weight loss, colicky pain. What's twisting?",
+    "clues": [
+      "Roux-en-Y gastric bypass"
+    ],
+    "key_clue": "mesenteric swirl",
+    "trap": "A",
+    "takehome": "Pain after gastric bypass + mesenteric swirl:\ninternal hernia. Operate early.",
+    "hardened": true
+  },
+  {
+    "id": "SB099-05",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 99 · Morbid Obesity",
+    "topic": "Morbid Obesity",
+    "stem": "A smoker who had a gastric bypass a year ago has epigastric pain on eating. Endoscopy shows an ulcer at the gastrojejunostomy. What is the main treatment?",
+    "options": [
+      "PPI and stopping smoking and NSAIDs",
+      "Revision surgery at once",
+      "Antibiotics alone",
+      "Sucralfate alone and continue smoking"
+    ],
+    "answer": "A",
+    "reason": "Marginal ulcers are driven by smoking, NSAIDs and acid; most heal with PPI and risk-factor removal.",
+    "explanation": "Marginal ulcers occur on the jejunal side of the anastomosis. Open-capsule or dissolvable PPIs work better in the small pouch. Surgery is reserved for perforation, non-healing ulcers or gastrogastric fistula.",
+    "pearl": "A gastrogastric fistula exposes the anastomosis to acid from the remnant stomach.",
+    "hook": "Ulcer after gastric bypass. Why, and fix?",
+    "clues": [
+      "a smoker"
+    ],
+    "key_clue": "ulcer at the gastrojejunostomy",
+    "trap": "B",
+    "takehome": "Marginal ulcer after bypass: PPI,\nstop smoking and NSAIDs.",
+    "hardened": true
+  },
+  {
+    "id": "SB099-06",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 99 · Morbid Obesity",
+    "topic": "Morbid Obesity",
+    "stem": "Six weeks after sleeve gastrectomy, a patient with persistent vomiting becomes confused with nystagmus and ataxia. What should be given first?",
+    "options": [
+      "IV dextrose",
+      "IV thiamine",
+      "Oral multivitamin",
+      "IV vitamin B12"
+    ],
+    "answer": "B",
+    "reason": "This is Wernicke encephalopathy from thiamine deficiency, made worse by glucose given first.",
+    "explanation": "Thiamine stores are small and run out within weeks of vomiting. High-dose IV thiamine is given before glucose-containing fluids. Persistent vomiting after bariatric surgery may also point to a stricture or twist.",
+    "pearl": "Untreated Wernicke can progress to permanent Korsakoff syndrome.",
+    "hook": "Vomiting after a sleeve, now confused. Give what?",
+    "clues": [
+      "persistent vomiting"
+    ],
+    "key_clue": "nystagmus and ataxia",
+    "trap": "A",
+    "takehome": "Vomiting after bariatric surgery + confusion:\nIV thiamine before glucose.",
+    "hardened": true
+  },
+  {
+    "id": "SB099-07",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 99 · Morbid Obesity",
+    "topic": "Morbid Obesity",
+    "stem": "A patient with a BMI of 42 has severe reflux with grade C oesophagitis. Which bariatric operation is preferred?",
+    "options": [
+      "Sleeve gastrectomy",
+      "Adjustable gastric band",
+      "Roux-en-Y gastric bypass",
+      "Intragastric balloon"
+    ],
+    "answer": "C",
+    "reason": "Bypass treats reflux, while a sleeve often worsens it.",
+    "explanation": "The sleeve is a high-pressure tube and can cause or worsen reflux and Barrett oesophagus. Roux-en-Y bypass diverts acid and bile and is the antireflux operation of choice in severe obesity. Sleeve patients with refractory reflux are often converted to bypass.",
+    "pearl": "Fundoplication works poorly in severe obesity.",
+    "hook": "Obese with severe reflux. Sleeve or bypass?",
+    "clues": [
+      "BMI of 42"
+    ],
+    "key_clue": "grade C oesophagitis",
+    "trap": "A",
+    "takehome": "Severe obesity + severe reflux:\nRoux-en-Y gastric bypass, not a sleeve.",
+    "hardened": true
+  },
+  {
+    "id": "SB099-08",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 99 · Morbid Obesity",
+    "topic": "Morbid Obesity",
+    "stem": "Months after gastric bypass, a woman has sweating, shaking and confusion 2 hours after meals, with glucose of 45 mg/dL. What is the first treatment?",
+    "options": [
+      "Distal pancreatectomy",
+      "High-sugar snacks with every meal",
+      "Reversal of the bypass at once",
+      "Low-carbohydrate meals, small and frequent"
+    ],
+    "answer": "D",
+    "reason": "Post-bariatric hypoglycaemia is driven by rapid glucose absorption and an exaggerated insulin response.",
+    "explanation": "Late dumping and post-bariatric hypoglycaemia improve with small meals low in simple carbohydrate, with protein and fibre. Acarbose, octreotide or diazoxide help resistant cases. Pancreatectomy is no longer recommended.",
+    "pearl": "Early dumping occurs within 30 minutes and is from fluid shifts, not low glucose.",
+    "hook": "Hypoglycaemic 2 hours after eating, post-bypass.",
+    "clues": [
+      "after gastric bypass"
+    ],
+    "key_clue": "2 hours after meals",
+    "trap": "B",
+    "takehome": "Post-bypass hypoglycaemia: low-carb, small\nmeals first; acarbose if needed.",
+    "hardened": true
+  },
+  {
+    "id": "SB099-09",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 99 · Morbid Obesity",
+    "topic": "Morbid Obesity",
+    "stem": "After bariatric surgery, rapid weight loss is expected. What reduces the risk of gallstone formation in patients with a gallbladder?",
+    "options": [
+      "Ursodeoxycholic acid for about 6 months",
+      "Routine cholecystectomy in every patient",
+      "A high-fat diet",
+      "No measure helps"
+    ],
+    "answer": "A",
+    "reason": "Ursodeoxycholic acid lowers bile cholesterol saturation during rapid weight loss.",
+    "explanation": "Gallstones form in a large share of patients after bariatric surgery. Ursodeoxycholic acid for about 6 months reduces new stones and cholecystectomy. Prophylactic cholecystectomy is not routinely done in asymptomatic patients.",
+    "pearl": "After bypass, ERCP to the bile duct needs laparoscopic-assisted access through the remnant stomach.",
+    "hook": "Losing weight fast after surgery. Protect the gallbladder?",
+    "clues": [
+      "rapid weight loss"
+    ],
+    "key_clue": "gallstone formation",
+    "trap": "B",
+    "takehome": "After bariatric surgery: ursodeoxycholic acid\nfor about 6 months to prevent gallstones.",
+    "hardened": true
+  },
+  {
+    "id": "SB099-10",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 99 · Morbid Obesity",
+    "topic": "Morbid Obesity",
+    "stem": "In the STAMPEDE trial of obese patients with type 2 diabetes, how did bariatric surgery compare with intensive medical therapy at 5 years?",
+    "options": [
+      "No difference in HbA1c",
+      "More patients reached HbA1c of 6% or less with surgery",
+      "Surgery worsened diabetes",
+      "Medical therapy gave more remission"
+    ],
+    "answer": "B",
+    "reason": "Gastric bypass and sleeve gastrectomy achieved better glycaemic control than medicines alone.",
+    "explanation": "STAMPEDE showed more patients reaching HbA1c of 6% or less, with fewer diabetes drugs and better quality of life, after surgery. Bypass had a slight edge over sleeve on some measures. Long-term follow-up confirmed durable benefits.",
+    "pearl": "The SOS study showed lower long-term mortality after bariatric surgery.",
+    "hook": "Diabetes: surgery vs best medicines. Who wins?",
+    "clues": [
+      "type 2 diabetes"
+    ],
+    "key_clue": "STAMPEDE trial",
+    "trap": "A",
+    "takehome": "STAMPEDE: bariatric surgery beat intensive\nmedical therapy for diabetes control.",
+    "hardened": true
+  },
+  {
+    "id": "SB101-01",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 101 · Contemporary Management of Carotid Disease",
+    "topic": "Contemporary Management of Carotid Disease",
+    "stem": "A 68-year-old has a right TIA from 80% right internal carotid stenosis. He is fit. When should carotid endarterectomy ideally be done?",
+    "options": [
+      "Only if a second TIA occurs",
+      "After 3 months, once stable",
+      "Within 2 weeks of the event",
+      "After 6 months of medical therapy"
+    ],
+    "answer": "C",
+    "reason": "Stroke risk is highest in the first days after a TIA, so early surgery prevents the most strokes.",
+    "explanation": "NASCET and ECST showed clear benefit of endarterectomy for symptomatic 70–99% stenosis. Benefit falls steeply with delay beyond 2 weeks. Best medical therapy with antiplatelets and statins starts at once.",
+    "pearl": "Benefit is greatest in men, older patients and those operated within 2 weeks.",
+    "hook": "TIA with 80% carotid stenosis. How soon?",
+    "clues": [
+      "right TIA"
+    ],
+    "key_clue": "80% right internal carotid stenosis",
+    "trap": "B",
+    "takehome": "Symptomatic 70–99% carotid stenosis:\nendarterectomy within 2 weeks.",
+    "hardened": true
+  },
+  {
+    "id": "SB101-02",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 101 · Contemporary Management of Carotid Disease",
+    "topic": "Contemporary Management of Carotid Disease",
+    "stem": "A patient with a recent TIA has a total occlusion of the symptomatic internal carotid artery on CT angiography. What is advised?",
+    "options": [
+      "Urgent endarterectomy",
+      "Carotid stenting",
+      "Extracranial–intracranial bypass for all",
+      "Best medical therapy without carotid intervention"
+    ],
+    "answer": "D",
+    "reason": "A chronically occluded internal carotid cannot be opened safely and no longer embolises from the plaque.",
+    "explanation": "Endarterectomy is not done for total occlusion. Near-occlusion with a string sign also showed little benefit. EC–IC bypass did not improve outcomes in trials (COSS).",
+    "pearl": "Duplex can mistake near-occlusion for total occlusion, so CTA or MRA confirms it.",
+    "hook": "TIA, carotid fully blocked. Operate?",
+    "clues": [
+      "recent TIA"
+    ],
+    "key_clue": "total occlusion",
+    "trap": "A",
+    "takehome": "Totally occluded internal carotid:\nno endarterectomy; best medical therapy.",
+    "hardened": true
+  },
+  {
+    "id": "SB101-03",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 101 · Contemporary Management of Carotid Disease",
+    "topic": "Contemporary Management of Carotid Disease",
+    "stem": "A 76-year-old has symptomatic 80% carotid stenosis. Compared with endarterectomy, what does carotid stenting carry in this age group?",
+    "options": [
+      "Higher periprocedural stroke risk",
+      "Lower stroke risk",
+      "Lower cranial nerve injury and same stroke risk",
+      "No difference at all"
+    ],
+    "answer": "A",
+    "reason": "In CREST and other trials, stenting had more strokes in older patients.",
+    "explanation": "Older patients have more tortuous, calcified aortic arches and more embolism during catheter work. Endarterectomy has more heart attacks and cranial nerve injuries but fewer strokes. Stenting suits hostile necks, such as after radiation or previous surgery.",
+    "pearl": "Transcarotid artery revascularisation (TCAR) uses flow reversal to reduce emboli.",
+    "hook": "Over 75, carotid stenosis. Stent or open?",
+    "clues": [
+      "76-year-old"
+    ],
+    "key_clue": "Compared with endarterectomy",
+    "trap": "C",
+    "takehome": "Older patients: carotid stenting carries\nmore stroke than endarterectomy.",
+    "hardened": true
+  },
+  {
+    "id": "SB101-04",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 101 · Contemporary Management of Carotid Disease",
+    "topic": "Contemporary Management of Carotid Disease",
+    "stem": "After right carotid endarterectomy, the patient's tongue deviates to the right when protruded. Which nerve was injured?",
+    "options": [
+      "Left hypoglossal nerve",
+      "Right hypoglossal nerve",
+      "Right glossopharyngeal nerve",
+      "Marginal mandibular nerve"
+    ],
+    "answer": "B",
+    "reason": "A weak genioglossus on one side lets the normal side push the tongue towards the injured side.",
+    "explanation": "The hypoglossal nerve crosses the internal and external carotid arteries high in the incision. Other nerves at risk are the vagus and recurrent laryngeal (hoarseness), marginal mandibular (lip drooping) and great auricular (earlobe numbness). Most injuries are traction and recover.",
+    "pearl": "Bilateral hypoglossal injury can obstruct the airway, so staged bilateral surgery is checked first.",
+    "hook": "Tongue points right after right carotid surgery.",
+    "clues": [
+      "right carotid endarterectomy"
+    ],
+    "key_clue": "tongue deviates to the right",
+    "trap": "A",
+    "takehome": "Tongue deviates towards the injured\nhypoglossal nerve.",
+    "hardened": true
+  },
+  {
+    "id": "SB101-05",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 101 · Contemporary Management of Carotid Disease",
+    "topic": "Contemporary Management of Carotid Disease",
+    "stem": "Five days after endarterectomy for 95% stenosis, a patient with poorly controlled BP develops a severe ipsilateral headache and a seizure. What is the likely cause?",
+    "options": [
+      "Carotid thrombosis",
+      "Migraine",
+      "Cerebral hyperperfusion syndrome",
+      "Hypoglycaemia"
+    ],
+    "answer": "C",
+    "reason": "A previously underperfused brain loses autoregulation and is flooded after the stenosis is opened.",
+    "explanation": "Hyperperfusion syndrome causes headache, seizures and sometimes intracerebral haemorrhage, usually within a week. Tight stenosis, poor collaterals and hypertension raise the risk. Strict BP control is the key treatment and prevention.",
+    "pearl": "Transcranial Doppler can show a large rise in middle cerebral artery flow.",
+    "hook": "Headache and seizure days after carotid surgery.",
+    "clues": [
+      "95% stenosis"
+    ],
+    "key_clue": "severe ipsilateral headache and a seizure",
+    "trap": "A",
+    "takehome": "Headache + seizure after carotid surgery:\nhyperperfusion. Control BP tightly.",
+    "hardened": true
+  },
+  {
+    "id": "SB101-06",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 101 · Contemporary Management of Carotid Disease",
+    "topic": "Contemporary Management of Carotid Disease",
+    "stem": "A patient wakes from carotid endarterectomy with a new contralateral hemiparesis. What is the first step?",
+    "options": [
+      "Observe for 24 hours",
+      "Thrombolysis",
+      "MRI brain next morning",
+      "Immediate duplex or re-exploration of the endarterectomy"
+    ],
+    "answer": "D",
+    "reason": "An immediate deficit usually means thrombosis or a technical problem at the endarterectomy site.",
+    "explanation": "Prompt re-exploration to remove thrombus and fix intimal flaps or other defects can reverse the deficit. Duplex can be used if it does not delay surgery. Systemic thrombolysis is contraindicated right after surgery.",
+    "pearl": "Completion imaging at the end of surgery reduces technical failures.",
+    "hook": "Wakes with a hemiparesis after carotid surgery.",
+    "clues": [
+      "carotid endarterectomy"
+    ],
+    "key_clue": "new contralateral hemiparesis",
+    "trap": "A",
+    "takehome": "New deficit straight after endarterectomy:\nre-explore immediately.",
+    "hardened": true
+  },
+  {
+    "id": "SB101-07",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 101 · Contemporary Management of Carotid Disease",
+    "topic": "Contemporary Management of Carotid Disease",
+    "stem": "Compared with primary closure of the arteriotomy, what does patch angioplasty at carotid endarterectomy achieve?",
+    "options": [
+      "Lower perioperative stroke and restenosis",
+      "More restenosis",
+      "Higher risk of occlusion",
+      "No difference"
+    ],
+    "answer": "A",
+    "reason": "A patch widens the artery and reduces early thrombosis and later restenosis.",
+    "explanation": "Meta-analyses show patching lowers perioperative stroke, occlusion and restenosis compared with primary closure, especially in women and small arteries. Eversion endarterectomy is an alternative that needs no patch.",
+    "pearl": "Prosthetic and vein patches give similar results.",
+    "hook": "Carotid closure: patch or no patch?",
+    "clues": [
+      "primary closure of the arteriotomy"
+    ],
+    "key_clue": "patch angioplasty",
+    "trap": "D",
+    "takehome": "Carotid endarterectomy: patch closure lowers\nstroke and restenosis.",
+    "hardened": true
+  },
+  {
+    "id": "SB101-08",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 101 · Contemporary Management of Carotid Disease",
+    "topic": "Contemporary Management of Carotid Disease",
+    "stem": "A painless pulsatile mass at the angle of the jaw moves side to side but not up and down. CTA shows it splaying the internal and external carotid arteries. What is it?",
+    "options": [
+      "Branchial cyst",
+      "Carotid body tumour",
+      "Carotid artery aneurysm",
+      "Metastatic lymph node"
+    ],
+    "answer": "B",
+    "reason": "A paraganglioma at the bifurcation splays the internal and external carotids (lyre sign).",
+    "explanation": "Carotid body tumours are usually benign but can grow and encase the vessels. Biopsy is avoided. Surgical excision, sometimes after embolisation, is the treatment; the Shamblin class predicts vascular reconstruction and nerve injury.",
+    "pearl": "Check for familial SDH mutations, which raise the risk of multiple paragangliomas.",
+    "hook": "Neck mass that splays the carotids. What is it?",
+    "clues": [
+      "angle of the jaw"
+    ],
+    "key_clue": "splaying the internal and external carotid",
+    "trap": "C",
+    "takehome": "Lyre sign at the carotid bifurcation:\ncarotid body tumour. Don't biopsy.",
+    "hardened": true
+  },
+  {
+    "id": "SB101-09",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 101 · Contemporary Management of Carotid Disease",
+    "topic": "Contemporary Management of Carotid Disease",
+    "stem": "A 65-year-old has asymptomatic 75% carotid stenosis and a life expectancy over 5 years. When can endarterectomy be considered?",
+    "options": [
+      "Always, regardless of centre",
+      "Only if stenosis is under 50%",
+      "When perioperative stroke and death risk is below 3%",
+      "Never for asymptomatic disease"
+    ],
+    "answer": "C",
+    "reason": "Benefit in asymptomatic patients is small, so it only holds if surgical risk is very low.",
+    "explanation": "ACST and ACAS showed modest stroke reduction with endarterectomy when complication rates were low. Best medical therapy has improved since, so many patients are managed medically. Features such as silent infarcts or rapid progression raise the case for surgery.",
+    "pearl": "For symptomatic disease the acceptable risk threshold is below 6%.",
+    "hook": "Asymptomatic 75% carotid stenosis. Operate?",
+    "clues": [
+      "life expectancy over 5 years"
+    ],
+    "key_clue": "asymptomatic 75% carotid stenosis",
+    "trap": "A",
+    "takehome": "Asymptomatic carotid stenosis: surgery only\nif risk is under 3% and life expectancy over 5 years.",
+    "hardened": true
+  },
+  {
+    "id": "SB101-10",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 101 · Contemporary Management of Carotid Disease",
+    "topic": "Contemporary Management of Carotid Disease",
+    "stem": "Two hours after carotid endarterectomy, the neck swells rapidly and the patient has stridor. What is the first action?",
+    "options": [
+      "Arrange CT of the neck",
+      "Nebulised adrenaline and observe",
+      "Give IV furosemide",
+      "Open the wound at the bedside to release the haematoma"
+    ],
+    "answer": "D",
+    "reason": "An expanding haematoma compresses the airway; releasing it is life-saving.",
+    "explanation": "Neck haematoma after endarterectomy can quickly block the airway, as oedema makes intubation hard. Opening the wound relieves pressure, followed by return to theatre to control bleeding. Antiplatelet drugs and high BP raise the risk.",
+    "pearl": "Reversing heparin with protamine at the end lowers haematoma risk.",
+    "hook": "Neck swells after carotid surgery, now stridor.",
+    "clues": [
+      "carotid endarterectomy"
+    ],
+    "key_clue": "stridor",
+    "trap": "A",
+    "takehome": "Expanding neck haematoma with stridor:\nopen the wound now, then theatre.",
+    "hardened": true
   }
 ]
