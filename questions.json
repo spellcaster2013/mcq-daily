@@ -19662,5 +19662,525 @@
     "trap": "A",
     "takehome": "Expanding neck haematoma with stridor:\nopen the wound now, then theatre.",
     "hardened": true
+  },
+  {
+    "id": "SB102-01",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 102 · Aortic Disease",
+    "topic": "Aortic Disease",
+    "stem": "A fit 70-year-old woman has an asymptomatic 5.2-cm infrarenal AAA. What is advised?",
+    "options": [
+      "Elective repair",
+      "Surveillance until 5.5 cm",
+      "Repair only if it becomes painful",
+      "Repeat scan in 3 years"
+    ],
+    "answer": "A",
+    "reason": "Women's aneurysms rupture at smaller sizes, so repair is advised from about 5.0 cm.",
+    "explanation": "Men are offered repair at 5.5 cm, women at 5.0 cm (or lower in some guidance). Growth of more than 1 cm a year or symptoms are indications at any size. EVAR or open repair is chosen by anatomy, age and fitness.",
+    "pearl": "Women have higher rupture risk and higher repair mortality than men.",
+    "hook": "5.2-cm AAA in a woman. Watch or fix?",
+    "clues": [
+      "fit 70-year-old woman"
+    ],
+    "key_clue": "5.2-cm infrarenal AAA",
+    "trap": "B",
+    "takehome": "AAA repair threshold: 5.5 cm in men,\n5.0 cm in women; or growth over 1 cm a year.",
+    "hardened": true
+  },
+  {
+    "id": "SB102-02",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 102 · Aortic Disease",
+    "topic": "Aortic Disease",
+    "stem": "A 4.2-cm AAA measured 5.3 cm one year later in a 66-year-old man. What should be done?",
+    "options": [
+      "Continue 6-monthly surveillance",
+      "Offer repair because of rapid growth",
+      "Repair only at 5.5 cm",
+      "Start doxycycline to slow growth"
+    ],
+    "answer": "B",
+    "reason": "Growth of more than 1 cm in a year signals high rupture risk.",
+    "explanation": "Rapid expansion is an indication for repair regardless of size. Measurement errors should be excluded by repeating with the same method. No drug has been shown to slow aneurysm growth reliably.",
+    "pearl": "Stopping smoking is the most effective way to slow aneurysm growth.",
+    "hook": "AAA grew 1.1 cm in a year. Wait for 5.5?",
+    "clues": [
+      "66-year-old man"
+    ],
+    "key_clue": "5.3 cm one year later",
+    "trap": "C",
+    "takehome": "AAA growing over 1 cm a year:\nrepair, whatever the size.",
+    "hardened": true
+  },
+  {
+    "id": "SB102-03",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 102 · Aortic Disease",
+    "topic": "Aortic Disease",
+    "stem": "A patient with a ruptured AAA is conscious with a systolic BP of 80 mmHg and anatomy suitable for EVAR. What resuscitation and repair strategy is preferred?",
+    "options": [
+      "Aggressive fluids to normal BP, then open repair",
+      "Fluids to a BP of 140, then EVAR",
+      "Permissive hypotension and EVAR",
+      "Delay repair until BP is normal"
+    ],
+    "answer": "C",
+    "reason": "Limiting fluids keeps clot intact, and EVAR avoids the stress of open repair where anatomy allows.",
+    "explanation": "A systolic of about 70–90 mmHg in a conscious patient is accepted until the aorta is controlled. The IMPROVE trial showed an endovascular strategy was at least as good as open repair, with faster discharge and better quality of life. Local anaesthesia is preferred for EVAR when possible.",
+    "pearl": "An aortic occlusion balloon can control the aorta while the graft is placed.",
+    "hook": "Ruptured AAA, BP 80, conscious. Push fluids?",
+    "clues": [
+      "ruptured AAA"
+    ],
+    "key_clue": "systolic BP of 80 mmHg",
+    "trap": "A",
+    "takehome": "Ruptured AAA: permissive hypotension\nand EVAR if anatomy allows.",
+    "hardened": true
+  },
+  {
+    "id": "SB102-04",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 102 · Aortic Disease",
+    "topic": "Aortic Disease",
+    "stem": "A year after EVAR, CT shows contrast in the sac from the inferior mesenteric artery. The sac has not grown. What is the management?",
+    "options": [
+      "Urgent conversion to open repair",
+      "Lifelong anticoagulation",
+      "Immediate coil embolisation",
+      "Observation with surveillance imaging"
+    ],
+    "answer": "D",
+    "reason": "A type II endoleak without sac growth is usually benign and often seals itself.",
+    "explanation": "Type II endoleaks come from lumbar or inferior mesenteric back-bleeding and are the commonest type. Treatment is advised if the sac grows by more than 5 mm. Type I and III endoleaks transmit systemic pressure and need prompt treatment.",
+    "pearl": "Type IV is porosity of the graft fabric and is now rare.",
+    "hook": "Endoleak from the IMA after EVAR. Panic?",
+    "clues": [
+      "after EVAR"
+    ],
+    "key_clue": "from the inferior mesenteric artery",
+    "trap": "C",
+    "takehome": "Type II endoleak, stable sac: watch.\nTreat if the sac grows more than 5 mm.",
+    "hardened": true
+  },
+  {
+    "id": "SB102-05",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 102 · Aortic Disease",
+    "topic": "Aortic Disease",
+    "stem": "One month after EVAR, CT shows contrast leaking into the sac at the proximal landing zone. What is the management?",
+    "options": [
+      "Prompt treatment, such as a proximal cuff or balloon-expandable stent",
+      "Observe for a year",
+      "Coil the lumbar arteries",
+      "No action unless the sac grows"
+    ],
+    "answer": "A",
+    "reason": "A type Ia endoleak pressurises the sac and carries a high rupture risk.",
+    "explanation": "Type I endoleaks occur at the proximal (Ia) or distal (Ib) seal zones. They need treatment with balloon moulding, extension cuffs, large stents or endoanchors, or open conversion. Short or angulated necks raise the risk.",
+    "pearl": "Type III endoleaks come from graft separation or fabric tears and also need prompt treatment.",
+    "hook": "Leak at the top of an EVAR graft. Wait?",
+    "clues": [
+      "after EVAR"
+    ],
+    "key_clue": "at the proximal landing zone",
+    "trap": "D",
+    "takehome": "Type I (seal zone) endoleak: treat promptly.\nIt behaves like an untreated aneurysm.",
+    "hardened": true
+  },
+  {
+    "id": "SB102-06",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 102 · Aortic Disease",
+    "topic": "Aortic Disease",
+    "stem": "On day 2 after open repair of a ruptured AAA, a patient passes bloody diarrhoea and lactate rises. What is the next investigation?",
+    "options": [
+      "Barium enema",
+      "Flexible sigmoidoscopy",
+      "Colonoscopy with full bowel prep",
+      "Capsule endoscopy"
+    ],
+    "answer": "B",
+    "reason": "Colonic ischaemia after aortic repair usually affects the sigmoid, seen at bedside sigmoidoscopy.",
+    "explanation": "Ligation of the inferior mesenteric artery and loss of internal iliac flow cause left colonic ischaemia, commonest after ruptured aneurysm repair. Mucosal ischaemia is treated supportively. Full-thickness necrosis needs resection with an end colostomy.",
+    "pearl": "Reimplanting a large IMA or keeping internal iliac flow lowers the risk.",
+    "hook": "Bloody diarrhoea after aortic surgery. Why?",
+    "clues": [
+      "open repair of a ruptured AAA"
+    ],
+    "key_clue": "bloody diarrhoea",
+    "trap": "C",
+    "takehome": "Bloody stool after AAA repair: colonic ischaemia.\nFlexible sigmoidoscopy at the bedside.",
+    "hardened": true
+  },
+  {
+    "id": "SB102-07",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 102 · Aortic Disease",
+    "topic": "Aortic Disease",
+    "stem": "A patient with an uncomplicated type B aortic dissection has a BP of 170/100 and heart rate 95. What is the first drug?",
+    "options": [
+      "IV hydralazine",
+      "IV nitroprusside alone",
+      "IV beta-blocker such as esmolol",
+      "No drug; observe"
+    ],
+    "answer": "C",
+    "reason": "Beta-blockers lower heart rate and the force of ejection (dP/dt) before any vasodilator.",
+    "explanation": "Targets are a heart rate under 60 and systolic BP around 100–120 mmHg. Vasodilators given alone cause reflex tachycardia that can extend the tear. Complicated type B dissection, with rupture or malperfusion, needs TEVAR.",
+    "pearl": "Labetalol is a common alternative, with both alpha and beta effects.",
+    "hook": "Type B dissection, BP 170. Which drug first?",
+    "clues": [
+      "uncomplicated type B aortic dissection"
+    ],
+    "key_clue": "BP of 170/100",
+    "trap": "B",
+    "takehome": "Aortic dissection: beta-blocker first,\nthen vasodilator. HR under 60.",
+    "hardened": true
+  },
+  {
+    "id": "SB102-08",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 102 · Aortic Disease",
+    "topic": "Aortic Disease",
+    "stem": "A patient with acute type B dissection develops leg ischaemia and rising lactate from visceral malperfusion. What is the treatment?",
+    "options": [
+      "Medical therapy only",
+      "Lumbar drain only",
+      "Open ascending aorta replacement",
+      "TEVAR to cover the entry tear"
+    ],
+    "answer": "D",
+    "reason": "Complicated type B dissection needs repair, and TEVAR covering the entry tear re-expands the true lumen.",
+    "explanation": "Malperfusion, rupture, rapid expansion or uncontrollable pain and hypertension make a type B dissection complicated. TEVAR has replaced open surgery as first-line. Branch vessel stenting may be added for persistent malperfusion.",
+    "pearl": "Type A dissections involve the ascending aorta and need emergency open repair.",
+    "hook": "Type B dissection with gut and leg ischaemia.",
+    "clues": [
+      "acute type B dissection"
+    ],
+    "key_clue": "visceral malperfusion",
+    "trap": "A",
+    "takehome": "Complicated type B dissection (rupture,\nmalperfusion): TEVAR.",
+    "hardened": true
+  },
+  {
+    "id": "SB102-09",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 102 · Aortic Disease",
+    "topic": "Aortic Disease",
+    "stem": "After extensive TEVAR, a patient develops leg weakness in recovery. What should be done at once?",
+    "options": [
+      "CSF drainage and raising the mean arterial pressure",
+      "MRI the next morning",
+      "High-dose steroids alone",
+      "Observation"
+    ],
+    "answer": "A",
+    "reason": "Spinal cord ischaemia improves when cord perfusion pressure is raised.",
+    "explanation": "Spinal cord perfusion pressure equals MAP minus CSF pressure. Draining CSF to about 10 mmHg and raising MAP to 80–90 mmHg or more can reverse deficits. Long coverage and previous AAA repair raise the risk.",
+    "pearl": "Left subclavian artery revascularisation before coverage lowers cord ischaemia risk.",
+    "hook": "Weak legs after TEVAR. Act how?",
+    "clues": [
+      "extensive TEVAR"
+    ],
+    "key_clue": "leg weakness",
+    "trap": "C",
+    "takehome": "Paraplegia after TEVAR: drain CSF\nand raise MAP immediately.",
+    "hardened": true
+  },
+  {
+    "id": "SB102-10",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 102 · Aortic Disease",
+    "topic": "Aortic Disease",
+    "stem": "Which group gains the clearest benefit from one-time ultrasound screening for AAA?",
+    "options": [
+      "Women aged 50–60",
+      "Men aged 65–75 who have ever smoked",
+      "All adults over 40",
+      "Men under 50 with hypertension"
+    ],
+    "answer": "B",
+    "reason": "Older male ever-smokers have the highest prevalence, and screening reduces aneurysm deaths.",
+    "explanation": "The MASS trial and others showed screening men about 65 years old reduces AAA-related mortality. USPSTF recommends a single scan for men 65–75 who have ever smoked. Evidence in women is weaker.",
+    "pearl": "A first-degree relative with AAA also raises risk.",
+    "hook": "Who should get an AAA ultrasound?",
+    "clues": [
+      "one-time ultrasound screening"
+    ],
+    "key_clue": "clearest benefit",
+    "trap": "C",
+    "takehome": "AAA screening: one ultrasound for men 65–75\nwho have ever smoked.",
+    "hardened": true
+  },
+  {
+    "id": "SB106-01",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 106 · Acute and Chronic Mesenteric Ischemia",
+    "topic": "Acute and Chronic Mesenteric Ischemia",
+    "stem": "A 70-year-old woman has postprandial abdominal pain, food fear and 10 kg weight loss. Duplex shows severe coeliac and SMA stenosis. What is first-line treatment?",
+    "options": [
+      "Total parenteral nutrition alone",
+      "Open bypass for all",
+      "Endovascular SMA stenting",
+      "Proton pump inhibitor"
+    ],
+    "answer": "C",
+    "reason": "Chronic mesenteric ischaemia is now usually treated first with endovascular stenting.",
+    "explanation": "Symptoms usually need disease in at least two of the three mesenteric vessels. Stenting has lower early morbidity; open bypass is more durable and is used for younger patients or failed stents. The SMA is the most important vessel to treat.",
+    "pearl": "Stent restenosis is common, so duplex surveillance follows.",
+    "hook": "Pain after eating, weight loss, tight SMA. Fix?",
+    "clues": [
+      "food fear"
+    ],
+    "key_clue": "severe coeliac and SMA stenosis",
+    "trap": "B",
+    "takehome": "Chronic mesenteric ischaemia:\nSMA stenting first, bypass if it fails.",
+    "hardened": true
+  },
+  {
+    "id": "SB106-02",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 106 · Acute and Chronic Mesenteric Ischemia",
+    "topic": "Acute and Chronic Mesenteric Ischemia",
+    "stem": "An ICU patient on high-dose noradrenaline after cardiac surgery develops abdominal pain and rising lactate. CT angiography shows patent but spastic mesenteric arteries. What treatment can be given?",
+    "options": [
+      "Surgical embolectomy",
+      "Thrombolysis",
+      "Increase the noradrenaline",
+      "Intra-arterial papaverine into the SMA"
+    ],
+    "answer": "D",
+    "reason": "Non-occlusive mesenteric ischaemia is caused by vasospasm, which intra-arterial vasodilators relieve.",
+    "explanation": "NOMI occurs with low cardiac output and vasopressors. Treatment improves cardiac output, reduces vasoconstrictors where possible, and infuses papaverine into the SMA. Laparotomy is needed for peritonitis to resect dead bowel.",
+    "pearl": "Digoxin is a known precipitant of mesenteric vasospasm.",
+    "hook": "Gut ischaemia, arteries open. What now?",
+    "clues": [
+      "high-dose noradrenaline"
+    ],
+    "key_clue": "patent but spastic mesenteric arteries",
+    "trap": "A",
+    "takehome": "Non-occlusive mesenteric ischaemia:\nintra-arterial papaverine, improve cardiac output.",
+    "hardened": true
+  },
+  {
+    "id": "SB106-03",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 106 · Acute and Chronic Mesenteric Ischemia",
+    "topic": "Acute and Chronic Mesenteric Ischemia",
+    "stem": "After SMA embolectomy and resection of dead bowel, some remaining small bowel looks of doubtful viability. What is the best plan?",
+    "options": [
+      "Close the abdomen and plan a second look at 24–48 hours",
+      "Resect all doubtful bowel now",
+      "Primary anastomosis and full closure",
+      "Stoma and no further review"
+    ],
+    "answer": "A",
+    "reason": "A planned second look avoids removing bowel that may recover and finds bowel that dies.",
+    "explanation": "Bowel of uncertain viability is left in place after revascularisation, often with temporary abdominal closure. At the second look, further dead bowel is removed and continuity restored if safe. This preserves length and reduces short bowel syndrome.",
+    "pearl": "Fluorescein or ICG fluorescence can help judge bowel viability.",
+    "hook": "Bowel of doubtful viability after embolectomy.",
+    "clues": [
+      "SMA embolectomy"
+    ],
+    "key_clue": "doubtful viability",
+    "trap": "B",
+    "takehome": "Doubtful bowel after revascularisation:\nplanned second look at 24–48 h.",
+    "hardened": true
+  },
+  {
+    "id": "SB106-04",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 106 · Acute and Chronic Mesenteric Ischemia",
+    "topic": "Acute and Chronic Mesenteric Ischemia",
+    "stem": "A thin young woman has postprandial pain and weight loss. Duplex shows coeliac artery flow that rises on expiration, with a hooked narrowing on CT. What is the treatment?",
+    "options": [
+      "Coeliac stenting",
+      "Laparoscopic release of the median arcuate ligament",
+      "Endoscopy",
+      "Long-term PPI"
+    ],
+    "answer": "B",
+    "reason": "Median arcuate ligament syndrome is external compression, so the ligament is divided.",
+    "explanation": "Compression worsens in expiration as the diaphragm rises. Stenting alone fails because the stent is crushed. Laparoscopic or robotic release, with reconstruction if the artery remains narrowed, relieves symptoms in many patients.",
+    "pearl": "Coeliac plexus fibres are also divided, which may explain some of the pain relief.",
+    "hook": "Coeliac narrowing that worsens on expiration.",
+    "clues": [
+      "thin young woman"
+    ],
+    "key_clue": "rises on expiration",
+    "trap": "A",
+    "takehome": "Median arcuate ligament syndrome:\nrelease the ligament; stents alone fail.",
+    "hardened": true
+  },
+  {
+    "id": "SB106-05",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 106 · Acute and Chronic Mesenteric Ischemia",
+    "topic": "Acute and Chronic Mesenteric Ischemia",
+    "stem": "A 35-year-old with mesenteric venous thrombosis has no obvious cause. Which test is important in the work-up?",
+    "options": [
+      "Stool culture",
+      "Serum amylase",
+      "JAK2 V617F mutation testing",
+      "Thyroid function"
+    ],
+    "answer": "C",
+    "reason": "Myeloproliferative neoplasms, often with JAK2 mutation, are a common hidden cause of splanchnic vein thrombosis.",
+    "explanation": "Unprovoked mesenteric, portal or hepatic vein thrombosis warrants a thrombophilia screen including JAK2, even with normal blood counts. Other causes include cirrhosis, malignancy, pancreatitis, oral contraceptives and inherited thrombophilias. Anticoagulation is the main treatment.",
+    "pearl": "Paroxysmal nocturnal haemoglobinuria is another cause of unusual site thrombosis.",
+    "hook": "Unprovoked mesenteric vein clot. What to test?",
+    "clues": [
+      "35-year-old"
+    ],
+    "key_clue": "mesenteric venous thrombosis",
+    "trap": "B",
+    "takehome": "Unprovoked splanchnic vein thrombosis:\ntest for JAK2 even if counts are normal.",
+    "hardened": true
+  },
+  {
+    "id": "SB106-06",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 106 · Acute and Chronic Mesenteric Ischemia",
+    "topic": "Acute and Chronic Mesenteric Ischemia",
+    "stem": "Which areas of the colon are most vulnerable to ischaemic colitis?",
+    "options": [
+      "Caecum and rectum",
+      "Ascending colon only",
+      "Transverse colon and hepatic flexure",
+      "Splenic flexure and rectosigmoid junction"
+    ],
+    "answer": "D",
+    "reason": "These are watershed zones between arterial territories (Griffiths and Sudeck points).",
+    "explanation": "The splenic flexure lies between the SMA and IMA territories, and the rectosigmoid between the IMA and internal iliac supply. Most ischaemic colitis is self-limiting and treated with supportive care. Surgery is needed for peritonitis or gangrene.",
+    "pearl": "The rectum is usually spared because of its dual blood supply.",
+    "hook": "Where does the colon run short of blood?",
+    "clues": [
+      "ischaemic colitis"
+    ],
+    "key_clue": "most vulnerable",
+    "trap": "A",
+    "takehome": "Ischaemic colitis: watershed areas at the\nsplenic flexure and rectosigmoid.",
+    "hardened": true
+  },
+  {
+    "id": "SB106-07",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 106 · Acute and Chronic Mesenteric Ischemia",
+    "topic": "Acute and Chronic Mesenteric Ischemia",
+    "stem": "An elderly patient has isolated right-sided ischaemic colitis. Why does this need extra attention?",
+    "options": [
+      "It may signal SMA disease and carries higher mortality",
+      "It is always benign",
+      "It never needs surgery",
+      "It is caused by IMA ligation"
+    ],
+    "answer": "A",
+    "reason": "Isolated right colon ischaemia is linked to SMA disease and worse outcomes.",
+    "explanation": "Right-sided ischaemic colitis more often needs surgery and has higher mortality than left-sided disease. CT angiography looks for SMA stenosis or occlusion, which may precede acute small bowel ischaemia. Treatment of the SMA may be needed.",
+    "pearl": "Left-sided ischaemic colitis usually resolves with supportive care.",
+    "hook": "Ischaemic colitis on the right side. So what?",
+    "clues": [
+      "elderly patient"
+    ],
+    "key_clue": "isolated right-sided ischaemic colitis",
+    "trap": "B",
+    "takehome": "Right-sided ischaemic colitis: check the SMA.\nWorse outcome than left-sided.",
+    "hardened": true
+  },
+  {
+    "id": "SB106-08",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 106 · Acute and Chronic Mesenteric Ischemia",
+    "topic": "Acute and Chronic Mesenteric Ischemia",
+    "stem": "At laparotomy for acute mesenteric ischaemia, the SMA origin is occluded and endovascular access from the groin failed. Which hybrid option exists?",
+    "options": [
+      "Close and treat with heparin alone",
+      "Retrograde open mesenteric stenting through the exposed SMA",
+      "Resect the entire small bowel",
+      "Coeliac artery ligation"
+    ],
+    "answer": "B",
+    "reason": "Through an SMA arteriotomy at laparotomy, the occlusion is crossed backwards and stented.",
+    "explanation": "Retrograde open mesenteric stenting (ROMS) avoids a long bypass in contaminated fields. It allows bowel inspection and resection at the same operation. Antegrade bypass from the aorta or iliac artery is the open alternative.",
+    "pearl": "Acute thrombosis usually occurs at the SMA origin on pre-existing atherosclerosis.",
+    "hook": "SMA blocked at the origin, groin route failed.",
+    "clues": [
+      "acute mesenteric ischaemia"
+    ],
+    "key_clue": "endovascular access from the groin failed",
+    "trap": "A",
+    "takehome": "Acute SMA thrombosis, groin route failed:\nretrograde open mesenteric stenting.",
+    "hardened": true
+  },
+  {
+    "id": "SB106-09",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 106 · Acute and Chronic Mesenteric Ischemia",
+    "topic": "Acute and Chronic Mesenteric Ischemia",
+    "stem": "Acute mesenteric ischaemia is suspected in a patient with atrial fibrillation. What is the best test?",
+    "options": [
+      "Plain abdominal X-ray",
+      "Serum lactate alone",
+      "CT angiography",
+      "Ultrasound of the abdomen"
+    ],
+    "answer": "C",
+    "reason": "CT angiography is fast and accurate, showing both the vessels and the bowel.",
+    "explanation": "CTA shows emboli, thrombosis, venous thrombosis and signs of bowel ischaemia such as poor wall enhancement or pneumatosis. A plain X-ray is often normal early. A normal lactate does not exclude ischaemia.",
+    "pearl": "Kidney function should not delay CTA when acute mesenteric ischaemia is suspected.",
+    "hook": "AF and severe abdominal pain. Which scan?",
+    "clues": [
+      "atrial fibrillation"
+    ],
+    "key_clue": "Acute mesenteric ischaemia is suspected",
+    "trap": "B",
+    "takehome": "Suspected acute mesenteric ischaemia:\nCT angiography straight away.",
+    "hardened": true
+  },
+  {
+    "id": "SB106-10",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 106 · Acute and Chronic Mesenteric Ischemia",
+    "topic": "Acute and Chronic Mesenteric Ischemia",
+    "stem": "Which duplex finding suggests 70% or greater SMA stenosis in a fasting patient?",
+    "options": [
+      "Low end-diastolic velocity",
+      "Peak systolic velocity under 100 cm/s",
+      "Retrograde flow in the IMA",
+      "Peak systolic velocity over 275 cm/s"
+    ],
+    "answer": "D",
+    "reason": "A fasting SMA peak systolic velocity above about 275 cm/s predicts significant stenosis.",
+    "explanation": "For the coeliac artery, a peak systolic velocity over about 200 cm/s suggests 70% stenosis. Duplex is a good screening test, with CTA used for planning. Fasting is needed because meals raise SMA flow normally.",
+    "pearl": "Retrograde flow in the hepatic artery suggests severe coeliac stenosis.",
+    "hook": "Duplex number for a tight SMA?",
+    "clues": [
+      "fasting patient"
+    ],
+    "key_clue": "70% or greater SMA stenosis",
+    "trap": "B",
+    "takehome": "Fasting SMA PSV over 275 cm/s = 70% stenosis.\nCoeliac over 200 cm/s.",
+    "hardened": true
   }
 ]
