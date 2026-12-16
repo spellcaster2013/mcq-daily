@@ -17292,5 +17292,765 @@
     "explanation": "Most guidelines advise repair of popliteal aneurysms of 2 cm or more in fit patients, and of smaller aneurysms with thrombus or distorted shape. Small aneurysms without thrombus are watched with duplex. Rupture is rare compared with thrombosis.",
     "pearl": "Elective repair has far better limb salvage than repair after thrombosis.",
     "hardened": true
+  },
+  {
+    "id": "SB107-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 107 · Dialysis Access",
+    "topic": "Dialysis Access",
+    "stem": "A right-handed man with stage 4 CKD will need dialysis within a year. His left cephalic vein at the wrist is 2.8 mm on ultrasound. What access is first choice?",
+    "options": [
+      "Left radiocephalic AV fistula",
+      "Left forearm loop AV graft",
+      "Tunnelled jugular catheter",
+      "Left brachiobasilic transposition"
+    ],
+    "answer": "A",
+    "reason": "A distal autogenous fistula in the non-dominant arm comes first, keeping proximal sites for later.",
+    "explanation": "Fistulas have better patency and fewer infections than grafts or catheters. Starting at the wrist of the non-dominant arm preserves upper arm veins for future access. A vein of at least 2–2.5 mm and a good radial artery predict maturation.",
+    "pearl": "Protect the non-dominant arm veins from cannulas and blood tests in CKD.",
+    "hardened": true
+  },
+  {
+    "id": "SB107-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 107 · Dialysis Access",
+    "topic": "Dialysis Access",
+    "stem": "Six weeks after creation, how is a usable (mature) AV fistula described by the rule of 6s?",
+    "options": [
+      "Flow over 6 L/min, diameter over 6 cm",
+      "Flow over 600 mL/min, diameter over 6 mm, depth under 6 mm",
+      "Depth over 6 mm and diameter under 6 mm",
+      "Six cannulations a week without bleeding"
+    ],
+    "answer": "B",
+    "reason": "Enough flow, a wide enough vein and a superficial course make cannulation reliable.",
+    "explanation": "The rule of 6s: at about 6 weeks, flow over 600 mL/min, diameter over 6 mm and depth less than 6 mm. A fistula failing to mature by 6 weeks needs imaging for stenosis or competing veins. Deep veins can be superficialised.",
+    "pearl": "Juxta-anastomotic stenosis is the commonest cause of failure to mature.",
+    "hardened": true
+  },
+  {
+    "id": "SB107-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 107 · Dialysis Access",
+    "topic": "Dialysis Access",
+    "stem": "After a brachiocephalic fistula, a patient has a cold, painful hand and a fingertip ulcer. The fistula is patent and needed for dialysis. What is the best operation?",
+    "options": [
+      "Ligate the fistula",
+      "Banding of the arterial anastomosis to a very tight diameter",
+      "DRIL (distal revascularisation–interval ligation)",
+      "Digital sympathectomy"
+    ],
+    "answer": "C",
+    "reason": "DRIL restores hand perfusion while keeping the fistula working.",
+    "explanation": "Access-related hand ischaemia (steal) occurs when the fistula diverts arterial flow. DRIL bypasses from above to below the fistula and ligates the artery just distal to the anastomosis. Banding suits high-flow fistulas; ligation is the last resort.",
+    "pearl": "Diabetics and patients with proximal fistulas are at highest risk.",
+    "hardened": true
+  },
+  {
+    "id": "SB107-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 107 · Dialysis Access",
+    "topic": "Dialysis Access",
+    "stem": "Minutes after a brachial artery fistula in a diabetic, the hand is warm with a radial pulse, but there is severe pain and weakness of all forearm and hand muscles. What is needed?",
+    "options": [
+      "Observation and analgesia",
+      "Nerve conduction study before any action",
+      "DRIL procedure next week",
+      "Immediate ligation of the fistula"
+    ],
+    "answer": "D",
+    "reason": "This is ischaemic monomelic neuropathy, where nerves are ischaemic though the hand looks perfused.",
+    "explanation": "Ischaemic monomelic neuropathy causes acute pain, weakness and sensory loss in the distribution of the median, ulnar and radial nerves, usually in diabetics. Immediate closure of the fistula gives the best chance of nerve recovery. The warm hand and pulse are misleading.",
+    "pearl": "It typically follows brachial artery inflow in patients with existing neuropathy.",
+    "hardened": true
+  },
+  {
+    "id": "SB107-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 107 · Dialysis Access",
+    "topic": "Dialysis Access",
+    "stem": "A forearm loop AV graft has thrombosed for the third time in a year. What is the commonest underlying lesion?",
+    "options": [
+      "Neointimal hyperplasia at the venous anastomosis",
+      "Stenosis at the arterial anastomosis",
+      "Graft infection",
+      "Central venous stenosis"
+    ],
+    "answer": "A",
+    "reason": "Turbulent flow at the vein–graft junction drives neointimal hyperplasia and stenosis.",
+    "explanation": "Venous anastomotic stenosis causes most graft thromboses. Treatment is thrombectomy with angioplasty, stent-graft or surgical patch of the stenosis. Duplex or flow monitoring can catch stenosis before thrombosis.",
+    "pearl": "Stent-grafts give better patency than plain angioplasty at the venous anastomosis.",
+    "hardened": true
+  },
+  {
+    "id": "SB107-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 107 · Dialysis Access",
+    "topic": "Dialysis Access",
+    "stem": "A dialysis patient with a tunnelled jugular catheter has rigors during dialysis. Blood cultures grow Staphylococcus aureus. What is the management?",
+    "options": [
+      "Antibiotic lock therapy and keep the catheter",
+      "Remove the catheter and give systemic antibiotics",
+      "Exchange the catheter over a guidewire",
+      "Oral antibiotics only"
+    ],
+    "answer": "B",
+    "reason": "S. aureus catheter bacteraemia needs catheter removal because of metastatic infection risk.",
+    "explanation": "S. aureus, Pseudomonas and fungal catheter infections require removal. Treatment usually lasts at least 2–6 weeks, and echocardiography looks for endocarditis. Some gram-negative infections can be treated with lock therapy or guidewire exchange.",
+    "pearl": "Catheters have the highest infection rate of all dialysis access types.",
+    "hardened": true
+  },
+  {
+    "id": "SB107-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 107 · Dialysis Access",
+    "topic": "Dialysis Access",
+    "stem": "Which site is preferred for a temporary dialysis catheter in a patient who will later need arm access?",
+    "options": [
+      "Left subclavian vein",
+      "Right subclavian vein",
+      "Right internal jugular vein",
+      "Left internal jugular vein"
+    ],
+    "answer": "C",
+    "reason": "The right IJ gives a straight path to the right atrium and avoids subclavian stenosis.",
+    "explanation": "Subclavian catheters often cause central venous stenosis, which can ruin a future fistula in that arm. The right internal jugular has the lowest complication rate. The left IJ has a longer, more angled course.",
+    "pearl": "Femoral catheters are temporary options when neck veins are unavailable.",
+    "hardened": true
+  },
+  {
+    "id": "SB107-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 107 · Dialysis Access",
+    "topic": "Dialysis Access",
+    "stem": "An arm with a working AV fistula becomes massively swollen with chest-wall venous collaterals. The patient once had a subclavian catheter on that side. What next?",
+    "options": [
+      "Ligate the fistula at once",
+      "Start warfarin alone",
+      "Elevate the arm and observe",
+      "Venography with angioplasty of a central stenosis"
+    ],
+    "answer": "D",
+    "reason": "Central venous stenosis under high fistula flow causes arm swelling; angioplasty can relieve it while keeping the access.",
+    "explanation": "Previous central catheters and pacing leads are the main causes. Venography confirms the stenosis, and angioplasty, sometimes with stenting, is first-line, though restenosis is common. Ligation is a last resort when the swelling cannot be controlled.",
+    "pearl": "Asymptomatic central stenosis is not treated just because it is seen on imaging.",
+    "hardened": true
+  },
+  {
+    "id": "SB107-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 107 · Dialysis Access",
+    "topic": "Dialysis Access",
+    "stem": "Forearm veins and the cephalic vein are unusable. Which autogenous access is the next option in the upper arm?",
+    "options": [
+      "Brachiobasilic fistula with transposition",
+      "Radiocephalic fistula at the snuffbox",
+      "Femoral vein transposition first",
+      "Lower-limb AV graft first"
+    ],
+    "answer": "A",
+    "reason": "The basilic vein is large but deep, so it must be brought superficially for needling.",
+    "explanation": "After forearm and cephalic options are used up, the basilic vein is joined to the brachial artery and transposed or superficialised, in one or two stages. It has good patency, better than grafts. Lower-limb access comes much later.",
+    "pearl": "The medial antebrachial cutaneous nerve runs with the basilic vein and can be injured.",
+    "hardened": true
+  },
+  {
+    "id": "SB107-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 107 · Dialysis Access",
+    "topic": "Dialysis Access",
+    "stem": "A long-standing fistula has an aneurysmal segment with thin, shiny skin and a small scab that bleeds. What is required?",
+    "options": [
+      "Continue needling at the same spot",
+      "Urgent surgical revision before it ruptures",
+      "Reassurance; aneurysms are normal",
+      "Elastic bandage only"
+    ],
+    "answer": "B",
+    "reason": "Thin, shiny or ulcerated skin over a fistula aneurysm signals risk of fatal haemorrhage.",
+    "explanation": "Repeated needling at one site and outflow stenosis cause aneurysms. Skin breakdown, spontaneous bleeding or rapid growth need urgent revision, with treatment of any outflow stenosis. Patients are taught to press firmly and call for help if it bleeds.",
+    "pearl": "Rotating needle sites (rope-ladder technique) reduces aneurysm formation.",
+    "hardened": true
+  },
+  {
+    "id": "SB109-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 109 · The Lymphatics",
+    "topic": "The Lymphatics",
+    "stem": "A woman has unilateral leg swelling for 6 months, with a positive Stemmer sign and a normal venous duplex. Which test confirms lymphoedema?",
+    "options": [
+      "CT venography",
+      "D-dimer",
+      "Lymphoscintigraphy",
+      "Skin biopsy"
+    ],
+    "answer": "C",
+    "reason": "Lymphoscintigraphy shows delayed or absent lymph transport and dermal backflow.",
+    "explanation": "A radiolabelled colloid injected into the web spaces normally reaches the groin nodes quickly. Lymphoedema shows delayed transit, dermal backflow and few nodes. ICG lymphography maps superficial lymphatics for surgery.",
+    "pearl": "Stemmer sign: the skin over the base of the second toe cannot be pinched.",
+    "hardened": true
+  },
+  {
+    "id": "SB109-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 109 · The Lymphatics",
+    "topic": "The Lymphatics",
+    "stem": "An infant has bilateral leg swelling from birth, and genetic testing shows a VEGFR3 (FLT4) mutation. What is the diagnosis?",
+    "options": [
+      "Lymphoedema praecox",
+      "Lymphoedema tarda",
+      "Meige disease",
+      "Milroy disease"
+    ],
+    "answer": "D",
+    "reason": "Milroy disease is congenital primary lymphoedema caused by VEGFR3 mutations.",
+    "explanation": "Primary lymphoedema is grouped by age of onset: congenital (Milroy), praecox from puberty to 35 years (Meige is a familial form), and tarda after 35. Praecox is the commonest primary type and mostly affects women.",
+    "pearl": "Lymphoedema–distichiasis syndrome is linked to FOXC2 mutations.",
+    "hardened": true
+  },
+  {
+    "id": "SB109-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 109 · The Lymphatics",
+    "topic": "The Lymphatics",
+    "stem": "What is the first-line treatment for established lymphoedema of the arm?",
+    "options": [
+      "Complete decongestive therapy",
+      "Long-term furosemide",
+      "Immediate excisional surgery",
+      "Long-term antibiotics alone"
+    ],
+    "answer": "A",
+    "reason": "Manual drainage, multilayer bandaging, exercise and skin care form the basis of treatment.",
+    "explanation": "Complete decongestive therapy has a reduction phase followed by lifelong maintenance with compression garments. Diuretics do not remove protein-rich lymph and can cause dehydration. Surgery is considered when conservative treatment fails.",
+    "pearl": "Cellulitis is the commonest complication and each attack damages lymphatics further.",
+    "hardened": true
+  },
+  {
+    "id": "SB109-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 109 · The Lymphatics",
+    "topic": "The Lymphatics",
+    "stem": "Ten years after mastectomy with axillary clearance, a woman with long-standing arm lymphoedema develops purple nodules on the arm. What should be suspected?",
+    "options": [
+      "Recurrent breast cancer only",
+      "Lymphangiosarcoma (Stewart–Treves syndrome)",
+      "Kaposi sarcoma from HIV",
+      "Haematoma from minor trauma"
+    ],
+    "answer": "B",
+    "reason": "Chronic lymphoedema can lead to angiosarcoma, typically years after treatment.",
+    "explanation": "Stewart–Treves syndrome is a rare, aggressive angiosarcoma in chronically lymphoedematous limbs. It presents as purple-red nodules or bruise-like patches. Biopsy is needed; treatment is radical excision or amputation, and prognosis is poor.",
+    "pearl": "Radiation-induced angiosarcoma of the breast skin is a separate entity.",
+    "hardened": true
+  },
+  {
+    "id": "SB109-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 109 · The Lymphatics",
+    "topic": "The Lymphatics",
+    "stem": "After retroperitoneal lymph node dissection, a patient develops milky ascites with triglycerides of 400 mg/dL. What is the first-line management?",
+    "options": [
+      "Immediate laparotomy to ligate the leak",
+      "High-fat diet to seal the leak",
+      "Low-fat diet with medium-chain triglycerides, with or without octreotide",
+      "Peritoneovenous shunt first"
+    ],
+    "answer": "C",
+    "reason": "MCTs are absorbed directly into the portal system, reducing lymph flow through the leak.",
+    "explanation": "Most chylous leaks settle with diet changes, or nil by mouth with parenteral nutrition, plus octreotide. Lymphangiography can both locate and seal the leak, and embolisation of the cisterna chyli is an option. Surgery is kept for failures.",
+    "pearl": "Ascitic triglycerides above 200 mg/dL confirm chylous ascites.",
+    "hardened": true
+  },
+  {
+    "id": "SB109-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 109 · The Lymphatics",
+    "topic": "The Lymphatics",
+    "stem": "In India, what is the commonest cause of chyluria, where urine turns milky after fatty meals?",
+    "options": [
+      "Retroperitoneal tumour",
+      "Nephrotic syndrome",
+      "Tuberculosis of the kidney",
+      "Lymphatic filariasis"
+    ],
+    "answer": "D",
+    "reason": "Filarial damage to lymphatics creates lymph–urinary fistulas in the renal pelvis.",
+    "explanation": "Wuchereria bancrofti is the usual cause in endemic areas. Many cases respond to a low-fat diet. Persistent cases are treated with instillation of sclerosants into the renal pelvis, or with surgical disconnection of the renal lymphatics.",
+    "pearl": "Chyluria can cause loss of protein and weight.",
+    "hardened": true
+  },
+  {
+    "id": "SB109-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 109 · The Lymphatics",
+    "topic": "The Lymphatics",
+    "stem": "A patient has advanced lymphoedema with non-pitting, fat-dominant swelling that persists despite compression. Which operation fits best?",
+    "options": [
+      "Suction-assisted lipectomy with lifelong compression",
+      "Lymphaticovenular anastomosis",
+      "Complete decongestive therapy only",
+      "Lymph node biopsy"
+    ],
+    "answer": "A",
+    "reason": "Late lymphoedema is largely fat and fibrosis, which liposuction removes.",
+    "explanation": "Excess adipose tissue builds up in chronic lymphoedema and does not respond to drainage. Liposuction reduces volume well, but compression must continue for life. Physiological operations such as LVA work best in earlier disease with working lymphatics.",
+    "pearl": "Vascularised lymph node transfer is another physiological option.",
+    "hardened": true
+  },
+  {
+    "id": "SB109-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 109 · The Lymphatics",
+    "topic": "The Lymphatics",
+    "stem": "A child has a large, soft, transilluminant macrocystic lymphatic malformation in the neck. What is the first-line treatment?",
+    "options": [
+      "Radical excision",
+      "Percutaneous sclerotherapy",
+      "Radiotherapy",
+      "Observation until adulthood in all cases"
+    ],
+    "answer": "B",
+    "reason": "Macrocystic lymphatic malformations respond well to sclerosants.",
+    "explanation": "Agents such as doxycycline, bleomycin or OK-432 shrink macrocystic lesions with less risk to nerves than surgery. Microcystic lesions respond less well and may need sirolimus or excision. Airway compromise needs urgent assessment.",
+    "pearl": "These were once called cystic hygromas.",
+    "hardened": true
+  },
+  {
+    "id": "SB109-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 109 · The Lymphatics",
+    "topic": "The Lymphatics",
+    "stem": "What does the LYMPHA procedure involve during axillary node dissection?",
+    "options": [
+      "Removing extra nodes from level III",
+      "Implanting a drain into the arm",
+      "Immediate lymphaticovenous anastomosis of divided arm lymphatics",
+      "Radiotherapy to the axilla"
+    ],
+    "answer": "C",
+    "reason": "Divided arm lymphatics are joined to a nearby vein at the time of dissection to prevent lymphoedema.",
+    "explanation": "Lymphatic microsurgical preventive healing approach (LYMPHA) uses blue dye to find arm lymphatics, which are anastomosed to a branch of the axillary vein. Studies show lower lymphoedema rates. Axillary reverse mapping is a related approach to spare arm lymphatics.",
+    "pearl": "Axillary dissection plus radiotherapy carries the highest lymphoedema risk.",
+    "hardened": true
+  },
+  {
+    "id": "SB109-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 109 · The Lymphatics",
+    "topic": "The Lymphatics",
+    "stem": "A patient with arm lymphoedema has a hot, red, tender arm with fever. What is the priority?",
+    "options": [
+      "Diuretics",
+      "Immediate surgical drainage",
+      "Massage to drain the infection",
+      "Prompt antibiotics, pausing compression until acute pain settles"
+    ],
+    "answer": "D",
+    "reason": "Cellulitis in lymphoedema spreads fast and worsens lymphatic damage, so antibiotics start early.",
+    "explanation": "Streptococci are the usual cause. Manual drainage is avoided during acute infection, and compression is resumed when tolerated. Patients with frequent attacks receive long-term prophylactic penicillin and a standby antibiotic supply.",
+    "pearl": "Fungal infection between the toes is a common entry point.",
+    "hardened": true
+  },
+  {
+    "id": "SB110-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 110 · Lung, Chest Wall, Pleura, and Mediastinum",
+    "topic": "Lung, Chest Wall, Pleura, and Mediastinum",
+    "stem": "A 64-year-old smoker has a 14-mm spiculated solid nodule in the right upper lobe. What is the best next step?",
+    "options": [
+      "PET-CT, then tissue diagnosis or resection",
+      "Repeat CT in 12 months",
+      "Discharge, as it is under 3 cm",
+      "Sputum cytology alone"
+    ],
+    "answer": "A",
+    "reason": "A spiculated nodule over 8 mm in a smoker is high risk and needs functional imaging and diagnosis.",
+    "explanation": "Under the Fleischner guidance, solid nodules over 8 mm are assessed by CT at 3 months, PET-CT or tissue sampling. Spiculation, size, upper lobe location and smoking all raise the probability of cancer. PET also stages the mediastinum.",
+    "pearl": "PET can be falsely negative in adenocarcinoma in situ and carcinoid tumours.",
+    "hardened": true
+  },
+  {
+    "id": "SB110-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 110 · Lung, Chest Wall, Pleura, and Mediastinum",
+    "topic": "Lung, Chest Wall, Pleura, and Mediastinum",
+    "stem": "Before lobectomy for lung cancer, predicted postoperative FEV1 and DLCO are both 25%. Cardiopulmonary exercise testing shows a VO2 max of 9 mL/kg/min. What does this mean?",
+    "options": [
+      "Low risk; proceed with lobectomy",
+      "High risk; consider sublobar resection or non-surgical treatment",
+      "Repeat spirometry after bronchodilators and proceed",
+      "Pneumonectomy is safer"
+    ],
+    "answer": "B",
+    "reason": "A VO2 max below 10 mL/kg/min predicts very high mortality after major resection.",
+    "explanation": "Patients with predicted values over 60% proceed. Those with low values have exercise testing: a VO2 max above 20 mL/kg/min is low risk, and below 10 mL/kg/min is high risk. Options then include segmentectomy, wedge resection or stereotactic radiotherapy.",
+    "pearl": "Being able to climb 22 m of stairs suggests a VO2 max above about 15 mL/kg/min.",
+    "hardened": true
+  },
+  {
+    "id": "SB110-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 110 · Lung, Chest Wall, Pleura, and Mediastinum",
+    "topic": "Lung, Chest Wall, Pleura, and Mediastinum",
+    "stem": "In JCOG0802, peripheral non-small cell lung cancers of 2 cm or less were randomised to segmentectomy or lobectomy. What was found?",
+    "options": [
+      "Segmentectomy had worse survival",
+      "Segmentectomy gave better overall survival",
+      "No difference in any outcome",
+      "Lobectomy had fewer local recurrences and better survival"
+    ],
+    "answer": "B",
+    "reason": "Segmentectomy was not inferior and gave better overall survival, despite more local recurrence.",
+    "explanation": "JCOG0802 showed higher 5-year overall survival with segmentectomy, partly from fewer non-cancer deaths and better lung function for later treatment. CALGB 140503 showed sublobar resection non-inferior to lobectomy. Lobectomy was the standard since the 1995 LCSG trial.",
+    "pearl": "Lymph node sampling remains essential with sublobar resection.",
+    "hardened": true
+  },
+  {
+    "id": "SB110-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 110 · Lung, Chest Wall, Pleura, and Mediastinum",
+    "topic": "Lung, Chest Wall, Pleura, and Mediastinum",
+    "stem": "A smoker has shoulder pain radiating down the inner arm, ptosis and miosis, and an apical lung mass invading the chest wall without N2 nodes. What is the standard treatment?",
+    "options": [
+      "Resection first, then chemotherapy",
+      "Palliative care only",
+      "Radiotherapy alone",
+      "Induction chemoradiotherapy, then resection"
+    ],
+    "answer": "D",
+    "reason": "Superior sulcus (Pancoast) tumours have better complete resection and survival after induction chemoradiotherapy.",
+    "explanation": "Pancoast tumours invade the lower brachial plexus and sympathetic chain, causing C8–T1 pain and Horner syndrome. Induction chemoradiotherapy followed by en bloc resection, as in the SWOG 9416 trial, gives high complete resection rates. MRI defines plexus and vascular invasion.",
+    "pearl": "N2 disease is usually a contraindication to surgery for Pancoast tumours.",
+    "hardened": true
+  },
+  {
+    "id": "SB110-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 110 · Lung, Chest Wall, Pleura, and Mediastinum",
+    "topic": "Lung, Chest Wall, Pleura, and Mediastinum",
+    "stem": "A 24-year-old has a second right-sided primary spontaneous pneumothorax. What is advised?",
+    "options": [
+      "VATS bullectomy with pleurodesis",
+      "Aspiration again and observe",
+      "Lifelong avoidance of exercise",
+      "Intercostal drain alone"
+    ],
+    "answer": "A",
+    "reason": "Recurrence after a second episode is high, so definitive surgery is offered.",
+    "explanation": "Surgery is advised for a second ipsilateral episode, a first contralateral episode, bilateral pneumothorax, persistent air leak beyond 5–7 days and high-risk occupations such as pilots and divers. VATS with bullectomy and pleurectomy or abrasion lowers recurrence to a few percent.",
+    "pearl": "Conservative management of a first large primary pneumothorax was non-inferior to drainage in a 2020 trial.",
+    "hardened": true
+  },
+  {
+    "id": "SB110-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 110 · Lung, Chest Wall, Pleura, and Mediastinum",
+    "topic": "Lung, Chest Wall, Pleura, and Mediastinum",
+    "stem": "A patient with parapneumonic infection has a loculated effusion with pus and a drain that has stopped working. Which intrapleural treatment improved drainage in MIST2?",
+    "options": [
+      "Tissue plasminogen activator alone",
+      "tPA combined with DNase",
+      "DNase alone",
+      "Saline irrigation"
+    ],
+    "answer": "B",
+    "reason": "tPA breaks fibrin septations and DNase lowers pus viscosity; together they improved drainage.",
+    "explanation": "MIST2 showed that combined tPA and DNase improved radiological clearance and reduced surgical referral and hospital stay. Either drug alone did not help. VATS decortication is used when this fails or the lung is trapped.",
+    "pearl": "Pleural fluid pH below 7.2 in an infected effusion needs drainage.",
+    "hardened": true
+  },
+  {
+    "id": "SB110-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 110 · Lung, Chest Wall, Pleura, and Mediastinum",
+    "topic": "Lung, Chest Wall, Pleura, and Mediastinum",
+    "stem": "A 25-year-old man has an anterior mediastinal mass with AFP of 3,000 ng/mL and raised beta-hCG. What is the first treatment?",
+    "options": [
+      "Surgical resection",
+      "Radiotherapy",
+      "Cisplatin-based chemotherapy",
+      "Observation"
+    ],
+    "answer": "C",
+    "reason": "A raised AFP means a non-seminomatous germ cell tumour, which is treated first with chemotherapy.",
+    "explanation": "BEP chemotherapy is given first. Residual masses are resected once markers normalise. Pure seminoma does not raise AFP and is highly chemosensitive.",
+    "pearl": "Testicular ultrasound is done to exclude a primary testicular tumour.",
+    "hardened": true
+  },
+  {
+    "id": "SB110-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 110 · Lung, Chest Wall, Pleura, and Mediastinum",
+    "topic": "Lung, Chest Wall, Pleura, and Mediastinum",
+    "stem": "In the MGTX trial of generalised myasthenia gravis without thymoma, what did extended thymectomy plus prednisone achieve?",
+    "options": [
+      "No added benefit over prednisone",
+      "Higher mortality",
+      "Cure in all patients",
+      "Better clinical scores and lower steroid needs"
+    ],
+    "answer": "D",
+    "reason": "Thymectomy improved myasthenia scores and reduced prednisone and hospitalisation.",
+    "explanation": "MGTX enrolled acetylcholine receptor antibody-positive patients aged 18–65. Extended transsternal thymectomy improved outcomes over 3 years and in extended follow-up. Thymoma is an absolute indication for thymectomy whatever the myasthenia status.",
+    "pearl": "Plasmapheresis or IVIG before surgery reduces myasthenic crisis.",
+    "hardened": true
+  },
+  {
+    "id": "SB110-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 110 · Lung, Chest Wall, Pleura, and Mediastinum",
+    "topic": "Lung, Chest Wall, Pleura, and Mediastinum",
+    "stem": "A patient with a flail chest after blunt trauma cannot be weaned from the ventilator despite good analgesia. What should be considered?",
+    "options": [
+      "Surgical stabilisation of the rib fractures",
+      "Prolonged ventilation for internal splinting only",
+      "Routine tracheostomy at once",
+      "External strapping of the chest"
+    ],
+    "answer": "A",
+    "reason": "Rib fixation shortens ventilation and ICU stay in selected flail chest patients.",
+    "explanation": "Surgical stabilisation of rib fractures is considered for flail chest with failure to wean, severe deformity, or painful non-union. Trials show fewer ventilator days and less pneumonia. Good analgesia, such as epidural or serratus anterior blocks, remains the foundation.",
+    "pearl": "Pulmonary contusion beneath the flail segment drives much of the respiratory failure.",
+    "hardened": true
+  },
+  {
+    "id": "SB110-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 110 · Lung, Chest Wall, Pleura, and Mediastinum",
+    "topic": "Lung, Chest Wall, Pleura, and Mediastinum",
+    "stem": "A patient with bronchiectasis has massive haemoptysis from the right lung. What should be done first?",
+    "options": [
+      "Lay the patient with the left side down",
+      "Lay the patient right side down and protect the airway",
+      "Immediate right pneumonectomy",
+      "CT pulmonary angiography before any airway measure"
+    ],
+    "answer": "B",
+    "reason": "Bleeding side down keeps blood out of the good lung.",
+    "explanation": "Death is from asphyxia, not blood loss. After positioning, the airway is secured, ideally isolating the bleeding lung. Bronchial artery embolisation is the definitive first-line treatment, with surgery for failures.",
+    "pearl": "Most massive haemoptysis comes from the bronchial arteries, not the pulmonary arteries.",
+    "hardened": true
+  },
+  {
+    "id": "SB114-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 114 · Pulmonary Embolism",
+    "topic": "Pulmonary Embolism",
+    "stem": "A patient with acute PE has a BP of 75/45 mmHg despite fluids, with a dilated right ventricle. There are no bleeding contraindications. What is the treatment?",
+    "options": [
+      "LMWH alone",
+      "IVC filter",
+      "Systemic thrombolysis",
+      "Oral apixaban"
+    ],
+    "answer": "C",
+    "reason": "High-risk (massive) PE with shock is an indication for systemic thrombolysis.",
+    "explanation": "Persistent hypotension defines high-risk PE. Thrombolysis rapidly reduces clot burden and RV strain. If thrombolysis is contraindicated or fails, surgical embolectomy or catheter-directed therapy is used.",
+    "pearl": "Alteplase is given as 100 mg over 2 hours.",
+    "hardened": true
+  },
+  {
+    "id": "SB114-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 114 · Pulmonary Embolism",
+    "topic": "Pulmonary Embolism",
+    "stem": "A normotensive patient with PE has RV dilatation on echo and a raised troponin. What did the PEITHO trial show about routine thrombolysis in this group?",
+    "options": [
+      "Lower mortality without harm",
+      "Better long-term exercise capacity",
+      "No effect on any outcome",
+      "Less haemodynamic collapse, but more major and intracranial bleeding"
+    ],
+    "answer": "D",
+    "reason": "Tenecteplase prevented decompensation but caused more serious bleeding, so it is not routine.",
+    "explanation": "In intermediate-high-risk PE, anticoagulation with close monitoring is standard. Rescue thrombolysis is given if the patient deteriorates. Catheter-directed therapy is being studied as a lower-bleeding option.",
+    "pearl": "Bleeding risk with thrombolysis rises with age, especially over 75.",
+    "hardened": true
+  },
+  {
+    "id": "SB114-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 114 · Pulmonary Embolism",
+    "topic": "Pulmonary Embolism",
+    "stem": "Three days after a craniotomy, a patient has massive PE with shock. What is the best treatment?",
+    "options": [
+      "Surgical or catheter-based embolectomy",
+      "Systemic thrombolysis",
+      "IVC filter alone",
+      "LMWH and observe"
+    ],
+    "answer": "A",
+    "reason": "Recent neurosurgery is an absolute contraindication to thrombolysis.",
+    "explanation": "When thrombolysis is contraindicated in high-risk PE, mechanical removal of clot is used. Surgical embolectomy on bypass and catheter-based thrombectomy are options, depending on local expertise. ECMO can support the circulation while this is done.",
+    "pearl": "Intracranial surgery or haemorrhage within 3 months contraindicates thrombolysis.",
+    "hardened": true
+  },
+  {
+    "id": "SB114-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 114 · Pulmonary Embolism",
+    "topic": "Pulmonary Embolism",
+    "stem": "A stable patient with PE has a simplified PESI of 0, normal RV and no other reason for admission. What is appropriate?",
+    "options": [
+      "ICU admission",
+      "Early discharge on a DOAC",
+      "Thrombolysis",
+      "IVC filter"
+    ],
+    "answer": "B",
+    "reason": "Low-risk PE can be treated at home with oral anticoagulation.",
+    "explanation": "sPESI 0 predicts low 30-day mortality. Outpatient treatment with apixaban or rivaroxaban is safe when follow-up and social circumstances allow. Hestia criteria are an alternative tool.",
+    "pearl": "sPESI items: age over 80, cancer, chronic heart or lung disease, HR 110 or more, SBP under 100, SpO2 under 90%.",
+    "hardened": true
+  },
+  {
+    "id": "SB114-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 114 · Pulmonary Embolism",
+    "topic": "Pulmonary Embolism",
+    "stem": "A woman 20 weeks pregnant has a confirmed PE and is stable. What is the anticoagulant of choice?",
+    "options": [
+      "Warfarin",
+      "Rivaroxaban",
+      "Weight-based LMWH",
+      "Dabigatran"
+    ],
+    "answer": "C",
+    "reason": "LMWH does not cross the placenta and is safe in pregnancy.",
+    "explanation": "Warfarin is teratogenic and causes fetal bleeding, and DOACs cross the placenta. LMWH continues through pregnancy and for at least 6 weeks after birth, with a total of at least 3 months. Plans are made around delivery and neuraxial anaesthesia.",
+    "pearl": "Warfarin and LMWH are both safe during breastfeeding.",
+    "hardened": true
+  },
+  {
+    "id": "SB114-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 114 · Pulmonary Embolism",
+    "topic": "Pulmonary Embolism",
+    "stem": "Which patient has the clearest indication for an IVC filter?",
+    "options": [
+      "Any patient with PE",
+      "Recurrent PE despite a missed dose",
+      "Prophylaxis before all bariatric surgery",
+      "Acute proximal DVT with active major bleeding that prevents anticoagulation"
+    ],
+    "answer": "D",
+    "reason": "Filters are for acute VTE when anticoagulation is absolutely contraindicated.",
+    "explanation": "Filters do not treat the clot and increase later DVT risk. Retrievable filters should be removed once anticoagulation is possible. Routine prophylactic use in trauma or bariatric surgery is not supported.",
+    "pearl": "PREPIC 2 showed no benefit of adding a filter to anticoagulation.",
+    "hardened": true
+  },
+  {
+    "id": "SB114-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 114 · Pulmonary Embolism",
+    "topic": "Pulmonary Embolism",
+    "stem": "Three months after a PE treated with anticoagulation, a patient remains breathless. Echo shows pulmonary hypertension, and V/Q shows mismatched defects. What is the best treatment?",
+    "options": [
+      "Pulmonary endarterectomy",
+      "Lifelong oxygen alone",
+      "IVC filter",
+      "Repeat thrombolysis"
+    ],
+    "answer": "A",
+    "reason": "Operable chronic thromboembolic pulmonary hypertension is treated by pulmonary endarterectomy.",
+    "explanation": "CTEPH arises when emboli organise into fibrous obstructions. V/Q scanning is the best screening test. Pulmonary endarterectomy on deep hypothermic circulatory arrest can be curative; balloon pulmonary angioplasty and riociguat are options for inoperable disease.",
+    "pearl": "All CTEPH patients need lifelong anticoagulation.",
+    "hardened": true
+  },
+  {
+    "id": "SB114-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 114 · Pulmonary Embolism",
+    "topic": "Pulmonary Embolism",
+    "stem": "In the CARAVAGGIO trial of cancer-associated VTE, how did apixaban compare with dalteparin?",
+    "options": [
+      "Inferior for recurrence",
+      "Non-inferior for recurrence, without more major bleeding",
+      "More major GI bleeding",
+      "Worse survival"
+    ],
+    "answer": "B",
+    "reason": "Apixaban prevented recurrence as well as dalteparin without increasing major bleeding.",
+    "explanation": "Edoxaban and rivaroxaban trials showed more GI bleeding, especially in GI cancers. Apixaban did not significantly increase major bleeding. LMWH remains an option for patients with high bleeding risk or drug interactions.",
+    "pearl": "Cancer-associated VTE usually needs at least 6 months of anticoagulation.",
+    "hardened": true
+  },
+  {
+    "id": "SB114-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 114 · Pulmonary Embolism",
+    "topic": "Pulmonary Embolism",
+    "stem": "A patient has a PE 10 days after a hip replacement, with no other risk factors. How long should anticoagulation continue?",
+    "options": [
+      "6 weeks",
+      "1 year",
+      "3 months",
+      "Lifelong"
+    ],
+    "answer": "C",
+    "reason": "PE provoked by a major transient risk factor such as surgery needs 3 months.",
+    "explanation": "After a major transient risk factor, recurrence risk is low once treatment stops. Unprovoked VTE or a persistent risk factor such as active cancer may need extended treatment. Bleeding risk is weighed against recurrence.",
+    "pearl": "Surgery is the strongest transient risk factor for VTE.",
+    "hardened": true
+  },
+  {
+    "id": "SB114-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 114 · Pulmonary Embolism",
+    "topic": "Pulmonary Embolism",
+    "stem": "A 75-year-old with low clinical probability of PE has a D-dimer of 650 ng/mL (standard cut-off 500). What next?",
+    "options": [
+      "CT pulmonary angiography",
+      "No imaging; PE is excluded with the age-adjusted cut-off",
+      "Start anticoagulation",
+      "V/Q scan"
+    ],
+    "answer": "B",
+    "reason": "The age-adjusted cut-off is age × 10 ng/mL over 50 years, so 750 here; 650 is negative.",
+    "explanation": "Age-adjusted D-dimer reduces unnecessary imaging in older patients without missing PE (ADJUST-PE). It is used only with low or intermediate clinical probability. High-probability patients go straight to imaging.",
+    "pearl": "The YEARS algorithm varies the D-dimer threshold by clinical items.",
+    "hardened": true
   }
 ]
