@@ -5422,17 +5422,18 @@
     "route": "telegram",
     "chapter": "Ch 45 · Management of Chronic Wounds",
     "topic": "Management of Chronic Wounds",
-    "stem": "What does the TIME framework of wound bed preparation stand for?",
+    "stem": "A venous leg ulcer has not healed after 3 months of good compression and now has raised, rolled edges. What is the next step?",
     "options": [
-      "Temperature, Ischaemia, Malnutrition, Exudate",
-      "Trauma, Infection, Mobility, Eschar",
-      "Tissue, Ischaemia, Medication, Exercise",
-      "Tissue, Infection or inflammation, Moisture, Edge"
+      "Biopsy the ulcer edge",
+      "Switch to a silver dressing",
+      "Apply a split-skin graft",
+      "Increase compression to 60 mmHg"
     ],
-    "answer": "D",
-    "reason": "TIME guides systematic treatment of chronic wounds.",
-    "explanation": "Remove non-viable tissue, treat infection, balance moisture and stimulate edges that are not advancing. The cause of the wound (pressure, venous, arterial, diabetes) must also be treated.",
-    "pearl": "A non-advancing edge after 4 weeks suggests a need to re-evaluate."
+    "answer": "A",
+    "reason": "A non-healing ulcer with abnormal edges needs a biopsy to exclude squamous cell carcinoma (Marjolin ulcer).",
+    "explanation": "Ulcers that fail to heal by about 12 weeks, or have raised, rolled or everted edges or overgranulation, need biopsies from several sites including the edge. Malignant change in chronic wounds is usually squamous cell carcinoma. Grafting over an undiagnosed cancer delays treatment.",
+    "pearl": "TIME stands for Tissue, Infection or inflammation, Moisture and Edge; a non-advancing edge is the cue to reassess.",
+    "hardened": true
   },
   {
     "id": "SB045-07",
@@ -5440,24 +5441,25 @@
     "route": "instagram",
     "chapter": "Ch 45 · Management of Chronic Wounds",
     "topic": "Management of Chronic Wounds",
-    "stem": "A diabetic with a foot ulcer has an ABI of 1.4. Which test better assesses perfusion?",
+    "stem": "A diabetic with a non-healing forefoot ulcer has an ABI of 1.45 and a toe pressure of 22 mmHg. What is the next step?",
     "options": [
-      "Repeat ABI in 1 week",
-      "Plain X-ray of the foot",
-      "Serum lactate",
-      "Toe–brachial index or toe pressures"
+      "Vascular imaging with a view to revascularisation",
+      "Hyperbaric oxygen before any imaging",
+      "Repeat ABI once glucose is controlled",
+      "Offloading and dressings; the ABI rules out ischaemia"
     ],
-    "answer": "D",
-    "reason": "Calcified, non-compressible arteries falsely raise ABI.",
-    "explanation": "Toe arteries are usually spared from calcification. A toe pressure below 30 mmHg predicts poor healing. Transcutaneous oxygen and duplex scanning add information.",
-    "pearl": "An ABI above 1.3 is unreliable.",
-    "hook": "Diabetic foot, ABI 1.4. Reassuring?",
+    "answer": "A",
+    "reason": "An ABI above 1.3 is falsely high from calcified arteries; a toe pressure under 30 mmHg means significant ischaemia.",
+    "explanation": "Medial calcification makes the tibial arteries incompressible, so the ABI reads normal or high. Toe arteries are usually spared, so toe pressure or toe-brachial index shows the true perfusion. A toe pressure below 30 mmHg predicts poor healing and calls for duplex or angiography and revascularisation where possible.",
+    "pearl": "A toe-brachial index below 0.7 is abnormal.",
+    "hook": "ABI 1.45 in a diabetic foot. Reassured?",
     "clues": [
-      "diabetic with a foot ulcer"
+      "non-healing forefoot ulcer"
     ],
-    "key_clue": "ABI of 1.4",
-    "trap": "A",
-    "takehome": "Calcified vessels falsely raise ABI in diabetes.\nUse toe pressures."
+    "key_clue": "toe pressure of 22 mmHg",
+    "trap": "D",
+    "takehome": "Diabetic foot: a high ABI is falsely reassuring.\nToe pressure under 30 mmHg means ischaemia.",
+    "hardened": true
   },
   {
     "id": "SB045-08",
@@ -5465,17 +5467,18 @@
     "route": "telegram",
     "chapter": "Ch 45 · Management of Chronic Wounds",
     "topic": "Management of Chronic Wounds",
-    "stem": "What is the gold-standard offloading method for a neuropathic plantar ulcer?",
+    "stem": "In which patient with a diabetic foot problem is a total contact cast contraindicated?",
     "options": [
-      "Bed rest alone",
-      "Total contact cast",
-      "Ordinary footwear with padding",
-      "Elevation of the leg"
+      "Neuropathic plantar forefoot ulcer",
+      "Ulcer with deep infection or critical ischaemia",
+      "Acute Charcot foot without an ulcer",
+      "Ulcer under the first metatarsal head"
     ],
     "answer": "B",
-    "reason": "Total contact casting redistributes pressure across the whole foot.",
-    "explanation": "Non-removable offloading heals more ulcers because patients cannot take it off. Removable boots made non-removable work similarly.",
-    "pearl": "Contraindicated with active infection or significant ischaemia."
+    "reason": "A closed cast hides infection and further harms an ischaemic limb.",
+    "explanation": "The total contact cast is the gold-standard offloading for neuropathic plantar ulcers and is also used for acute Charcot foot. Active deep infection, untreated osteomyelitis and significant ischaemia are contraindications. A removable walker made irremovable is an alternative.",
+    "pearl": "The cast is changed every few days to weekly to inspect the skin.",
+    "hardened": true
   },
   {
     "id": "SB045-09",
@@ -5519,25 +5522,25 @@
     "route": "instagram",
     "chapter": "Ch 46 · Surgical Critical Care",
     "topic": "Surgical Critical Care",
-    "stem": "A patient has bilateral infiltrates with a PaO2/FiO2 ratio of 150 on PEEP 8 cmH2O, not explained by heart failure. How is this classified?",
+    "stem": "Day 2 after severe pancreatitis, a ventilated patient has bilateral opacities and a normal echo. PaO2 is 66 mmHg on FiO2 0.6 with PEEP 12 cmH2O. How is this classified?",
     "options": [
-      "Not ARDS",
+      "Acute lung injury, not ARDS",
       "Mild ARDS",
       "Moderate ARDS",
       "Severe ARDS"
     ],
     "answer": "C",
-    "reason": "Berlin: mild 200–300, moderate 100–200, severe 100 or less.",
-    "explanation": "ARDS requires onset within 1 week, bilateral opacities, a cause other than heart failure and PEEP of at least 5 cmH2O.",
-    "pearl": "Severity is graded on the PaO2/FiO2 ratio.",
-    "hook": "P/F ratio 150 on PEEP 8. How bad is it?",
+    "reason": "PaO2/FiO2 = 66 ÷ 0.6 = 110, which falls in the moderate band (100–200).",
+    "explanation": "Berlin criteria: onset within 1 week, bilateral opacities, not fully explained by heart failure, on PEEP of at least 5 cmH2O. Mild is 200–300, moderate 100–200 and severe 100 or less. The old term acute lung injury was dropped in 2012.",
+    "pearl": "Use FiO2 as a fraction (0.6, not 60) when calculating the ratio.",
+    "hook": "PaO2 66 on FiO2 0.6. Do the maths.",
     "clues": [
-      "bilateral infiltrates",
-      "not explained by heart failure"
+      "bilateral opacities and a normal echo"
     ],
-    "key_clue": "PaO2/FiO2 ratio of 150",
+    "key_clue": "PaO2 is 66 mmHg on FiO2 0.6",
     "trap": "D",
-    "takehome": "Berlin ARDS: mild 200–300, moderate 100–200,\nsevere 100 or less, on PEEP 5 or more."
+    "takehome": "Berlin ARDS: mild 200–300, moderate 100–200,\nsevere 100 or less, on PEEP 5 or more.",
+    "hardened": true
   },
   {
     "id": "SB046-02",
@@ -5545,17 +5548,18 @@
     "route": "telegram",
     "chapter": "Ch 46 · Surgical Critical Care",
     "topic": "Surgical Critical Care",
-    "stem": "What tidal volume is recommended for lung-protective ventilation in ARDS?",
+    "stem": "A ventilated ARDS patient on 6 mL/kg predicted body weight has a plateau pressure of 34 cmH2O. What is the next step?",
     "options": [
-      "4 mL/kg actual body weight",
-      "6 mL/kg predicted body weight",
-      "10 mL/kg actual body weight",
-      "12 mL/kg predicted body weight"
+      "Increase tidal volume to clear CO2",
+      "Raise PEEP to 20 cmH2O to lower the plateau",
+      "Lower tidal volume towards 4 mL/kg, accepting hypercapnia",
+      "No change; 6 mL/kg is the target"
     ],
-    "answer": "B",
-    "reason": "Low tidal volumes reduced mortality in the ARDSNet trial.",
-    "explanation": "Plateau pressure is kept below 30 cmH2O and driving pressure as low as possible. Predicted body weight is calculated from height and sex, not actual weight.",
-    "pearl": "Permissive hypercapnia is acceptable."
+    "answer": "C",
+    "reason": "Plateau pressure should stay at 30 cmH2O or less; tidal volume is reduced to reach it.",
+    "explanation": "ARDSNet ventilation starts at 6 mL/kg predicted body weight and reduces to 4 mL/kg if plateau pressure exceeds 30 cmH2O. Moderate hypercapnia is accepted as long as the pH stays above about 7.15–7.20. A driving pressure (plateau minus PEEP) above about 15 cmH2O is linked to higher mortality.",
+    "pearl": "Predicted body weight is based on height and sex, not actual weight.",
+    "hardened": true
   },
   {
     "id": "SB046-03",
@@ -5581,24 +5585,25 @@
     "route": "instagram",
     "chapter": "Ch 46 · Surgical Critical Care",
     "topic": "Surgical Critical Care",
-    "stem": "How is sepsis defined by Sepsis-3?",
+    "stem": "A patient with an anastomotic leak needs noradrenaline to keep MAP at 65 mmHg after 30 mL/kg of fluid. Lactate is 1.6 mmol/L. By Sepsis-3, what is this?",
     "options": [
-      "Life-threatening organ dysfunction from infection, with SOFA increase of 2 or more",
-      "SIRS criteria plus suspected infection",
-      "Fever with positive blood cultures",
-      "Infection with lactate above 2 mmol/L"
+      "Septic shock",
+      "Severe sepsis",
+      "Sepsis without septic shock",
+      "SIRS with hypotension"
     ],
-    "answer": "A",
-    "reason": "Sepsis-3 focuses on organ dysfunction, not inflammation.",
-    "explanation": "qSOFA (respiratory rate 22 or more, altered mental state, systolic BP 100 or less) is a bedside screening tool. Septic shock needs vasopressors for MAP 65 and lactate above 2 mmol/L despite fluids.",
-    "pearl": "SIRS is no longer part of the definition.",
-    "hook": "Sepsis-3 dropped SIRS. So what is sepsis now?",
+    "answer": "C",
+    "reason": "Sepsis-3 septic shock needs vasopressors for MAP 65 and a lactate above 2 mmol/L despite fluids.",
+    "explanation": "Sepsis is life-threatening organ dysfunction from infection, shown by a SOFA rise of 2 or more. The vasopressor need shows organ dysfunction, so this is sepsis. Without a lactate above 2 mmol/L, the Sepsis-3 criteria for septic shock are not met.",
+    "pearl": "The term severe sepsis was removed in Sepsis-3.",
+    "hook": "On noradrenaline, lactate 1.6. Septic shock?",
     "clues": [
-      "Sepsis-3"
+      "anastomotic leak"
     ],
-    "key_clue": "How is sepsis defined",
-    "trap": "B",
-    "takehome": "Sepsis-3: infection with organ dysfunction,\na SOFA rise of 2 or more."
+    "key_clue": "Lactate is 1.6 mmol/L",
+    "trap": "A",
+    "takehome": "Sepsis-3 septic shock: vasopressors for MAP 65\nAND lactate above 2 despite fluids.",
+    "hardened": true
   },
   {
     "id": "SB046-05",
@@ -5624,17 +5629,18 @@
     "route": "telegram",
     "chapter": "Ch 46 · Surgical Critical Care",
     "topic": "Surgical Critical Care",
-    "stem": "Which ICU patient most clearly needs stress ulcer prophylaxis?",
+    "stem": "Which ICU patient has the strongest indication for stress ulcer prophylaxis?",
     "options": [
-      "Mechanical ventilation for over 48 hours",
-      "Elective surgery with early discharge",
-      "Mild asthma",
-      "Well-controlled hypertension"
+      "After elective surgery, mobilising on day 1",
+      "Extubated and on full enteral feeds",
+      "On high-dose steroids alone, not ventilated",
+      "Ventilated for 5 days with a platelet count of 40,000"
     ],
-    "answer": "A",
-    "reason": "Ventilation and coagulopathy are major bleeding risk factors.",
-    "explanation": "Proton pump inhibitors or H2 blockers reduce clinically important bleeding. Overuse raises pneumonia and C. difficile risk, so stop prophylaxis when risk factors resolve.",
-    "pearl": "Early enteral feeding also protects the mucosa."
+    "answer": "D",
+    "reason": "Ventilation for over 48 hours and coagulopathy are the two strongest risk factors for clinically important bleeding.",
+    "explanation": "Cook's 1994 study found mechanical ventilation over 48 hours and coagulopathy (platelets under 50,000 or INR over 1.5) to be the main independent risk factors. Others include shock, sepsis, kidney or liver failure, major burns and head injury. Prophylaxis in low-risk patients adds pneumonia and C. difficile risk without benefit.",
+    "pearl": "Enteral feeding may itself protect the gastric mucosa.",
+    "hardened": true
   },
   {
     "id": "SB046-07",
@@ -5642,24 +5648,25 @@
     "route": "instagram",
     "chapter": "Ch 46 · Surgical Critical Care",
     "topic": "Surgical Critical Care",
-    "stem": "Which measure reduces ventilator-associated pneumonia?",
+    "stem": "Which measure has good evidence for reducing ventilator-associated pneumonia?",
     "options": [
-      "Routine ventilator circuit changes",
-      "Head-of-bed elevation to 30–45 degrees",
-      "Lying flat",
-      "Prophylactic antibiotics for all"
+      "Changing ventilator circuits every 48 hours",
+      "Routine chlorhexidine mouthwash for all ICU patients",
+      "Early tracheostomy on day 4 for all ventilated patients",
+      "Endotracheal tubes with subglottic secretion drainage"
     ],
-    "answer": "B",
-    "reason": "Head-up positioning reduces aspiration.",
-    "explanation": "Other measures in the VAP bundle are daily sedation breaks, spontaneous breathing trials, oral care and subglottic secretion drainage.",
-    "pearl": "Wean from the ventilator as early as possible.",
-    "hook": "Ventilated patient. One simple thing cuts pneumonia.",
+    "answer": "D",
+    "reason": "Draining pooled secretions above the cuff cuts microaspiration and VAP.",
+    "explanation": "Subglottic secretion drainage reduces VAP in patients ventilated for more than 48–72 hours. Head-of-bed elevation, daily sedation breaks and early weaning also help. Circuits should be changed only when soiled or faulty.",
+    "pearl": "Chlorhexidine oral care cut VAP mainly after cardiac surgery, with a possible mortality signal in other patients.",
+    "hook": "Which VAP measure actually works?",
     "clues": [
-      "reduces"
+      "good evidence"
     ],
     "key_clue": "ventilator-associated pneumonia",
-    "trap": "D",
-    "takehome": "Head up 30–45 degrees,\ndaily sedation breaks and early weaning."
+    "trap": "B",
+    "takehome": "Subglottic secretion drainage cuts VAP.\nDon't change circuits routinely.",
+    "hardened": true
   },
   {
     "id": "SB046-08",
@@ -5667,17 +5674,18 @@
     "route": "telegram",
     "chapter": "Ch 46 · Surgical Critical Care",
     "topic": "Surgical Critical Care",
-    "stem": "Which bedside tool is used to screen for delirium in ventilated patients?",
+    "stem": "A ventilated surgical patient is CAM-ICU positive. Which change has evidence for reducing delirium?",
     "options": [
-      "MMSE",
-      "CAM-ICU",
-      "GCS",
-      "APACHE II"
+      "Dexmedetomidine instead of benzodiazepine sedation",
+      "Routine haloperidol",
+      "Lorazepam infusion for sedation",
+      "Physical restraints"
     ],
-    "answer": "B",
-    "reason": "CAM-ICU works in patients who cannot speak.",
-    "explanation": "It tests acute change, inattention, altered consciousness and disorganised thinking. Delirium prolongs ventilation and increases mortality. Minimise benzodiazepines, mobilise early and keep sleep cycles normal.",
-    "pearl": "Hypoactive delirium is easy to miss."
+    "answer": "A",
+    "reason": "Benzodiazepines increase delirium; dexmedetomidine was linked to less delirium in trials.",
+    "explanation": "MENDS and SEDCOM found less delirium with dexmedetomidine than with lorazepam or midazolam. Haloperidol did not shorten delirium in MIND-USA. The ABCDEF bundle (awakening, breathing trials, choice of sedation, delirium checks, early mobility, family) reduces delirium.",
+    "pearl": "CAM-ICU checks acute change, inattention, altered consciousness and disorganised thinking.",
+    "hardened": true
   },
   {
     "id": "SB046-09",
@@ -5685,17 +5693,18 @@
     "route": "telegram",
     "chapter": "Ch 46 · Surgical Critical Care",
     "topic": "Surgical Critical Care",
-    "stem": "What haemoglobin threshold for transfusion is recommended in most stable ICU patients?",
+    "stem": "In which stable ICU patient is a transfusion threshold of 7 g/dL NOT generally recommended?",
     "options": [
-      "7 g/dL",
-      "9 g/dL",
-      "10 g/dL",
-      "12 g/dL"
+      "Septic shock after initial resuscitation",
+      "Acute myocardial infarction with ongoing ischaemia",
+      "Upper GI bleed without ongoing haemorrhage",
+      "After elective abdominal surgery"
     ],
-    "answer": "A",
-    "reason": "The TRICC trial found restrictive transfusion at least as safe.",
-    "explanation": "A threshold of 7 g/dL is used for most critically ill patients. Higher thresholds may be used for active bleeding or acute coronary syndrome.",
-    "pearl": "Transfuse one unit and reassess."
+    "answer": "B",
+    "reason": "Patients with acute coronary syndrome are usually transfused at a higher threshold, around 8 g/dL or more.",
+    "explanation": "TRICC, TRISS (septic shock) and Villanueva (GI bleeding) support a threshold of 7 g/dL. Acute myocardial infarction is an exception; the MINT trial suggested a possible benefit of a more liberal strategy. Massive bleeding is guided by haemodynamics, not a number.",
+    "pearl": "One unit of red cells raises haemoglobin by about 1 g/dL in an average adult.",
+    "hardened": true
   },
   {
     "id": "SB046-10",
@@ -5703,17 +5712,18 @@
     "route": "telegram",
     "chapter": "Ch 46 · Surgical Critical Care",
     "topic": "Surgical Critical Care",
-    "stem": "How often should the need for central venous catheter be reviewed to reduce bloodstream infections?",
+    "stem": "Which central venous catheter site had the lowest rate of bloodstream infection in the 3SITES trial?",
     "options": [
-      "Weekly",
-      "Only when fever occurs",
-      "Daily, with prompt removal when not needed",
-      "Every 2 weeks with routine replacement"
+      "Femoral",
+      "Internal jugular",
+      "Subclavian",
+      "No difference between sites"
     ],
     "answer": "C",
-    "reason": "Each line-day adds infection risk.",
-    "explanation": "Insertion bundles include hand hygiene, full barrier precautions, chlorhexidine skin prep, subclavian site where suitable and avoiding the femoral site. Routine replacement of lines is not recommended.",
-    "pearl": "The best line is no line."
+    "reason": "Subclavian had the fewest infections and thromboses, at the cost of more pneumothoraces.",
+    "explanation": "In 3SITES (2015), subclavian catheters had lower rates of bloodstream infection and symptomatic deep vein thrombosis than jugular or femoral ones. Pneumothorax was more common with subclavian insertion. Daily review and prompt removal remain key to prevention.",
+    "pearl": "Ultrasound guidance reduces mechanical complications at all sites.",
+    "hardened": true
   },
   {
     "id": "SB048-01",
@@ -5721,24 +5731,25 @@
     "route": "instagram",
     "chapter": "Ch 48 · The Surgeon's Role in Disaster Management",
     "topic": "The Surgeon's Role in Disaster Management",
-    "stem": "In START triage, an adult who is breathing with a respiratory rate of 34 per minute is tagged as what?",
+    "stem": "In START triage, an adult cannot walk, breathes at 24 per minute, has a radial pulse and follows commands, but has an open femur fracture. What tag?",
     "options": [
       "Delayed (yellow)",
+      "Immediate (red)",
       "Minor (green)",
-      "Expectant (black)",
-      "Immediate (red)"
+      "Expectant (black)"
     ],
-    "answer": "D",
-    "reason": "A respiratory rate above 30 means immediate.",
-    "explanation": "START checks walking, breathing, rate above 30, radial pulse or capillary refill over 2 seconds, and ability to follow commands. Any abnormal finding makes the patient immediate.",
-    "pearl": "Triage takes under 60 seconds per patient.",
-    "hook": "Mass casualty. Breathing at 34 a minute. Which tag?",
+    "answer": "A",
+    "reason": "START uses only walking, breathing, perfusion and mental status; the injury itself does not change the tag.",
+    "explanation": "Immediate needs a respiratory rate over 30, an absent radial pulse or capillary refill over 2 seconds, or failure to follow commands. This patient passes all three checks but cannot walk, so is delayed. Patients are retriaged at the casualty clearing station.",
+    "pearl": "Remember RPM: Respiration 30, Perfusion 2, Mental status can do.",
+    "hook": "Open femur fracture. Red tag?",
     "clues": [
-      "START triage"
+      "cannot walk"
     ],
-    "key_clue": "respiratory rate of 34 per minute",
-    "trap": "A",
-    "takehome": "START: respiratory rate above 30 = Immediate (red)."
+    "key_clue": "has a radial pulse and follows commands",
+    "trap": "B",
+    "takehome": "START: RR over 30, no radial pulse or can't obey = red.\nThe injury itself doesn't decide the tag.",
+    "hardened": true
   },
   {
     "id": "SB048-02",
@@ -5746,17 +5757,18 @@
     "route": "telegram",
     "chapter": "Ch 48 · The Surgeon's Role in Disaster Management",
     "topic": "The Surgeon's Role in Disaster Management",
-    "stem": "In START triage, how are 'walking wounded' classified?",
+    "stem": "In JumpSTART paediatric triage, a child is not breathing after the airway is opened but has a pulse. What is the next step?",
     "options": [
-      "Immediate (red)",
-      "Minor (green)",
-      "Delayed (yellow)",
-      "Expectant (black)"
+      "Tag expectant (black)",
+      "Tag delayed (yellow)",
+      "Start full CPR",
+      "Give 5 rescue breaths"
     ],
-    "answer": "B",
-    "reason": "Anyone who can walk is tagged minor first.",
-    "explanation": "They are directed to a collection point and reassessed later, because some may deteriorate. This quickly clears the scene so attention goes to those who cannot move.",
-    "pearl": "Triage is repeated, not a one-time label."
+    "answer": "D",
+    "reason": "Children often arrest from breathing problems first; 5 rescue breaths can restart breathing.",
+    "explanation": "In JumpSTART, an apnoeic child with a palpable pulse gets 5 rescue breaths. If breathing starts, the child is tagged immediate; if not, expectant. In children, a respiratory rate under 15 or over 45 also means immediate.",
+    "pearl": "In adult START, apnoea after opening the airway means expectant straight away.",
+    "hardened": true
   },
   {
     "id": "SB048-03",
@@ -5782,24 +5794,25 @@
     "route": "instagram",
     "chapter": "Ch 48 · The Surgeon's Role in Disaster Management",
     "topic": "The Surgeon's Role in Disaster Management",
-    "stem": "What is the mechanism of a secondary blast injury?",
+    "stem": "After a bus bomb, a passenger with no external wounds becomes hypoxic with haemoptysis 3 hours later. Chest X-ray shows bilateral butterfly opacities. What is true?",
     "options": [
-      "Penetrating injury from flying fragments",
-      "Pressure wave damage to hollow organs",
-      "Body thrown against a fixed object",
-      "Burns and toxic inhalation"
+      "Intact eardrums would exclude it",
+      "Blast lung: limit fluids and airway pressures",
+      "This is a secondary blast injury",
+      "A normal first X-ray allows discharge"
     ],
-    "answer": "A",
-    "reason": "Secondary injury is caused by projectiles.",
-    "explanation": "Primary is the pressure wave, secondary is fragments, tertiary is the body being thrown, and quaternary covers burns, crush and toxic exposure. Secondary injuries are the most common.",
-    "pearl": "Fragment wounds may hide deep injuries.",
-    "hook": "Bomb blast injuries. What does secondary mean?",
+    "answer": "B",
+    "reason": "The pressure wave tears alveoli: blast lung. Treat it like a lung contusion, with lung-protective care.",
+    "explanation": "Blast lung is the commonest fatal primary blast injury in initial survivors and can appear hours later. Give oxygen, avoid excess fluids, use low-pressure ventilation if intubated, and watch for air embolism and pneumothorax. Enclosed spaces like buses magnify the blast wave.",
+    "pearl": "Ruptured eardrums mark exposure, but intact eardrums do not exclude blast lung.",
+    "hook": "No wounds after a bus bomb. Why so hypoxic?",
     "clues": [
-      "blast injury"
+      "no external wounds"
     ],
-    "key_clue": "secondary",
-    "trap": "B",
-    "takehome": "Primary: pressure wave. Secondary: fragments.\nTertiary: thrown. Quaternary: burns and the rest."
+    "key_clue": "bilateral butterfly opacities",
+    "trap": "A",
+    "takehome": "Blast lung can appear hours later.\nIntact eardrums don't exclude it.",
+    "hardened": true
   },
   {
     "id": "SB048-05",
@@ -5825,17 +5838,18 @@
     "route": "telegram",
     "chapter": "Ch 48 · The Surgeon's Role in Disaster Management",
     "topic": "The Surgeon's Role in Disaster Management",
-    "stem": "Which elements make up a hospital's surge capacity?",
+    "stem": "In a mass casualty event, what is the best role for the most experienced surgeon on arrival?",
     "options": [
-      "Speed, safety and sterility",
-      "Staff, stuff (supplies) and space",
-      "Surgeons, scanners and stretchers only",
-      "Security, signage and supervision"
+      "Act as triage officer at the entrance",
+      "Operate on the first critical patient",
+      "Run the intensive care unit",
+      "Brief the media"
     ],
-    "answer": "B",
-    "reason": "The '3 S' model describes surge capacity.",
-    "explanation": "Many add systems as a fourth S. Plans should include staff call-in, extra beds and supplies, and a clear command structure.",
-    "pearl": "Practise the plan with regular drills."
+    "answer": "A",
+    "reason": "Accurate triage by an experienced surgeon cuts over-triage and saves the most lives.",
+    "explanation": "Triage accuracy drives outcome in mass casualty events; over-triage swamps resources and raises mortality among the critically injured. An experienced surgeon, or emergency physician, best judges who needs immediate surgery. Damage control surgery keeps theatre time short so more patients get treated.",
+    "pearl": "Surge capacity rests on staff, stuff (supplies) and space.",
+    "hardened": true
   },
   {
     "id": "SB048-07",
@@ -5868,17 +5882,18 @@
     "route": "telegram",
     "chapter": "Ch 48 · The Surgeon's Role in Disaster Management",
     "topic": "The Surgeon's Role in Disaster Management",
-    "stem": "What system provides a standard command structure for hospitals during disasters?",
+    "stem": "After a radiological dispersal device, a victim has internal contamination with caesium-137. Which treatment speeds its elimination?",
     "options": [
-      "Hospital Incident Command System (HICS)",
-      "ATLS",
-      "Advanced Cardiac Life Support",
-      "Surgical Safety Checklist"
+      "Potassium iodide",
+      "Prussian blue",
+      "DTPA",
+      "Pralidoxime"
     ],
-    "answer": "A",
-    "reason": "HICS gives clear roles and lines of authority.",
-    "explanation": "It assigns an incident commander and sections for operations, planning, logistics and finance. Common terminology helps hospitals coordinate with other agencies.",
-    "pearl": "Each person should report to only one supervisor."
+    "answer": "B",
+    "reason": "Prussian blue binds caesium and thallium in the gut, interrupting enterohepatic recycling.",
+    "explanation": "Potassium iodide only protects the thyroid from radioactive iodine. DTPA chelates plutonium, americium and curium. External decontamination, mainly removing clothing and washing, removes most surface contamination.",
+    "pearl": "The lymphocyte count at 48 hours helps estimate the radiation dose received.",
+    "hardened": true
   },
   {
     "id": "SB048-09",
@@ -5886,17 +5901,18 @@
     "route": "telegram",
     "chapter": "Ch 48 · The Surgeon's Role in Disaster Management",
     "topic": "The Surgeon's Role in Disaster Management",
-    "stem": "After chemical exposure, what is the most effective first decontamination step?",
+    "stem": "A victim of a nerve agent attack has miosis, bronchorrhoea and bradycardia. What is the end point for repeated atropine doses?",
     "options": [
-      "Removing the victim's clothing",
-      "Washing with dilute bleach",
-      "Giving an antidote to all",
-      "Waiting for the toxin to be identified"
+      "Pupils return to normal size",
+      "Heart rate above 140 per minute",
+      "Dry bronchial secretions and easier breathing",
+      "Muscle fasciculations stop"
     ],
-    "answer": "A",
-    "reason": "Removing clothing removes most of the contaminant.",
-    "explanation": "Decontamination should happen before patients enter the hospital to protect staff. After undressing, victims are washed with plenty of water. Staff need appropriate protective equipment.",
-    "pearl": "Contaminated victims arriving by private car are a major risk."
+    "answer": "C",
+    "reason": "Atropine is titrated to drying of secretions and adequate ventilation.",
+    "explanation": "Atropine blocks muscarinic effects such as secretions, bronchospasm and bradycardia. It does not reverse nicotinic effects such as fasciculations and weakness, which need pralidoxime, given early before the enzyme bond ages. Miosis can persist for weeks and is not a guide.",
+    "pearl": "Benzodiazepines are given for seizures in nerve agent poisoning.",
+    "hardened": true
   },
   {
     "id": "SB048-10",
@@ -5904,17 +5920,18 @@
     "route": "telegram",
     "chapter": "Ch 48 · The Surgeon's Role in Disaster Management",
     "topic": "The Surgeon's Role in Disaster Management",
-    "stem": "What is the treatment for nerve agent poisoning?",
+    "stem": "A house-fire victim rescued from an enclosed room has a GCS of 9, lactate 12 mmol/L and normal SpO2. Besides 100% oxygen, what should be given?",
     "options": [
-      "Atropine and pralidoxime",
+      "Atropine",
+      "Methylene blue",
       "Naloxone",
-      "Hydroxocobalamin",
-      "Methylene blue"
+      "Hydroxocobalamin"
     ],
-    "answer": "A",
-    "reason": "Nerve agents inhibit acetylcholinesterase.",
-    "explanation": "Atropine blocks muscarinic effects such as secretions and bronchospasm, and is titrated to dry secretions. Pralidoxime reactivates the enzyme if given early. Benzodiazepines treat seizures.",
-    "pearl": "Remember SLUDGE: salivation, lacrimation, urination, defaecation, GI upset, emesis."
+    "answer": "D",
+    "reason": "Severe lactic acidosis after smoke inhalation suggests cyanide poisoning.",
+    "explanation": "Burning plastics release hydrogen cyanide, which blocks cytochrome oxidase and causes lactic acidosis. Hydroxocobalamin binds cyanide to form cyanocobalamin, which is excreted in urine. Pulse oximetry reads falsely normal in carbon monoxide poisoning, so check co-oximetry.",
+    "pearl": "Hydroxocobalamin turns the urine and skin red.",
+    "hardened": true
   },
   {
     "id": "SB049-01",
@@ -5922,24 +5939,25 @@
     "route": "instagram",
     "chapter": "Ch 49 · Transplantation Immunobiology and Immunosuppression",
     "topic": "Transplantation Immunobiology and Immunosuppression",
-    "stem": "A kidney graft turns cyanotic and mottled within minutes of reperfusion. What is the mechanism?",
+    "stem": "Minutes after reperfusion, a kidney graft turns mottled and soft despite a patent arterial anastomosis. What should be done?",
     "options": [
-      "T-cell mediated rejection",
-      "Calcineurin inhibitor toxicity",
-      "Recurrent original disease",
-      "Preformed recipient antibodies against donor ABO or HLA antigens"
+      "Pulse methylprednisolone and ATG",
+      "Plasmapheresis and IVIG",
+      "Remove the graft",
+      "Redo the arterial anastomosis"
     ],
-    "answer": "D",
-    "reason": "Hyperacute rejection is antibody mediated and immediate.",
-    "explanation": "Preformed antibodies bind graft endothelium and activate complement, causing thrombosis. It is prevented by ABO matching and a negative crossmatch, and the graft must be removed.",
-    "pearl": "Crossmatching has made hyperacute rejection rare.",
-    "hook": "The kidney turns blue on the table. Why?",
+    "answer": "C",
+    "reason": "This is hyperacute rejection from preformed antibodies; it is irreversible.",
+    "explanation": "Preformed anti-ABO or anti-HLA antibodies fix complement on the graft endothelium, causing thrombosis within minutes. No treatment rescues the kidney, so it is removed. ABO compatibility and a negative crossmatch before surgery prevent it.",
+    "pearl": "Hyperacute rejection is now very rare thanks to sensitive crossmatching.",
+    "hook": "Graft turns blue on the table. Can you save it?",
     "clues": [
-      "kidney graft turns cyanotic and mottled"
+      "Minutes after reperfusion"
     ],
-    "key_clue": "within minutes of reperfusion",
-    "trap": "A",
-    "takehome": "Hyperacute rejection: preformed antibodies (ABO or HLA).\nPrevented by crossmatching."
+    "key_clue": "mottled and soft",
+    "trap": "B",
+    "takehome": "Hyperacute rejection is irreversible: remove the graft.\nPrevent it with the crossmatch.",
+    "hardened": true
   },
   {
     "id": "SB049-02",
@@ -5947,17 +5965,18 @@
     "route": "telegram",
     "chapter": "Ch 49 · Transplantation Immunobiology and Immunosuppression",
     "topic": "Transplantation Immunobiology and Immunosuppression",
-    "stem": "Which cells chiefly mediate acute cellular rejection?",
+    "stem": "A kidney biopsy shows peritubular capillaritis and C4d staining, and donor-specific antibodies are present. What is the treatment?",
     "options": [
-      "Neutrophils",
-      "Eosinophils",
-      "T lymphocytes",
-      "Platelets"
+      "Plasmapheresis and IVIG",
+      "Pulse steroids alone",
+      "Reduce immunosuppression",
+      "Ganciclovir"
     ],
-    "answer": "C",
-    "reason": "Acute cellular rejection is a T-cell response to donor antigens.",
-    "explanation": "It occurs most often in the first months after transplant. Biopsy shows lymphocytic infiltration. Treatment is pulse steroids, with antithymocyte globulin for resistant rejection.",
-    "pearl": "Antibody-mediated rejection shows C4d deposition on biopsy."
+    "answer": "A",
+    "reason": "These are the Banff features of antibody-mediated rejection.",
+    "explanation": "Antibody-mediated rejection shows microvascular inflammation, C4d deposition and donor-specific antibodies. Treatment removes and blocks antibodies with plasmapheresis and IVIG, often with steroids and sometimes rituximab. T-cell mediated rejection, with tubulitis and interstitial infiltrate, responds to steroids.",
+    "pearl": "C4d-negative antibody-mediated rejection is also recognised in the Banff classification.",
+    "hardened": true
   },
   {
     "id": "SB049-03",
@@ -5965,17 +5984,18 @@
     "route": "telegram",
     "chapter": "Ch 49 · Transplantation Immunobiology and Immunosuppression",
     "topic": "Transplantation Immunobiology and Immunosuppression",
-    "stem": "How does tacrolimus suppress the immune response?",
+    "stem": "Which immunosuppressant binds FKBP-12 but inhibits mTOR rather than calcineurin?",
     "options": [
-      "It blocks mTOR",
-      "It binds FKBP-12 and inhibits calcineurin, reducing IL-2 production",
-      "It inhibits purine synthesis",
-      "It depletes B cells"
+      "Tacrolimus",
+      "Sirolimus",
+      "Ciclosporin",
+      "Mycophenolate"
     ],
     "answer": "B",
-    "reason": "Calcineurin inhibition prevents T-cell activation.",
-    "explanation": "Calcineurin normally activates NFAT, a transcription factor for IL-2. Ciclosporin works the same way through cyclophilin. Both are nephrotoxic, and drug levels must be monitored.",
-    "pearl": "Tacrolimus is the most widely used calcineurin inhibitor."
+    "reason": "Sirolimus and tacrolimus both bind FKBP-12, but the sirolimus complex blocks mTOR.",
+    "explanation": "The tacrolimus–FKBP-12 complex inhibits calcineurin, stopping IL-2 transcription. The sirolimus–FKBP-12 complex blocks mTOR, stopping the cell's response to IL-2 (G1 to S phase). Ciclosporin binds cyclophilin to inhibit calcineurin.",
+    "pearl": "Sirolimus is less nephrotoxic but impairs wound healing.",
+    "hardened": true
   },
   {
     "id": "SB049-04",
@@ -5983,24 +6003,25 @@
     "route": "instagram",
     "chapter": "Ch 49 · Transplantation Immunobiology and Immunosuppression",
     "topic": "Transplantation Immunobiology and Immunosuppression",
-    "stem": "Which immunosuppressant is associated with impaired wound healing and lymphocele formation?",
+    "stem": "A kidney recipient switched to sirolimus has a dry cough and bilateral ground-glass changes. Infection tests, including PCP, are negative. Next step?",
     "options": [
-      "Sirolimus",
-      "Tacrolimus",
-      "Basiliximab",
-      "Prednisolone at low doses"
+      "Add co-trimoxazole, continue sirolimus",
+      "Increase sirolimus for lung rejection",
+      "Empirical ganciclovir",
+      "Stop sirolimus, go back to a calcineurin inhibitor"
     ],
-    "answer": "A",
-    "reason": "mTOR inhibitors slow fibroblast proliferation.",
-    "explanation": "Sirolimus and everolimus inhibit mTOR. They are less nephrotoxic than calcineurin inhibitors but cause poor healing, lymphoceles, hyperlipidaemia and pneumonitis. They are often delayed until wounds have healed.",
-    "pearl": "mTOR inhibitors also have anti-tumour effects.",
-    "hook": "Transplant patient, wound won't heal. Which drug?",
+    "answer": "D",
+    "reason": "mTOR inhibitors cause a non-infectious pneumonitis that settles when the drug is stopped.",
+    "explanation": "Sirolimus and everolimus pneumonitis appears weeks to months after starting, often with higher trough levels. Infection must be excluded first. Stopping the drug usually leads to recovery; steroids are added in severe cases.",
+    "pearl": "mTOR inhibitors also cause mouth ulcers, proteinuria, lymphocele and poor wound healing.",
+    "hook": "Dry cough after switching to sirolimus. Infection?",
     "clues": [
-      "impaired wound healing"
+      "switched to sirolimus"
     ],
-    "key_clue": "lymphocele formation",
-    "trap": "B",
-    "takehome": "mTOR inhibitors (sirolimus, everolimus):\npoor wound healing and lymphoceles."
+    "key_clue": "Infection tests, including PCP, are negative",
+    "trap": "A",
+    "takehome": "Sirolimus pneumonitis: exclude infection,\nthen stop the drug.",
+    "hardened": true
   },
   {
     "id": "SB049-05",
@@ -6008,17 +6029,18 @@
     "route": "telegram",
     "chapter": "Ch 49 · Transplantation Immunobiology and Immunosuppression",
     "topic": "Transplantation Immunobiology and Immunosuppression",
-    "stem": "What is the target of basiliximab?",
+    "stem": "A highly sensitised recipient with a high panel-reactive antibody is having a deceased-donor kidney transplant. Which induction agent is preferred?",
     "options": [
-      "CD20",
-      "CD25 (IL-2 receptor alpha chain)",
-      "CD3",
-      "TNF-alpha"
+      "Basiliximab",
+      "Rabbit antithymocyte globulin",
+      "No induction",
+      "Rituximab alone"
     ],
     "answer": "B",
-    "reason": "Basiliximab blocks IL-2 signalling in activated T cells.",
-    "explanation": "It is used as induction therapy at transplantation. It does not deplete lymphocytes, unlike antithymocyte globulin or alemtuzumab.",
-    "pearl": "Rituximab targets CD20 on B cells."
+    "reason": "High-risk recipients get lymphocyte-depleting induction.",
+    "explanation": "Rabbit ATG depletes T cells and lowers acute rejection in recipients at high immunological risk. Basiliximab, an anti-CD25 (IL-2 receptor) antibody, is non-depleting and suits low-risk recipients. Alemtuzumab (anti-CD52) is another depleting option.",
+    "pearl": "ATG can cause cytokine release, fever and low platelets.",
+    "hardened": true
   },
   {
     "id": "SB049-06",
@@ -6069,17 +6091,18 @@
     "route": "telegram",
     "chapter": "Ch 49 · Transplantation Immunobiology and Immunosuppression",
     "topic": "Transplantation Immunobiology and Immunosuppression",
-    "stem": "How does mycophenolate mofetil work?",
+    "stem": "A young kidney recipient on tacrolimus, mycophenolate and prednisolone plans a pregnancy. Which change is needed?",
     "options": [
-      "It inhibits calcineurin",
-      "It binds IL-2 receptors",
-      "It blocks mTOR",
-      "It inhibits inosine monophosphate dehydrogenase, blocking purine synthesis in lymphocytes"
+      "Stop tacrolimus",
+      "Switch mycophenolate to azathioprine before conception",
+      "Stop prednisolone",
+      "No change; all are safe in pregnancy"
     ],
-    "answer": "D",
-    "reason": "Lymphocytes depend on the de novo purine pathway.",
-    "explanation": "Its main side effects are GI upset, leucopenia and teratogenicity. It is usually combined with a calcineurin inhibitor and steroids.",
-    "pearl": "Stop mycophenolate before pregnancy."
+    "answer": "B",
+    "reason": "Mycophenolate is teratogenic and must be stopped before conception.",
+    "explanation": "Mycophenolate causes miscarriage and malformations such as ear, lip and palate defects. It is replaced with azathioprine at least 6 weeks before conception. Tacrolimus and low-dose prednisolone are continued; mTOR inhibitors are also avoided.",
+    "pearl": "Pregnancy is usually advised at least a year after transplant, with stable graft function.",
+    "hardened": true
   },
   {
     "id": "SB049-09",
@@ -6148,17 +6171,18 @@
     "route": "telegram",
     "chapter": "Ch 51 · Surgery in Transplant Patients and in Patients With Portal Hypertension",
     "topic": "Surgery in Transplant Patients and in Patients With Portal Hypertension",
-    "stem": "Which variables are used to calculate the MELD score?",
+    "stem": "Which variable is NOT part of MELD 3.0?",
     "options": [
-      "Albumin, ascites and encephalopathy",
-      "Bilirubin, albumin and platelet count",
-      "Bilirubin, INR and creatinine (with sodium in MELD-Na)",
-      "AST, ALT and INR"
+      "Platelet count",
+      "Female sex",
+      "Serum sodium",
+      "Serum albumin"
     ],
-    "answer": "C",
-    "reason": "MELD uses objective laboratory values.",
-    "explanation": "MELD was first designed to predict survival after TIPS and is now used for liver allocation. A MELD above 15 before surgery predicts significant perioperative mortality.",
-    "pearl": "Child–Pugh includes subjective items: ascites and encephalopathy."
+    "answer": "A",
+    "reason": "MELD 3.0 adds sex and albumin to bilirubin, INR, creatinine and sodium.",
+    "explanation": "MELD 3.0, adopted in the US in 2023, adds female sex and albumin to MELD-Na to better predict waitlist mortality and reduce the disadvantage faced by women. Platelet count is not included. MELD also predicts surgical risk in cirrhotics.",
+    "pearl": "MELD 3.0 caps creatinine at 3.0 mg/dL, down from 4.0.",
+    "hardened": true
   },
   {
     "id": "SB051-03",
@@ -6184,24 +6208,25 @@
     "route": "instagram",
     "chapter": "Ch 51 · Surgery in Transplant Patients and in Patients With Portal Hypertension",
     "topic": "Surgery in Transplant Patients and in Patients With Portal Hypertension",
-    "stem": "What is the role of preoperative TIPS in a cirrhotic needing abdominal surgery?",
+    "stem": "A Child–Pugh B cirrhotic with refractory ascites has a symptomatic umbilical hernia with thinning skin. What is the best plan?",
     "options": [
-      "It lowers portal pressure and controls ascites before surgery in selected patients",
-      "It reverses liver failure completely",
-      "It is required before every cholecystectomy",
-      "It prevents hepatocellular carcinoma"
+      "Control ascites, considering TIPS, then elective repair",
+      "Watchful waiting until transplant",
+      "Urgent mesh repair now without treating the ascites",
+      "Repair only if it strangulates"
     ],
     "answer": "A",
-    "reason": "Lower portal pressure reduces bleeding and ascitic leak.",
-    "explanation": "Preoperative TIPS is used for selected patients with portal hypertension. It can worsen encephalopathy and liver function, so it is avoided in advanced liver failure.",
-    "pearl": "TIPS is a bridge, not a cure.",
-    "hook": "Cirrhotic needs surgery. Does a TIPS help?",
+    "reason": "Uncontrolled ascites drives rupture and recurrence; controlling it first makes elective repair safer.",
+    "explanation": "Watchful waiting carries a high risk of incarceration and rupture (Flood syndrome), with high emergency mortality. Elective repair after ascites control, with paracentesis, diuretics or TIPS in selected patients, has lower morbidity. Thinning or ulcerating skin is a sign of impending rupture.",
+    "pearl": "Emergency hernia surgery in cirrhosis carries several times the mortality of elective repair.",
+    "hook": "Cirrhotic with a thinning umbilical hernia. Wait or fix?",
     "clues": [
-      "cirrhotic needing abdominal surgery"
+      "refractory ascites"
     ],
-    "key_clue": "preoperative TIPS",
+    "key_clue": "thinning skin",
     "trap": "B",
-    "takehome": "Preoperative TIPS lowers portal pressure and ascites\nin selected cirrhotics."
+    "takehome": "Cirrhotic umbilical hernia: control ascites,\nthen repair electively. Don't wait for rupture.",
+    "hardened": true
   },
   {
     "id": "SB051-05",
@@ -6227,17 +6252,18 @@
     "route": "telegram",
     "chapter": "Ch 51 · Surgery in Transplant Patients and in Patients With Portal Hypertension",
     "topic": "Surgery in Transplant Patients and in Patients With Portal Hypertension",
-    "stem": "Why may perforated viscus be missed in a transplant recipient?",
+    "stem": "A kidney recipient on immunosuppression recovers from sigmoid diverticulitis with an abscess drained percutaneously. What is usually advised?",
     "options": [
-      "Transplant patients have no peritoneum",
-      "Pain is always worse in transplant patients",
-      "Free gas is never seen on X-ray",
-      "Immunosuppression blunts fever and peritoneal signs"
+      "No follow-up; treat any recurrence medically",
+      "Consider elective sigmoid resection",
+      "Lifelong antibiotics",
+      "Stop all immunosuppression"
     ],
-    "answer": "D",
-    "reason": "Steroids and other drugs suppress inflammation.",
-    "explanation": "Abdominal pain in a transplant patient warrants early imaging. Diverticulitis and CMV colitis are common causes of perforation. Delayed diagnosis carries high mortality.",
-    "pearl": "Have a low threshold for CT in transplant patients."
+    "answer": "B",
+    "reason": "Immunosuppressed patients have a higher risk of recurrent complicated disease and death.",
+    "explanation": "Immunosuppression blunts fever and peritoneal signs, so perforation presents late with high mortality. After complicated diverticulitis, elective resection is considered more readily in transplant recipients. Steroids also raise the risk of free perforation.",
+    "pearl": "CT is used early in transplant recipients with abdominal pain, because signs are unreliable.",
+    "hardened": true
   },
   {
     "id": "SB051-07",
@@ -6245,24 +6271,25 @@
     "route": "instagram",
     "chapter": "Ch 51 · Surgery in Transplant Patients and in Patients With Portal Hypertension",
     "topic": "Surgery in Transplant Patients and in Patients With Portal Hypertension",
-    "stem": "Which immunosuppressant is most often switched before elective surgery because of wound complications?",
+    "stem": "Three days after starting clarithromycin, a kidney recipient on tacrolimus has tremor, hyperkalaemia and a rising creatinine. What is the cause?",
     "options": [
-      "Sirolimus",
-      "Tacrolimus",
-      "Mycophenolate",
-      "Prednisolone"
+      "Acute cellular rejection",
+      "Tacrolimus toxicity from CYP3A4 inhibition",
+      "BK virus nephropathy",
+      "Transplant renal artery stenosis"
     ],
-    "answer": "A",
-    "reason": "mTOR inhibitors impair wound healing.",
-    "explanation": "Switching to a calcineurin inhibitor several weeks before surgery reduces dehiscence, hernia and lymphocele. Changes should be made with the transplant team.",
-    "pearl": "Always involve the transplant team in perioperative drug changes.",
-    "hook": "Transplant patient for elective surgery. Which drug to switch?",
+    "answer": "B",
+    "reason": "Clarithromycin blocks CYP3A4, so tacrolimus levels rise sharply.",
+    "explanation": "Macrolides, azole antifungals, diltiazem and grapefruit raise tacrolimus levels; rifampicin, phenytoin and carbamazepine lower them. Toxicity causes tremor, hyperkalaemia, hypertension and afferent arteriolar constriction. Check a trough level and adjust the dose.",
+    "pearl": "Azithromycin has far less effect on CYP3A4 than clarithromycin.",
+    "hook": "New antibiotic, new tremor. What happened?",
     "clues": [
-      "elective surgery"
+      "starting clarithromycin"
     ],
-    "key_clue": "wound complications",
-    "trap": "B",
-    "takehome": "Switch sirolimus before elective surgery\nto cut wound problems."
+    "key_clue": "tremor, hyperkalaemia",
+    "trap": "A",
+    "takehome": "Clarithromycin, azoles, diltiazem raise tacrolimus.\nRifampicin lowers it. Check the trough.",
+    "hardened": true
   },
   {
     "id": "SB051-08",
@@ -6324,24 +6351,25 @@
     "route": "instagram",
     "chapter": "Ch 52 · Kidney Transplantation",
     "topic": "Kidney Transplantation",
-    "stem": "To which vessels is the renal artery of a kidney transplant usually anastomosed?",
+    "stem": "A 12 kg child receives an adult deceased-donor kidney. Where are the graft vessels usually anastomosed?",
     "options": [
-      "Aorta",
-      "Common femoral artery",
-      "External iliac artery",
-      "Inferior mesenteric artery"
+      "Common iliac vessels, extraperitoneally",
+      "External iliac vessels, extraperitoneally",
+      "Aorta and IVC, through a transperitoneal approach",
+      "Splenic artery and left renal vein"
     ],
     "answer": "C",
-    "reason": "The external iliac artery is accessible in the extraperitoneal iliac fossa.",
-    "explanation": "The renal vein is joined to the external iliac vein. The ureter is implanted into the bladder over a stent using an extravesical technique.",
-    "pearl": "The right iliac fossa is often chosen because the iliac vein is more superficial.",
-    "hook": "New kidney in the iliac fossa. Plumbed into what?",
+    "reason": "A small child's iliac vessels are too small for an adult kidney's inflow and outflow.",
+    "explanation": "In adults and larger children the graft goes extraperitoneally in the iliac fossa onto the external iliac vessels. In small children, usually under about 15–20 kg, the aorta and IVC are used, often through a midline transperitoneal approach. Fluids keep the child's central venous pressure high at reperfusion.",
+    "pearl": "An adult kidney can take a large share of a small child's cardiac output at reperfusion.",
+    "hook": "Adult kidney into a 12 kg child. Where does it plug in?",
     "clues": [
-      "kidney transplant"
+      "12 kg child"
     ],
-    "key_clue": "renal artery",
-    "trap": "A",
-    "takehome": "Renal artery to external iliac artery,\nvein to external iliac vein."
+    "key_clue": "adult deceased-donor kidney",
+    "trap": "B",
+    "takehome": "Small child, adult kidney: aorta and IVC.\nAdults: external iliac vessels.",
+    "hardened": true
   },
   {
     "id": "SB052-02",
@@ -6349,17 +6377,18 @@
     "route": "telegram",
     "chapter": "Ch 52 · Kidney Transplantation",
     "topic": "Kidney Transplantation",
-    "stem": "How is delayed graft function defined after kidney transplant?",
+    "stem": "Which factor most increases the risk of delayed graft function after kidney transplant?",
     "options": [
-      "Need for dialysis within the first week",
-      "Creatinine above 2 mg/dL at 1 year",
-      "Biopsy-proven rejection",
-      "Urine output under 2 L/day"
+      "Living related donor",
+      "HLA-identical sibling donor",
+      "Donation after circulatory death with long cold ischaemia",
+      "Young brain-dead donor with short cold ischaemia"
     ],
-    "answer": "A",
-    "reason": "Delayed graft function is defined by dialysis requirement.",
-    "explanation": "It is more common with deceased donors, long cold ischaemia and donation after circulatory death. Most grafts recover, but it raises rejection risk and lowers long-term graft survival.",
-    "pearl": "Biopsy if function does not recover by 7–10 days."
+    "answer": "C",
+    "reason": "Warm ischaemia during DCD retrieval plus long cold storage injures the tubules.",
+    "explanation": "Delayed graft function, usually defined as needing dialysis in the first week, is commoner with DCD donors, extended-criteria donors and cold ischaemia beyond about 18–24 hours. Machine perfusion reduces it. It is linked to more rejection and poorer long-term graft survival.",
+    "pearl": "Every extra hour of cold ischaemia adds to the risk of delayed graft function.",
+    "hardened": true
   },
   {
     "id": "SB052-03",
@@ -6393,24 +6422,25 @@
     "route": "instagram",
     "chapter": "Ch 52 · Kidney Transplantation",
     "topic": "Kidney Transplantation",
-    "stem": "Where do most urinary leaks occur after kidney transplant?",
+    "stem": "On day 5 after a kidney transplant, drain output rises. Drain fluid creatinine is 25 times the serum level. What is the first step?",
     "options": [
-      "At the renal pelvis",
-      "From the native kidney",
-      "At the urethra",
-      "At the ureteroneocystostomy"
+      "Laparoscopic peritoneal fenestration",
+      "Start a loop diuretic and observe",
+      "Immediate transplant nephrectomy",
+      "Reinsert a urinary catheter to decompress the bladder"
     ],
     "answer": "D",
-    "reason": "The distal ureter has a fragile blood supply.",
-    "explanation": "The ureter depends on blood from the renal artery, so distal ischaemia causes leaks and strictures. Management is drainage with a catheter and stent, with surgical revision if needed.",
-    "pearl": "Preserve the tissue around the lower pole of the graft to protect ureteric blood flow.",
-    "hook": "Urine leak after a kidney transplant. Where?",
+    "reason": "High drain creatinine means a urine leak; bladder decompression lets small leaks seal.",
+    "explanation": "Most urine leaks come from the ureteroneocystostomy in the first weeks. Start with a bladder catheter; if the leak persists, a percutaneous nephrostomy and ureteric stent, then surgical repair or reimplantation. A lymphocele has fluid creatinine equal to serum.",
+    "pearl": "Distal ureteric ischaemia is a common cause, as the transplant ureter relies on the renal artery alone.",
+    "hook": "Drain creatinine 25 times serum. Urine or lymph?",
     "clues": [
-      "after kidney transplant"
+      "day 5 after a kidney transplant"
     ],
-    "key_clue": "urinary leaks",
+    "key_clue": "25 times the serum level",
     "trap": "A",
-    "takehome": "Leaks occur at the ureteroneocystostomy:\nthe distal ureter has the poorest blood supply."
+    "takehome": "Drain creatinine far above serum = urine leak.\nEqual to serum = lymphocele.",
+    "hardened": true
   },
   {
     "id": "SB052-05",
@@ -6454,24 +6484,25 @@
     "route": "instagram",
     "chapter": "Ch 52 · Kidney Transplantation",
     "topic": "Kidney Transplantation",
-    "stem": "How is BK virus nephropathy in a kidney transplant recipient managed?",
+    "stem": "A year after kidney transplant, creatinine slowly rises. Biopsy shows tubulointerstitial inflammation with SV40-positive tubular nuclei. What next?",
     "options": [
-      "Increase tacrolimus",
       "Reduce immunosuppression",
+      "Pulse steroids for acute rejection",
       "Start ganciclovir",
-      "Graft nephrectomy"
+      "Increase tacrolimus target levels"
     ],
-    "answer": "B",
-    "reason": "No antiviral is reliably effective against BK virus.",
-    "explanation": "BK polyomavirus causes interstitial nephritis that mimics rejection. Screening for BK viraemia allows early dose reduction, but rejection risk rises when immunosuppression is lowered.",
-    "pearl": "Biopsy with SV40 staining confirms the diagnosis.",
-    "hook": "BK virus in the graft. What's the fix?",
+    "answer": "A",
+    "reason": "SV40 staining confirms BK polyomavirus nephropathy, which is treated by lowering immunosuppression.",
+    "explanation": "BK nephropathy mimics rejection on light microscopy, so SV40 staining is key. There is no proven antiviral; reducing the antimetabolite and calcineurin inhibitor lets immunity clear the virus. Screening blood BK PCR in the first year catches it early.",
+    "pearl": "Decoy cells in the urine are a clue to BK replication.",
+    "hook": "Looks like rejection on biopsy. But is it?",
     "clues": [
-      "kidney transplant recipient"
+      "creatinine slowly rises"
     ],
-    "key_clue": "BK virus nephropathy",
-    "trap": "C",
-    "takehome": "BK nephropathy: reduce immunosuppression.\nNo reliable antiviral."
+    "key_clue": "SV40-positive tubular nuclei",
+    "trap": "B",
+    "takehome": "BK nephropathy: SV40 stain positive.\nReduce immunosuppression, don't add steroids.",
+    "hardened": true
   },
   {
     "id": "SB052-08",
@@ -6479,17 +6510,18 @@
     "route": "telegram",
     "chapter": "Ch 52 · Kidney Transplantation",
     "topic": "Kidney Transplantation",
-    "stem": "What is the most common malignancy after solid organ transplantation?",
+    "stem": "A kidney recipient has fever, weight loss and a jejunal mass. Biopsy shows an EBV-positive B-cell lymphoma. What is the first step?",
     "options": [
-      "Colorectal cancer",
-      "Breast cancer",
-      "Prostate cancer",
-      "Non-melanoma skin cancer, especially squamous cell carcinoma"
+      "Increase tacrolimus",
+      "Ganciclovir alone",
+      "Graft nephrectomy",
+      "Reduce immunosuppression"
     ],
     "answer": "D",
-    "reason": "Immunosuppression increases skin cancer many times over.",
-    "explanation": "Squamous cell carcinoma outnumbers basal cell carcinoma in transplant recipients, reversing the usual ratio. Sun protection and annual skin checks are recommended. mTOR inhibitors can lower recurrence.",
-    "pearl": "Post-transplant lymphoproliferative disorder is linked to EBV."
+    "reason": "Post-transplant lymphoproliferative disorder first responds to reduced immunosuppression.",
+    "explanation": "PTLD is mostly EBV-driven B-cell proliferation, highest in EBV-seronegative recipients of seropositive organs. Reducing immunosuppression is the first step, followed by rituximab and then chemotherapy if needed. Bowel lesions can perforate or bleed and may need resection.",
+    "pearl": "Non-melanoma skin cancer is the commonest malignancy after solid organ transplant.",
+    "hardened": true
   },
   {
     "id": "SB052-09",
@@ -6533,24 +6565,25 @@
     "route": "instagram",
     "chapter": "Ch 53 · Liver Transplantation",
     "topic": "Liver Transplantation",
-    "stem": "What is currently the most common indication for liver transplantation in the United States?",
+    "stem": "First presentation of severe alcohol-associated hepatitis, not responding to steroids (Lille 0.6), with strong family support. What is the view on transplant?",
     "options": [
-      "Hepatitis C cirrhosis",
-      "Primary biliary cholangitis",
-      "Acute paracetamol overdose",
-      "Alcohol-associated liver disease"
+      "Never without 6 months' abstinence",
+      "Early transplant in selected patients",
+      "Only after a second steroid course",
+      "Contraindicated by alcohol use disorder"
     ],
-    "answer": "D",
-    "reason": "Alcohol has overtaken hepatitis C since direct-acting antivirals.",
-    "explanation": "Effective hepatitis C treatment reduced HCV listings. Metabolic dysfunction-associated steatotic liver disease is rising fast. Selected patients with severe alcohol-associated hepatitis are transplanted early.",
-    "pearl": "Hepatitis B and C both respond to antiviral therapy now.",
-    "hook": "Top reason for liver transplant in the US now?",
+    "answer": "B",
+    "reason": "Selected steroid non-responders have much better survival with early transplant.",
+    "explanation": "Without transplant, steroid non-responders with severe alcoholic hepatitis have high 6-month mortality. Studies since 2011 show good survival and acceptable relapse rates with early transplant in selected first presentations with strong support. The rigid 6-month rule is no longer absolute.",
+    "pearl": "A Lille score above 0.45 at day 7 means steroid non-response.",
+    "hook": "Alcoholic hepatitis, steroids failed. Transplant?",
     "clues": [
-      "United States"
+      "First presentation"
     ],
-    "key_clue": "most common indication",
+    "key_clue": "Lille 0.6",
     "trap": "A",
-    "takehome": "Alcohol-associated liver disease has overtaken hepatitis C\nas the top US indication."
+    "takehome": "Severe alcoholic hepatitis, steroid non-responder:\nearly transplant in selected patients.",
+    "hardened": true
   },
   {
     "id": "SB053-02",
@@ -6558,17 +6591,18 @@
     "route": "telegram",
     "chapter": "Ch 53 · Liver Transplantation",
     "topic": "Liver Transplantation",
-    "stem": "Which patients with hepatocellular carcinoma meet the Milan criteria?",
+    "stem": "A cirrhotic has 3 HCC nodules of 2.0, 2.5 and 3.4 cm without vascular invasion. How do the transplant criteria apply?",
     "options": [
-      "Single tumour up to 10 cm",
-      "Single tumour 5 cm or less, or up to 3 tumours each 3 cm or less, with no vascular invasion",
-      "Any number of tumours under 2 cm",
-      "Tumours with portal vein invasion if under 5 cm"
+      "Outside Milan but within UCSF criteria",
+      "Within Milan criteria",
+      "Outside both Milan and UCSF",
+      "Within Milan if AFP is below 1000"
     ],
-    "answer": "B",
-    "reason": "Milan criteria predict about 75% five-year survival after transplant.",
-    "explanation": "Extrahepatic spread and macrovascular invasion are contraindications. Down-staging with locoregional therapy can bring some patients within criteria.",
-    "pearl": "Within Milan, transplant results match non-cancer indications."
+    "answer": "A",
+    "reason": "Milan allows up to 3 nodules only if each is 3 cm or less; UCSF allows up to 4.5 cm with a total of 8 cm.",
+    "explanation": "Milan: a single tumour 5 cm or less, or up to 3 tumours each 3 cm or less, with no vascular invasion or spread. UCSF: a single tumour 6.5 cm or less, or up to 3 tumours with the largest 4.5 cm or less and a total of 8 cm or less. Here the largest is 3.4 cm and the total 7.9 cm.",
+    "pearl": "Downstaging with locoregional therapy can bring patients within Milan.",
+    "hardened": true
   },
   {
     "id": "SB053-03",
@@ -6594,24 +6628,25 @@
     "route": "instagram",
     "chapter": "Ch 53 · Liver Transplantation",
     "topic": "Liver Transplantation",
-    "stem": "Why does hepatic artery thrombosis after liver transplant cause biliary necrosis?",
+    "stem": "Months after liver transplant, a patient has recurrent cholangitis and multiple strictures away from the anastomosis. Doppler shows no hepatic arterial flow. What is the cause?",
     "options": [
-      "The portal vein supplies the bile ducts",
-      "The donor bile ducts depend only on the hepatic artery",
-      "Bile becomes infected",
-      "Tacrolimus is toxic to bile ducts"
+      "Recurrent primary sclerosing cholangitis",
+      "Chronic rejection",
+      "Late hepatic artery thrombosis",
+      "Anastomotic stricture"
     ],
-    "answer": "B",
-    "reason": "There is no collateral arterial supply after transplant.",
-    "explanation": "In the native liver collaterals exist, but the transplanted liver depends on the anastomosed hepatic artery. Ischaemia causes bile leaks, strictures and abscesses.",
-    "pearl": "Unexplained bile leak after transplant: check the hepatic artery.",
-    "hook": "Hepatic artery clots after transplant. Why do bile ducts die?",
+    "answer": "C",
+    "reason": "The donor bile ducts depend only on the hepatic artery, so arterial loss causes ischaemic strictures.",
+    "explanation": "Late hepatic artery thrombosis often presents with biliary problems rather than graft failure: non-anastomotic strictures, bilomas and cholangitis. Collaterals may keep the liver alive but not the ducts. Many patients eventually need retransplantation.",
+    "pearl": "Early hepatic artery thrombosis usually causes graft failure or bile leak and needs urgent revascularisation or retransplant.",
+    "hook": "Strictures everywhere after liver transplant. Why?",
     "clues": [
-      "after liver transplant"
+      "recurrent cholangitis"
     ],
-    "key_clue": "hepatic artery thrombosis",
+    "key_clue": "no hepatic arterial flow",
     "trap": "A",
-    "takehome": "Donor bile ducts rely only on the hepatic artery.\nUnexplained bile leak: check the artery."
+    "takehome": "Donor bile ducts live on the hepatic artery.\nHAT → ischaemic strictures and cholangitis.",
+    "hardened": true
   },
   {
     "id": "SB053-05",
@@ -6655,24 +6690,25 @@
     "route": "instagram",
     "chapter": "Ch 53 · Liver Transplantation",
     "topic": "Liver Transplantation",
-    "stem": "What is the most common complication of the biliary anastomosis after liver transplant?",
+    "stem": "Six months after liver transplant with a duct-to-duct anastomosis, a patient has a short anastomotic stricture. What is first-line treatment?",
     "options": [
-      "Anastomotic stricture",
-      "Bile leak at the cystic duct",
-      "Gallstones",
-      "Cholangiocarcinoma"
+      "Roux-en-Y hepaticojejunostomy",
+      "Long-term ursodeoxycholic acid alone",
+      "Retransplantation",
+      "ERCP with balloon dilatation and stents"
     ],
-    "answer": "A",
-    "reason": "Biliary complications are the commonest technical problem after transplant.",
-    "explanation": "Strictures are treated with ERCP and stenting. Non-anastomotic strictures are linked to ischaemia and are harder to treat.",
-    "pearl": "Biliary complications are called the Achilles heel of liver transplant.",
-    "hook": "Liver transplant's weak spot. Which bile duct problem?",
+    "answer": "D",
+    "reason": "Endoscopic dilatation with multiple stents resolves most anastomotic strictures.",
+    "explanation": "Anastomotic stricture is the commonest biliary complication after liver transplant. ERCP with dilatation and multiple plastic stents or a covered metal stent succeeds in most. Hepaticojejunostomy is kept for failures; percutaneous access is used after a Roux-en-Y reconstruction.",
+    "pearl": "Non-anastomotic strictures respond far less well to endoscopy than anastomotic ones.",
+    "hook": "Anastomotic stricture after liver transplant. Knife or scope?",
     "clues": [
-      "after liver transplant"
+      "duct-to-duct anastomosis"
     ],
-    "key_clue": "biliary anastomosis",
-    "trap": "B",
-    "takehome": "Anastomotic stricture is the commonest biliary complication.\nTreat with ERCP and stenting."
+    "key_clue": "short anastomotic stricture",
+    "trap": "A",
+    "takehome": "Post-transplant anastomotic stricture:\nERCP, dilatation and stents first.",
+    "hardened": true
   },
   {
     "id": "SB053-08",
@@ -6698,17 +6734,18 @@
     "route": "telegram",
     "chapter": "Ch 53 · Liver Transplantation",
     "topic": "Liver Transplantation",
-    "stem": "How do patients with hepatocellular carcinoma within criteria receive priority on the transplant list?",
+    "stem": "An HCC patient within Milan criteria has an AFP of 1500 ng/mL. What do US listing rules require before MELD exception points?",
     "options": [
-      "MELD exception points",
-      "Child–Pugh score alone",
-      "Waiting time alone",
-      "Age-based priority"
+      "Nothing; AFP does not matter",
+      "Locoregional treatment bringing AFP below 500 ng/mL",
+      "AFP must fall to normal",
+      "Living donor transplant only"
     ],
-    "answer": "A",
-    "reason": "MELD underestimates the risk of tumour progression.",
-    "explanation": "Exception points reflect the risk of dropping off the list from tumour growth. Locoregional therapy such as TACE is used as a bridge.",
-    "pearl": "Bridge therapy keeps patients within criteria."
+    "answer": "B",
+    "reason": "An AFP above 1000 signals aggressive biology and high recurrence after transplant.",
+    "explanation": "Under UNOS rules, an AFP above 1000 ng/mL must fall below 500 ng/mL with locoregional therapy before standard HCC exception points are given. A very high AFP predicts microvascular invasion and recurrence. HCC exception points start only after a 6-month wait from listing.",
+    "pearl": "The French AFP model combines size, number and AFP to predict recurrence.",
+    "hardened": true
   },
   {
     "id": "SB053-10",
@@ -6734,24 +6771,25 @@
     "route": "instagram",
     "chapter": "Ch 54 · Pancreas Transplantation",
     "topic": "Pancreas Transplantation",
-    "stem": "What is the most common type of pancreas transplant?",
+    "stem": "On day 2 after simultaneous pancreas–kidney transplant, glucose suddenly rises and the graft is tender. Doppler shows no flow in the graft vein. What is the diagnosis?",
     "options": [
-      "Pancreas transplant alone",
-      "Pancreas after kidney transplant",
-      "Simultaneous pancreas–kidney transplant",
-      "Islet transplant"
+      "Graft venous thrombosis",
+      "Acute rejection",
+      "Graft pancreatitis",
+      "Duodenal stump leak"
     ],
-    "answer": "C",
-    "reason": "Most recipients have type 1 diabetes with end-stage kidney disease.",
-    "explanation": "SPK has the best pancreas graft survival, partly because kidney rejection can be used as a marker. It also improves survival compared with kidney transplant alone in suitable patients.",
-    "pearl": "Kidney creatinine is a surrogate marker of pancreas rejection in SPK.",
-    "hook": "Pancreas transplant. Which type is commonest?",
+    "answer": "A",
+    "reason": "Graft thrombosis is the commonest cause of early pancreas graft loss.",
+    "explanation": "The pancreas is a low-flow organ, so thrombosis is a leading technical cause of graft loss, usually in the first week. Sudden hyperglycaemia, graft tenderness and absent venous flow suggest it. Most need graft pancreatectomy; some early cases are salvaged by thrombectomy.",
+    "pearl": "In SPK recipients, a rising creatinine is often the first marker of rejection.",
+    "hook": "Day 2 after SPK, glucose shoots up. Why?",
     "clues": [
-      "pancreas transplant"
+      "suddenly rises"
     ],
-    "key_clue": "most common type",
-    "trap": "A",
-    "takehome": "Simultaneous pancreas–kidney (SPK) is the commonest\nand has the best graft survival."
+    "key_clue": "no flow in the graft vein",
+    "trap": "B",
+    "takehome": "Early pancreas graft loss: think thrombosis.\nThe pancreas is a low-flow organ.",
+    "hardened": true
   },
   {
     "id": "SB054-02",
@@ -9455,24 +9493,25 @@
     "route": "instagram",
     "chapter": "Ch 69 · Plastic Surgical Considerations in Cancer Surgery",
     "topic": "Plastic Surgical Considerations in Cancer Surgery",
-    "stem": "Which free flap is the workhorse for autologous breast reconstruction while sparing the rectus muscle?",
+    "stem": "A slim woman wants autologous breast reconstruction but has too little abdominal tissue for a DIEP flap. Which free flap is a common alternative?",
     "options": [
-      "DIEP flap",
-      "Latissimus dorsi flap",
-      "Gracilis flap",
-      "Pedicled TRAM flap"
+      "Pedicled TRAM flap",
+      "Profunda artery perforator (PAP) flap",
+      "Free fibula flap",
+      "Radial forearm flap"
     ],
-    "answer": "A",
-    "reason": "DIEP takes skin and fat on perforators and leaves the rectus intact.",
-    "explanation": "The DIEP flap uses the deep inferior epigastric vessels and their perforators. Because the muscle is left behind, abdominal weakness and hernia are less common than after a TRAM flap. It is usually joined to the internal mammary vessels.",
-    "pearl": "Internal mammary vessels are the usual recipients.",
-    "hook": "Breast rebuilt from belly fat. Which flap spares the muscle?",
+    "answer": "B",
+    "reason": "The posterior thigh gives soft, well-hidden tissue on profunda femoris perforators.",
+    "explanation": "When the abdomen is unsuitable, thigh flaps (PAP or transverse upper gracilis) or gluteal artery perforator flaps are options. A pedicled TRAM also needs abdominal tissue and sacrifices rectus. The latissimus dorsi often needs an implant to add volume.",
+    "pearl": "DIEP spares the rectus muscle and is the workhorse when abdominal tissue is enough.",
+    "hook": "Not enough tummy for a DIEP. Where next?",
     "clues": [
-      "autologous breast reconstruction"
+      "slim woman"
     ],
-    "key_clue": "sparing the rectus muscle",
-    "trap": "D",
-    "takehome": "DIEP flap: abdominal skin and fat on perforators,\nrectus muscle left intact."
+    "key_clue": "too little abdominal tissue",
+    "trap": "A",
+    "takehome": "No abdominal donor site? Use the thigh:\nPAP or TUG flaps.",
+    "hardened": true
   },
   {
     "id": "SB069-02",
@@ -9580,24 +9619,25 @@
     "route": "instagram",
     "chapter": "Ch 69 · Plastic Surgical Considerations in Cancer Surgery",
     "topic": "Plastic Surgical Considerations in Cancer Surgery",
-    "stem": "Which finding suggests arterial insufficiency of a free flap?",
+    "stem": "Which is the commonest cause of free flap failure, and when does it usually happen?",
     "options": [
-      "Warm pink flap with mild swelling",
-      "Pale, cool flap with slow capillary refill",
-      "Purple flap with brisk dark bleeding",
-      "Refill under 2 seconds on pressure"
+      "Arterial thrombosis, after the first week",
+      "Infection, in the second week",
+      "Venous thrombosis, within the first 48 hours",
+      "Haematoma, after 2 weeks"
     ],
-    "answer": "B",
-    "reason": "No inflow means a pale, cold flap that barely bleeds.",
-    "explanation": "Arterial failure makes the flap pale and cool, with slow or absent refill and little bleeding on pinprick. Venous failure gives the opposite picture: purple, swollen and bleeding dark blood. Both need urgent re-exploration.",
-    "pearl": "Pale means arterial; purple means venous.",
-    "hook": "Pale flap or purple flap. Which one is arterial?",
+    "answer": "C",
+    "reason": "Venous thrombosis is commoner than arterial, and most pedicle thromboses occur in the first 24–48 hours.",
+    "explanation": "Close monitoring in the first 2 days catches most problems while salvage is still possible. Early return to theatre salvages many flaps; salvage falls sharply with delay. Venous congestion shows as a purple, swollen flap with brisk dark bleeding.",
+    "pearl": "Arterial failure: a pale, cool flap with slow refill and no bleeding on pinprick.",
+    "hook": "Most free flaps fail the same way. Which?",
     "clues": [
-      "free flap"
+      "free flap failure"
     ],
-    "key_clue": "arterial insufficiency",
-    "trap": "C",
-    "takehome": "Pale, cool, slow refill: arterial failure.\nPurple and congested: venous failure."
+    "key_clue": "commonest cause",
+    "trap": "A",
+    "takehome": "Free flap failure: mostly venous thrombosis,\nmostly in the first 48 hours.",
+    "hardened": true
   },
   {
     "id": "SB069-07",
@@ -9655,24 +9695,25 @@
     "route": "instagram",
     "chapter": "Ch 69 · Plastic Surgical Considerations in Cancer Surgery",
     "topic": "Plastic Surgical Considerations in Cancer Surgery",
-    "stem": "Which skin graft shows the most secondary contraction as it heals?",
+    "stem": "Which skin graft shows the most primary contraction immediately after harvest?",
     "options": [
-      "Composite graft",
-      "Full-thickness graft",
+      "Thin split-thickness graft",
       "Thick split-thickness graft",
-      "Thin split-thickness graft"
+      "Cultured epidermal autograft",
+      "Full-thickness graft"
     ],
     "answer": "D",
-    "reason": "Less dermis means more contraction during healing.",
-    "explanation": "Primary contraction is the immediate recoil after harvest and is greatest in full-thickness grafts because of their elastin. Secondary contraction happens as the wound heals and is greatest in thin split-thickness grafts, which carry little dermis.",
-    "pearl": "Full-thickness grafts recoil; thin grafts shrink later.",
-    "hook": "Graft shrinks months later. Thin or thick?",
+    "reason": "Primary contraction comes from elastin in the dermis, so the full-thickness graft recoils most.",
+    "explanation": "Primary contraction is immediate recoil from dermal elastin: about 40% for full-thickness grafts, less for thinner ones. Secondary contraction happens during healing and is greatest in thin split-thickness grafts. Full-thickness grafts are used on the face and hands to limit secondary contraction.",
+    "pearl": "More dermis: more primary, less secondary contraction.",
+    "hook": "Which graft shrinks most the moment it's cut?",
     "clues": [
-      "skin graft"
+      "immediately after harvest"
     ],
-    "key_clue": "secondary contraction",
-    "trap": "B",
-    "takehome": "Most secondary contraction: thin split-thickness graft.\nMost primary contraction: full-thickness graft."
+    "key_clue": "primary contraction",
+    "trap": "A",
+    "takehome": "Full thickness: most primary contraction.\nThin split: most secondary contraction.",
+    "hardened": true
   },
   {
     "id": "SB069-10",
@@ -9755,24 +9796,25 @@
     "route": "instagram",
     "chapter": "Ch 70 · Peritoneal Malignancy and HIPEC",
     "topic": "Peritoneal Malignancy and HIPEC",
-    "stem": "Where does pseudomyxoma peritonei most often arise?",
+    "stem": "Pseudomyxoma peritonei arises from a low-grade appendiceal mucinous neoplasm in a fit patient. What is the standard treatment?",
     "options": [
-      "Appendiceal mucinous neoplasm",
-      "Ovarian mucinous tumour",
-      "Urachal remnant",
-      "Colonic adenocarcinoma"
+      "Complete cytoreduction with HIPEC",
+      "Systemic FOLFOX alone",
+      "Right hemicolectomy alone",
+      "Repeated debulking only when symptomatic"
     ],
     "answer": "A",
-    "reason": "Most cases start as a ruptured appendiceal mucinous tumour.",
-    "explanation": "Mucin-producing cells escape from a ruptured appendiceal tumour and spread through the peritoneum. Ovarian involvement is usually secondary. Treatment is complete cytoreduction with heated intraperitoneal chemotherapy.",
-    "pearl": "Remove the appendix in any woman with an ovarian mucinous tumour.",
-    "hook": "Jelly belly. Where did it start?",
+    "reason": "Complete cytoreduction with HIPEC gives long-term survival in low-grade disease.",
+    "explanation": "Low-grade mucinous disease responds poorly to systemic chemotherapy. Complete cytoreduction with mitomycin C HIPEC gives 10-year survival of around 60% in expert centres. Debulking is kept for disease that cannot be completely removed.",
+    "pearl": "Mitomycin C is the usual HIPEC drug for appendiceal pseudomyxoma.",
+    "hook": "Jelly belly from the appendix. What's the fix?",
     "clues": [
-      "pseudomyxoma peritonei"
+      "low-grade appendiceal mucinous neoplasm"
     ],
-    "key_clue": "most often arise",
-    "trap": "B",
-    "takehome": "Pseudomyxoma peritonei usually starts\nin an appendiceal mucinous neoplasm."
+    "key_clue": "fit patient",
+    "trap": "D",
+    "takehome": "Pseudomyxoma: complete cytoreduction + HIPEC.\nSystemic chemo works poorly.",
+    "hardened": true
   },
   {
     "id": "SB070-04",
@@ -9955,24 +9997,25 @@
     "route": "instagram",
     "chapter": "Ch 71 · Surgeon's Approach to Lymphadenopathy",
     "topic": "Surgeon's Approach to Lymphadenopathy",
-    "stem": "Which lymph node feature most strongly suggests malignancy?",
+    "stem": "A 50-year-old smoker has a firm 3 cm level II neck node for 6 weeks. ENT examination is normal. What is the next step?",
     "options": [
-      "Soft node under 1 cm",
-      "Tender, mobile neck node",
-      "Node shrinking over 2 weeks",
-      "Hard, fixed supraclavicular node"
+      "Excision biopsy of the node",
+      "Ultrasound-guided fine-needle aspiration",
+      "Another 6 weeks of antibiotics",
+      "Neck dissection without tissue diagnosis"
     ],
-    "answer": "D",
-    "reason": "Supraclavicular site, hardness and fixation all point to cancer.",
-    "explanation": "Supraclavicular nodes are malignant in a large share of adults. Hard, fixed or matted nodes suggest metastatic carcinoma, while rubbery nodes suggest lymphoma. Tender nodes that shrink are usually reactive.",
-    "pearl": "Any supraclavicular node needs investigation.",
-    "hook": "One node you never ignore. Which?",
+    "answer": "B",
+    "reason": "A suspected squamous cancer metastasis should be sampled with a needle, not opened.",
+    "explanation": "Open biopsy of a metastatic squamous node can seed the neck and complicate later surgery. Ultrasound-guided FNA or core biopsy, HPV/p16 testing and CT or PET to find the primary come first. If excision is unavoidable, it is planned so that a neck dissection can follow at the same sitting.",
+    "pearl": "Lymphoma is the exception, where excision or core biopsy is needed for architecture.",
+    "hook": "Smoker, hard neck node. Cut it out?",
     "clues": [
-      "lymph node feature"
+      "smoker"
     ],
-    "key_clue": "malignancy",
-    "trap": "B",
-    "takehome": "Hard, fixed or supraclavicular node:\ninvestigate for cancer."
+    "key_clue": "level II neck node for 6 weeks",
+    "trap": "A",
+    "takehome": "Adult neck lump: needle first (US-guided FNA),\nnot open excision.",
+    "hardened": true
   },
   {
     "id": "SB071-02",
@@ -9980,24 +10023,25 @@
     "route": "instagram",
     "chapter": "Ch 71 · Surgeon's Approach to Lymphadenopathy",
     "topic": "Surgeon's Approach to Lymphadenopathy",
-    "stem": "A 60-year-old with weight loss has a hard left supraclavicular node. Where is the primary most likely?",
+    "stem": "A left supraclavicular node shows adenocarcinoma that is CK7-negative, CK20-positive and CDX2-positive. Where is the primary most likely?",
     "options": [
-      "Thyroid, often papillary cancer",
-      "Breast, often lobular cancer",
-      "Abdomen, often the stomach",
-      "Larynx, often the glottis"
+      "Stomach",
+      "Lung",
+      "Colorectum",
+      "Breast"
     ],
     "answer": "C",
-    "reason": "Virchow's node drains via the thoracic duct from the abdomen.",
-    "explanation": "The left supraclavicular node receives lymph from the thoracic duct, which drains much of the abdomen. A hard node here, called Virchow's node or Troisier's sign, suggests gastric or other abdominal cancer.",
-    "pearl": "Troisier's sign usually means incurable disease.",
-    "hook": "Hard node above the left clavicle. Look where?",
+    "reason": "CK7-negative, CK20-positive with CDX2 is the classic colorectal pattern.",
+    "explanation": "Gastric cancers are often CK7-positive, and lung and breast cancers are CK7-positive and CK20-negative. Lung adenocarcinoma is usually TTF-1 positive and breast cancer GATA3 or ER positive. A Virchow node can come from any abdominal or pelvic cancer, not just the stomach.",
+    "pearl": "The Virchow node is the left supraclavicular node, near the end of the thoracic duct.",
+    "hook": "Virchow node. But is it the stomach?",
     "clues": [
-      "weight loss"
+      "left supraclavicular node"
     ],
-    "key_clue": "left supraclavicular",
+    "key_clue": "CK7-negative, CK20-positive",
     "trap": "A",
-    "takehome": "Left supraclavicular node (Virchow):\nlook for an abdominal primary, often gastric."
+    "takehome": "CK7−/CK20+/CDX2+ = colorectal.\nCK7+/CK20− = lung, breast and others.",
+    "hardened": true
   },
   {
     "id": "SB071-03",
