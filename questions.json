@@ -18052,5 +18052,575 @@
     "explanation": "Age-adjusted D-dimer reduces unnecessary imaging in older patients without missing PE (ADJUST-PE). It is used only with low or intermediate clinical probability. High-probability patients go straight to imaging.",
     "pearl": "The YEARS algorithm varies the D-dimer threshold by clinical items.",
     "hardened": true
+  },
+  {
+    "id": "SB119-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 119 · Hand Surgery",
+    "topic": "Hand Surgery",
+    "stem": "A glass cut divides both flexor tendons of the index finger between the distal palmar crease and the middle phalanx. What is the best repair plan?",
+    "options": [
+      "Multistrand core suture repair with early active motion",
+      "Repair FDP only and excise FDS",
+      "Delayed tendon grafting at 6 weeks",
+      "Splint in extension and allow healing"
+    ],
+    "answer": "A",
+    "reason": "Zone II injuries do best with a strong (4-strand or more) core repair that allows early active motion.",
+    "explanation": "Zone II, once called no man's land, has both tendons in a tight sheath. A strong multistrand core suture with an epitendinous suture allows controlled early active mobilisation, reducing adhesions without rupture. Venting of the A2 or A4 pulleys may be needed for gliding.",
+    "pearl": "Wide-awake (WALANT) surgery allows the repair to be tested with active movement during the operation.",
+    "hardened": true
+  },
+  {
+    "id": "SB119-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 119 · Hand Surgery",
+    "topic": "Hand Surgery",
+    "stem": "A finger is held flexed, fusiformly swollen and tender along the flexor sheath, with severe pain on passive extension. What is the management?",
+    "options": [
+      "Oral antibiotics and review in a week",
+      "Surgical drainage and irrigation of the sheath with IV antibiotics",
+      "Splinting alone",
+      "Steroid injection"
+    ],
+    "answer": "B",
+    "reason": "These are Kanavel signs of pyogenic flexor tenosynovitis, a surgical emergency.",
+    "explanation": "Infection in the closed sheath destroys tendon gliding and can cause necrosis. Very early cases may respond to IV antibiotics within 24 hours, but established cases need sheath irrigation through proximal and distal incisions. Staphylococcus aureus is commonest.",
+    "pearl": "Infection of the thumb and little finger sheaths can spread to form a horseshoe abscess.",
+    "hardened": true
+  },
+  {
+    "id": "SB119-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 119 · Hand Surgery",
+    "topic": "Hand Surgery",
+    "stem": "A painter injects paint into his fingertip with a high-pressure spray gun. The wound is tiny and pain is mild at first. What is needed?",
+    "options": [
+      "Dressing and review in 48 hours",
+      "Oral antibiotics only",
+      "Urgent surgical exploration and debridement",
+      "Elevation and NSAIDs"
+    ],
+    "answer": "C",
+    "reason": "The small entry wound hides extensive tracking of the material along tissue planes.",
+    "explanation": "High-pressure injection injuries cause chemical inflammation and ischaemia. Oil-based paints and solvents are especially damaging, and amputation rates are high when surgery is delayed. Wide early debridement is needed.",
+    "pearl": "X-ray can show the spread of radio-opaque paints such as lead-based ones.",
+    "hardened": true
+  },
+  {
+    "id": "SB119-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 119 · Hand Surgery",
+    "topic": "Hand Surgery",
+    "stem": "After a fall on the outstretched hand, there is anatomical snuffbox tenderness but scaphoid X-rays are normal. What is the next step?",
+    "options": [
+      "Discharge with analgesia",
+      "Repeat X-ray in 6 months",
+      "Open reduction and fixation",
+      "Immobilise and arrange MRI"
+    ],
+    "answer": "D",
+    "reason": "Occult scaphoid fractures are common, and a missed fracture risks non-union and avascular necrosis.",
+    "explanation": "MRI is the most sensitive early test; CT is an alternative. The blood supply enters distally, so proximal pole fractures are prone to avascular necrosis. Displaced or proximal pole fractures usually need fixation.",
+    "pearl": "Untreated scaphoid non-union leads to SNAC wrist arthritis.",
+    "hardened": true
+  },
+  {
+    "id": "SB119-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 119 · Hand Surgery",
+    "topic": "Hand Surgery",
+    "stem": "After a fist fight, a man has a 5-mm laceration over the fourth MCP joint, made when his clenched fist struck a tooth. What is the management?",
+    "options": [
+      "Surgical exploration and washout, with co-amoxiclav",
+      "Suture the wound and discharge",
+      "Oral flucloxacillin only",
+      "Observation alone"
+    ],
+    "answer": "A",
+    "reason": "A fight bite often enters the joint and is contaminated with mouth flora, including Eikenella.",
+    "explanation": "The tendon and joint wound move away from the skin wound when the fist opens, hiding the injury. Exploration, irrigation and leaving the wound open, with antibiotics covering Eikenella corrodens and anaerobes, are needed. Primary closure risks septic arthritis.",
+    "pearl": "Look for a metacarpal head fracture or tooth fragment on X-ray.",
+    "hardened": true
+  },
+  {
+    "id": "SB119-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 119 · Hand Surgery",
+    "topic": "Hand Surgery",
+    "stem": "Which finding in carpal tunnel syndrome indicates surgical release rather than splinting?",
+    "options": [
+      "Night-time tingling only",
+      "Thenar muscle wasting with constant numbness",
+      "Symptoms during pregnancy",
+      "Pain after typing"
+    ],
+    "answer": "B",
+    "reason": "Wasting and constant sensory loss show axonal damage that needs early decompression.",
+    "explanation": "Mild intermittent symptoms respond to night splints and steroid injection. Severe or progressive disease, wasting or failure of conservative treatment are indications for release. Nerve conduction studies confirm the severity.",
+    "pearl": "Carpal tunnel syndrome in pregnancy usually resolves after delivery.",
+    "hardened": true
+  },
+  {
+    "id": "SB119-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 119 · Hand Surgery",
+    "topic": "Hand Surgery",
+    "stem": "A man cannot extend the tip of his finger after it was jammed by a ball. X-ray shows no fracture. What is the treatment?",
+    "options": [
+      "Surgical tendon repair",
+      "Buddy strapping for 1 week",
+      "Continuous DIP extension splint for 6–8 weeks",
+      "Splinting the PIP joint in extension only"
+    ],
+    "answer": "C",
+    "reason": "A closed mallet finger heals with continuous DIP extension splinting.",
+    "explanation": "The terminal extensor tendon is torn from the distal phalanx. The DIP joint must stay extended all the time for 6–8 weeks, then night splinting; any flexion restarts the clock. Surgery is considered for large fractures with joint subluxation.",
+    "pearl": "Untreated mallet finger can lead to a swan-neck deformity.",
+    "hardened": true
+  },
+  {
+    "id": "SB119-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 119 · Hand Surgery",
+    "topic": "Hand Surgery",
+    "stem": "A man with Dupuytren disease has a 40-degree contracture at the MCP joint of the ring finger and cannot lay his hand flat. What is advised?",
+    "options": [
+      "Observation until it reaches 90 degrees",
+      "Physiotherapy stretching alone",
+      "Steroid injection alone",
+      "Intervention, such as fasciectomy or needle fasciotomy"
+    ],
+    "answer": "D",
+    "reason": "An MCP contracture of about 30 degrees or more, or a positive tabletop test, is an indication to treat.",
+    "explanation": "Options include limited fasciectomy, percutaneous needle fasciotomy and collagenase injection. MCP contractures correct well; PIP contractures respond less well and recur more. Recurrence is common over years.",
+    "pearl": "Garrod pads on the knuckles suggest a strong Dupuytren diathesis.",
+    "hardened": true
+  },
+  {
+    "id": "SB119-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 119 · Hand Surgery",
+    "topic": "Hand Surgery",
+    "stem": "Which traumatic amputation is the strongest indication for replantation?",
+    "options": [
+      "The thumb",
+      "A single little finger at the middle phalanx in an adult",
+      "A crushed index finger with multiple-level injury",
+      "A single finger in zone II in a manual worker"
+    ],
+    "answer": "A",
+    "reason": "The thumb provides about 40% of hand function, so it is replanted whenever possible.",
+    "explanation": "Strong indications are the thumb, multiple digits, partial hand or wrist amputations, and almost any part in a child. Single digits proximal to the FDS insertion, crush or avulsion injuries and multilevel injuries give poor function.",
+    "pearl": "Amputated parts are wrapped in moist gauze in a sealed bag placed on ice, never directly on ice.",
+    "hardened": true
+  },
+  {
+    "id": "SB119-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 119 · Hand Surgery",
+    "topic": "Hand Surgery",
+    "stem": "A rugby player cannot flex the DIP joint of the ring finger after grabbing a shirt, and the finger lies slightly straight. When should the tendon be repaired?",
+    "options": [
+      "After 3 months of physiotherapy",
+      "Within about 7–10 days",
+      "Never; it is treated conservatively",
+      "Only if it becomes painful"
+    ],
+    "answer": "B",
+    "reason": "In jersey finger, the avulsed FDP retracts and its blood supply is lost, so early reinsertion is needed.",
+    "explanation": "The ring finger is most often involved. If the tendon retracts into the palm, the vincula are torn and repair should be within about a week. Late presentation may need grafting or DIP fusion.",
+    "pearl": "The Leddy–Packer classification grades the level of retraction.",
+    "hardened": true
+  },
+  {
+    "id": "SB120-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 120 · Gynecologic Surgery",
+    "topic": "Gynecologic Surgery",
+    "stem": "A 19-year-old has sudden pelvic pain. At laparoscopy the right ovary is twisted and dusky blue. What should be done?",
+    "options": [
+      "Oophorectomy",
+      "Detorsion with biopsy of the ovary",
+      "Detorsion and preservation of the ovary",
+      "Salpingo-oophorectomy"
+    ],
+    "answer": "C",
+    "reason": "Even dusky-looking ovaries usually recover function after detorsion.",
+    "explanation": "The appearance at surgery poorly predicts viability, and most detorsed ovaries keep follicular function. Oophorectomy is kept for frank necrosis or suspected malignancy. Cyst removal can be done at the same or a later operation.",
+    "pearl": "Oophoropexy is considered for recurrent torsion or a solitary ovary.",
+    "hardened": true
+  },
+  {
+    "id": "SB120-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 120 · Gynecologic Surgery",
+    "topic": "Gynecologic Surgery",
+    "stem": "A stable woman has a 3-cm unruptured tubal ectopic pregnancy, no cardiac activity and a beta-hCG of 1,500 IU/L. Which treatment is appropriate?",
+    "options": [
+      "Dilatation and curettage",
+      "Emergency laparotomy",
+      "Expectant management only after hCG over 5,000",
+      "Methotrexate"
+    ],
+    "answer": "D",
+    "reason": "Small, unruptured ectopic pregnancies with low hCG respond well to methotrexate.",
+    "explanation": "Good candidates are stable, with no rupture, a mass usually under 3.5–4 cm, no fetal heart activity and hCG under about 5,000 IU/L. hCG is followed to zero. Rupture or instability needs laparoscopic salpingectomy or salpingostomy.",
+    "pearl": "Women on methotrexate should avoid folate supplements and alcohol.",
+    "hardened": true
+  },
+  {
+    "id": "SB120-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 120 · Gynecologic Surgery",
+    "topic": "Gynecologic Surgery",
+    "stem": "At laparotomy for suspected appendicitis in a 62-year-old, a 10-cm solid and cystic ovarian mass is found. What should the general surgeon do?",
+    "options": [
+      "Avoid rupture, take washings and get gynaecological oncology input",
+      "Incise and drain the cyst",
+      "Biopsy the mass with a needle",
+      "Leave the abdomen without documenting the findings"
+    ],
+    "answer": "A",
+    "reason": "Rupturing a malignant ovarian tumour upstages it and worsens prognosis.",
+    "explanation": "A postmenopausal complex mass is suspicious. Washings, careful inspection of the peritoneum, omentum and diaphragm, and intraoperative gynaecological oncology advice are appropriate. Staging surgery should be done by a gynaecological oncologist.",
+    "pearl": "Intraoperative rupture of a stage I tumour changes it to IC1.",
+    "hardened": true
+  },
+  {
+    "id": "SB120-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 120 · Gynecologic Surgery",
+    "topic": "Gynecologic Surgery",
+    "stem": "A woman with pelvic inflammatory disease has a 4-cm tubo-ovarian abscess and is stable. What is the initial treatment?",
+    "options": [
+      "Immediate hysterectomy",
+      "IV antibiotics, with drainage if no response",
+      "Oral antibiotics at home",
+      "Laparotomy and drainage for all"
+    ],
+    "answer": "B",
+    "reason": "Most small tubo-ovarian abscesses settle with IV antibiotics.",
+    "explanation": "Abscesses under about 7–8 cm often respond to antibiotics alone. Larger abscesses, failure to improve in 48–72 hours, or rupture need image-guided or surgical drainage. Rupture with peritonitis is a surgical emergency.",
+    "pearl": "Fitz-Hugh–Curtis syndrome is perihepatitis with violin-string adhesions.",
+    "hardened": true
+  },
+  {
+    "id": "SB120-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 120 · Gynecologic Surgery",
+    "topic": "Gynecologic Surgery",
+    "stem": "What is the goal of primary cytoreductive surgery for advanced ovarian cancer?",
+    "options": [
+      "Residual nodules under 2 cm",
+      "No visible residual disease",
+      "Removing only the ovaries",
+      "Debulking only the omentum"
+    ],
+    "answer": "B",
+    "reason": "Survival is best when no gross disease is left (complete cytoreduction).",
+    "explanation": "Complete gross resection is the strongest surgical predictor of survival. When it is unlikely, neoadjuvant chemotherapy followed by interval cytoreduction is used. Optimal cytoreduction was once defined as residual disease under 1 cm.",
+    "pearl": "HIPEC at interval surgery improved survival in the OVHIPEC-1 trial.",
+    "hardened": true
+  },
+  {
+    "id": "SB120-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 120 · Gynecologic Surgery",
+    "topic": "Gynecologic Surgery",
+    "stem": "A postmenopausal woman has a multilocular ovarian cyst with solid areas and a CA-125 of 90 U/mL. How is the risk of malignancy index (RMI) calculated?",
+    "options": [
+      "Ultrasound score + CA-125",
+      "CA-125 alone",
+      "Cyst size × age",
+      "Ultrasound score × menopausal score × CA-125"
+    ],
+    "answer": "D",
+    "reason": "RMI multiplies the ultrasound score, menopausal status score and CA-125.",
+    "explanation": "Ultrasound features (multilocular, solid areas, bilateral, ascites, metastases) give a score of 0, 1 or 3; postmenopausal status scores 3. Here RMI = 3 × 3 × 90 = 810. An RMI over 200–250 suggests referral to a gynaecological oncology centre.",
+    "pearl": "The IOTA simple rules are an ultrasound-based alternative.",
+    "hardened": true
+  },
+  {
+    "id": "SB120-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 120 · Gynecologic Surgery",
+    "topic": "Gynecologic Surgery",
+    "stem": "During abdominal hysterectomy, where is the ureter most at risk?",
+    "options": [
+      "Where it passes under the uterine artery",
+      "Where it crosses the common iliac bifurcation",
+      "At the ureteric orifice in the bladder",
+      "At the pelviureteric junction"
+    ],
+    "answer": "A",
+    "reason": "The ureter passes under the uterine artery about 2 cm lateral to the cervix ('water under the bridge').",
+    "explanation": "Clamping the uterine vessels or the cardinal ligament can catch the ureter. Other risk points are the infundibulopelvic ligament at the pelvic brim and the vaginal vault. Recognising injury at surgery allows repair with better results.",
+    "pearl": "Cystoscopy after hysterectomy can confirm ureteric jets.",
+    "hardened": true
+  },
+  {
+    "id": "SB120-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 120 · Gynecologic Surgery",
+    "topic": "Gynecologic Surgery",
+    "stem": "A 45-year-old woman with Lynch syndrome is having a colectomy for colon cancer and has completed her family. What additional operation is advised?",
+    "options": [
+      "Prophylactic mastectomy",
+      "Total hysterectomy with bilateral salpingo-oophorectomy",
+      "Prophylactic gastrectomy",
+      "No additional surgery"
+    ],
+    "answer": "B",
+    "reason": "Lynch syndrome carries a high risk of endometrial and ovarian cancer.",
+    "explanation": "Endometrial cancer is the commonest extracolonic cancer in Lynch syndrome, with lifetime risk up to about 40–60% for some genes. Risk-reducing hysterectomy and BSO after childbearing nearly eliminate these cancers. Combining it with colectomy avoids a second operation.",
+    "pearl": "Risk varies by gene: MLH1 and MSH2 carry the highest risks.",
+    "hardened": true
+  },
+  {
+    "id": "SB120-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 120 · Gynecologic Surgery",
+    "topic": "Gynecologic Surgery",
+    "stem": "A woman of 24 has sudden pain and a haemoperitoneum on ultrasound from a ruptured corpus luteum cyst. Pregnancy test is negative and she is stable. What is the management?",
+    "options": [
+      "Emergency oophorectomy",
+      "Immediate laparotomy",
+      "Observation with analgesia and serial haemoglobin",
+      "Methotrexate"
+    ],
+    "answer": "C",
+    "reason": "Stable patients with ruptured functional cysts usually stop bleeding without surgery.",
+    "explanation": "Laparoscopy is needed if she becomes unstable or haemoglobin keeps falling. A negative pregnancy test is essential to exclude ectopic pregnancy. Anticoagulated women are at higher risk of significant bleeding.",
+    "pearl": "Corpus luteum rupture usually occurs in the second half of the menstrual cycle.",
+    "hardened": true
+  },
+  {
+    "id": "SB120-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 120 · Gynecologic Surgery",
+    "topic": "Gynecologic Surgery",
+    "stem": "A 30-year-old with severe cyclical pelvic pain has a 5-cm endometrioma. She wants to conceive. What is important when operating?",
+    "options": [
+      "Oophorectomy to prevent recurrence",
+      "Removal of the uterus",
+      "Drainage alone, which has the lowest recurrence",
+      "Cystectomy that spares as much normal ovarian tissue as possible"
+    ],
+    "answer": "D",
+    "reason": "Surgery can lower ovarian reserve, so normal tissue is carefully preserved.",
+    "explanation": "Laparoscopic cystectomy has lower recurrence than drainage and ablation, but removes some healthy ovarian tissue. AMH may fall after surgery. In women focused on fertility, the decision is balanced with assisted reproduction options.",
+    "pearl": "Endometriomas are called chocolate cysts because of old blood.",
+    "hardened": true
+  },
+  {
+    "id": "SB121-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 121 · Urologic Surgery",
+    "topic": "Urologic Surgery",
+    "stem": "A 14-year-old has 3 hours of sudden severe testicular pain, a high-riding testis and an absent cremasteric reflex. What is the next step?",
+    "options": [
+      "Immediate scrotal exploration",
+      "Doppler ultrasound before any decision",
+      "Antibiotics for epididymitis",
+      "Analgesia and review in the morning"
+    ],
+    "answer": "A",
+    "reason": "With high clinical suspicion of torsion, imaging must not delay surgery.",
+    "explanation": "Salvage is very high within 6 hours and falls sharply after. Exploration includes detorsion and fixation of both testes, as the bell-clapper deformity is often bilateral. Manual detorsion can be tried while theatre is prepared.",
+    "pearl": "A TWIST score helps grade risk when the picture is unclear.",
+    "hardened": true
+  },
+  {
+    "id": "SB121-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 121 · Urologic Surgery",
+    "topic": "Urologic Surgery",
+    "stem": "After a pelvic fracture, CT cystogram shows extraperitoneal contrast leak from the bladder. The patient is stable. What is the usual treatment?",
+    "options": [
+      "Immediate laparotomy and repair",
+      "Urethral catheter drainage for about 10–14 days",
+      "Suprapubic catheter for 6 months",
+      "Observation without a catheter"
+    ],
+    "answer": "B",
+    "reason": "Most uncomplicated extraperitoneal ruptures heal with catheter drainage alone.",
+    "explanation": "Surgical repair is needed for bladder neck injury, bone fragments in the bladder, rectal or vaginal injury, or when laparotomy is being done anyway. Intraperitoneal rupture always needs operative repair. A cystogram is repeated before catheter removal.",
+    "pearl": "Intraperitoneal rupture typically follows a blow to a full bladder.",
+    "hardened": true
+  },
+  {
+    "id": "SB121-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 121 · Urologic Surgery",
+    "topic": "Urologic Surgery",
+    "stem": "A man with a pelvic fracture has blood at the urethral meatus and cannot pass urine. What should be done before passing a urethral catheter?",
+    "options": [
+      "Nothing; pass a catheter gently",
+      "Rectal examination only",
+      "Retrograde urethrogram",
+      "Intravenous urogram"
+    ],
+    "answer": "C",
+    "reason": "Blood at the meatus suggests urethral injury, and blind catheterisation can make a partial tear complete.",
+    "explanation": "Posterior urethral injuries are associated with pelvic fractures. A retrograde urethrogram confirms the injury. A suprapubic catheter drains the bladder, with delayed urethroplasty or early endoscopic realignment later.",
+    "pearl": "A high-riding prostate on rectal examination is an unreliable sign.",
+    "hardened": true
+  },
+  {
+    "id": "SB121-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 121 · Urologic Surgery",
+    "topic": "Urologic Surgery",
+    "stem": "A stable patient has a grade IV renal laceration with urinary extravasation on CT after blunt trauma. What is the management?",
+    "options": [
+      "Immediate nephrectomy",
+      "Angioembolisation of the main renal artery",
+      "Open repair of the collecting system",
+      "Non-operative care, with a ureteric stent if the leak persists"
+    ],
+    "answer": "D",
+    "reason": "Most stable high-grade renal injuries, including urine leaks, heal without surgery.",
+    "explanation": "Many urinary extravasations settle on their own. A ureteric stent or drainage is used for enlarging urinomas, fever or persistent leak. Surgery is for haemodynamic instability, expanding haematoma, or renal pelvis or pedicle avulsion.",
+    "pearl": "Active bleeding in a stable patient is treated by selective embolisation.",
+    "hardened": true
+  },
+  {
+    "id": "SB121-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 121 · Urologic Surgery",
+    "topic": "Urologic Surgery",
+    "stem": "During an abdominoperineal resection, the left ureter is transected 3 cm above the bladder. What is the best repair?",
+    "options": [
+      "Ureteroneocystostomy with a psoas hitch",
+      "Ligate the ureter and plan nephrectomy",
+      "Ureteroureterostomy",
+      "Transureteroureterostomy"
+    ],
+    "answer": "A",
+    "reason": "Distal ureteric injuries are best reimplanted into the bladder, with a psoas hitch to remove tension.",
+    "explanation": "Upper and mid ureteric injuries can often be repaired end to end over a stent. Near the bladder, the distal stump is poorly supplied, so reimplantation is preferred. A Boari flap bridges longer gaps.",
+    "pearl": "A stent and drain are left after any ureteric repair.",
+    "hardened": true
+  },
+  {
+    "id": "SB121-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 121 · Urologic Surgery",
+    "topic": "Urologic Surgery",
+    "stem": "A patient with an obstructing ureteric stone has fever, rigors and a dilated kidney. What is the priority?",
+    "options": [
+      "Ureteroscopy and stone removal now",
+      "Urgent drainage by nephrostomy or ureteric stent, with antibiotics",
+      "Oral tamsulosin and observation",
+      "Shockwave lithotripsy"
+    ],
+    "answer": "B",
+    "reason": "An infected obstructed kidney is a urological emergency; drain first, remove the stone later.",
+    "explanation": "Antibiotics alone cannot clear pus behind an obstruction, and urosepsis can be fatal. Percutaneous nephrostomy and retrograde stenting are equally effective. Definitive stone treatment follows once the infection has settled.",
+    "pearl": "Manipulating the stone during active infection risks septic shock.",
+    "hardened": true
+  },
+  {
+    "id": "SB121-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 121 · Urologic Surgery",
+    "topic": "Urologic Surgery",
+    "stem": "A 2.5-cm stone sits in the renal pelvis. What is the treatment of choice?",
+    "options": [
+      "Shockwave lithotripsy",
+      "Medical expulsive therapy",
+      "Percutaneous nephrolithotomy",
+      "Open pyelolithotomy as first line"
+    ],
+    "answer": "C",
+    "reason": "Renal stones over 2 cm are best cleared by PCNL.",
+    "explanation": "Shockwave lithotripsy has poor stone-free rates for large stones and often needs repeat sessions. Flexible ureteroscopy is an alternative for 1–2 cm stones. Open surgery is now rare.",
+    "pearl": "Stones in the lower pole respond least well to shockwave lithotripsy.",
+    "hardened": true
+  },
+  {
+    "id": "SB121-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 121 · Urologic Surgery",
+    "topic": "Urologic Surgery",
+    "stem": "A 28-year-old has a firm, painless testicular mass. Ultrasound shows a solid intratesticular lesion. What is the correct operation?",
+    "options": [
+      "Scrotal orchidectomy",
+      "Watchful waiting with repeat ultrasound",
+      "Trans-scrotal biopsy",
+      "Radical inguinal orchidectomy"
+    ],
+    "answer": "D",
+    "reason": "The inguinal approach with high cord ligation avoids seeding scrotal lymphatics.",
+    "explanation": "The testis drains to the para-aortic nodes, while scrotal skin drains to the inguinal nodes. A scrotal approach or biopsy disrupts this and risks inguinal spread. Tumour markers (AFP, beta-hCG, LDH) are taken before surgery.",
+    "pearl": "Sperm banking is offered before orchidectomy and further treatment.",
+    "hardened": true
+  },
+  {
+    "id": "SB121-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 121 · Urologic Surgery",
+    "topic": "Urologic Surgery",
+    "stem": "A healthy 55-year-old has an incidental 3-cm enhancing solid renal mass (T1a). What is the standard treatment?",
+    "options": [
+      "Partial nephrectomy",
+      "Radical nephrectomy",
+      "Observation only",
+      "Systemic therapy"
+    ],
+    "answer": "A",
+    "reason": "Nephron-sparing surgery controls cancer as well as radical nephrectomy for small tumours and preserves kidney function.",
+    "explanation": "Partial nephrectomy is preferred for T1a tumours when technically feasible. Radical nephrectomy raises the risk of chronic kidney disease and cardiovascular events. Ablation and active surveillance suit older or frail patients.",
+    "pearl": "About 20% of small enhancing renal masses are benign.",
+    "hardened": true
+  },
+  {
+    "id": "SB121-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 121 · Urologic Surgery",
+    "topic": "Urologic Surgery",
+    "stem": "A renal cell carcinoma has tumour thrombus extending into the IVC below the liver, with no distant spread. What is the treatment?",
+    "options": [
+      "Systemic therapy only",
+      "Radical nephrectomy with IVC thrombectomy",
+      "Partial nephrectomy",
+      "Radiotherapy to the IVC"
+    ],
+    "answer": "B",
+    "reason": "Removing the kidney with its tumour thrombus offers cure in non-metastatic disease.",
+    "explanation": "Renal cell carcinoma tends to grow into the renal vein and IVC. Even with thrombus up to the right atrium, complete resection gives meaningful long-term survival. The level of thrombus decides the need for liver mobilisation or cardiopulmonary bypass.",
+    "pearl": "MRI is the best test to define the upper extent of the thrombus.",
+    "hardened": true
   }
 ]
