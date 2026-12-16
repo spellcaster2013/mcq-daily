@@ -6955,17 +6955,18 @@
     "route": "telegram",
     "chapter": "Ch 54 · Pancreas Transplantation",
     "topic": "Pancreas Transplantation",
-    "stem": "Which approach for exocrine drainage of a pancreas graft is used most widely today?",
+    "stem": "A recipient of a bladder-drained pancreas transplant has recurrent UTIs, haematuria and urethritis. What is the definitive solution?",
     "options": [
-      "Bladder drainage",
-      "Duct injection with polymer",
-      "External drainage via a stoma",
-      "Enteric drainage into the small bowel"
+      "Conversion to enteric drainage",
+      "Long-term antibiotics",
+      "Graft pancreatectomy",
+      "Urethral dilatation"
     ],
-    "answer": "D",
-    "reason": "Enteric drainage avoids the urinary complications of bladder drainage.",
-    "explanation": "The donor duodenal segment is joined to recipient jejunum or duodenum. Enteric leaks are more serious than bladder leaks because they cause peritonitis.",
-    "pearl": "A leak from enteric drainage can cause severe sepsis."
+    "answer": "A",
+    "reason": "Pancreatic enzymes in the bladder cause the urological complications; enteric conversion removes them.",
+    "explanation": "Bladder drainage allows urinary amylase monitoring but causes cystitis, haematuria, urethritis, reflux pancreatitis and bicarbonate loss. Many recipients eventually need conversion to enteric drainage. Enteric drainage is now used for most pancreas transplants.",
+    "pearl": "Reflux of urine into the graft can cause reflux pancreatitis in bladder-drained grafts.",
+    "hardened": true
   },
   {
     "id": "SB055-01",
@@ -10074,24 +10075,25 @@
     "route": "instagram",
     "chapter": "Ch 71 · Surgeon's Approach to Lymphadenopathy",
     "topic": "Surgeon's Approach to Lymphadenopathy",
-    "stem": "When excising a node from the posterior triangle of the neck, which nerve is most at risk?",
+    "stem": "Two weeks after a posterior triangle node biopsy, a patient has shoulder droop, aching and cannot abduct the arm above 90 degrees. Serratus anterior is intact. What is the best management?",
     "options": [
-      "Marginal mandibular nerve",
-      "Phrenic nerve",
-      "Hypoglossal nerve",
-      "Spinal accessory nerve"
+      "Early exploration and nerve repair",
+      "Physiotherapy only; it always recovers",
+      "Long thoracic nerve repair",
+      "Steroid injection for frozen shoulder"
     ],
-    "answer": "D",
-    "reason": "The accessory nerve runs superficially across the posterior triangle.",
-    "explanation": "The spinal accessory nerve lies just under the investing fascia in the posterior triangle. Injury during node biopsy causes shoulder droop, pain and weak arm abduction. It is one of the most common causes of litigation after neck node biopsy.",
-    "pearl": "Shoulder drop after a neck node biopsy is accessory nerve injury.",
-    "hook": "Simple neck node biopsy, then a dropped shoulder. Why?",
+    "answer": "A",
+    "reason": "This is spinal accessory nerve injury; a nerve cut at biopsy is best explored and repaired early.",
+    "explanation": "The spinal accessory nerve runs superficially across the posterior triangle, so it is easily cut at node biopsy. Trapezius paralysis gives shoulder droop, pain and weak abduction above 90 degrees. Early repair or grafting, ideally within about 6 months, gives the best recovery.",
+    "pearl": "The nerve emerges from behind sternocleidomastoid about 1 cm above Erb's point.",
+    "hook": "Shoulder droops after a neck node biopsy. Why?",
     "clues": [
-      "posterior triangle"
+      "posterior triangle node biopsy"
     ],
-    "key_clue": "most at risk",
+    "key_clue": "cannot abduct the arm above 90 degrees",
     "trap": "B",
-    "takehome": "Posterior triangle node biopsy:\nprotect the spinal accessory nerve."
+    "takehome": "Posterior triangle biopsy → spinal accessory injury.\nExplore and repair early.",
+    "hardened": true
   },
   {
     "id": "SB071-05",
@@ -10149,24 +10151,25 @@
     "route": "instagram",
     "chapter": "Ch 71 · Surgeon's Approach to Lymphadenopathy",
     "topic": "Surgeon's Approach to Lymphadenopathy",
-    "stem": "A child who plays with a new kitten has a tender axillary node for 3 weeks. Which organism is most likely?",
+    "stem": "A child who plays with a new kitten has a tender, fluctuant axillary node for 3 weeks and is otherwise well. What is the best management?",
     "options": [
-      "Mycobacterium avium",
-      "Toxoplasma gondii",
-      "Bartonella henselae",
-      "Staphylococcus aureus"
+      "Incision and drainage",
+      "Needle aspiration, with or without azithromycin",
+      "Excision of the node for histology",
+      "Six months of anti-TB treatment"
     ],
-    "answer": "C",
-    "reason": "Cat-scratch disease is caused by Bartonella.",
-    "explanation": "Cat-scratch disease causes tender regional nodes draining the scratch site, often the axilla or neck. It usually resolves without treatment, and azithromycin can shorten it. Serology confirms the diagnosis.",
-    "pearl": "Kittens carry more Bartonella than adult cats.",
-    "hook": "New kitten, swollen armpit node. Which bug?",
+    "answer": "B",
+    "reason": "Cat-scratch disease (Bartonella henselae) usually resolves; painful suppurative nodes are aspirated, not incised.",
+    "explanation": "Most cat-scratch nodes settle over weeks to months. Azithromycin may speed shrinkage. Incision can leave a chronic draining sinus, so needle aspiration is preferred for painful fluctuant nodes. Serology confirms the diagnosis.",
+    "pearl": "Parinaud oculoglandular syndrome is an atypical form of cat-scratch disease.",
+    "hook": "Kitten, fluctuant axillary node. Cut it open?",
     "clues": [
       "new kitten"
     ],
-    "key_clue": "axillary node",
-    "trap": "B",
-    "takehome": "Kitten contact plus regional node:\ncat-scratch disease, Bartonella henselae."
+    "key_clue": "tender, fluctuant axillary node",
+    "trap": "A",
+    "takehome": "Cat-scratch node: aspirate, don't incise.\nIncision risks a chronic sinus.",
+    "hardened": true
   },
   {
     "id": "SB071-08",
@@ -10249,24 +10252,25 @@
     "route": "instagram",
     "chapter": "Ch 72 · The Spleen",
     "topic": "The Spleen",
-    "stem": "Overwhelming post-splenectomy infection is most often caused by which organism?",
+    "stem": "Years after splenectomy, a man develops fever, purpura and shock 2 days after a dog bite. Which organism is most likely?",
     "options": [
-      "Pseudomonas aeruginosa",
-      "Streptococcus pneumoniae",
-      "Escherichia coli",
-      "Staphylococcus aureus"
+      "Pasteurella multocida",
+      "Staphylococcus aureus",
+      "Capnocytophaga canimorsus",
+      "Streptococcus pneumoniae"
     ],
-    "answer": "B",
-    "reason": "Encapsulated bacteria are cleared mainly by the spleen.",
-    "explanation": "Without a spleen, opsonised encapsulated bacteria are poorly cleared. Pneumococcus causes most cases, followed by meningococcus and Haemophilus. The illness can kill within hours, so patients need vaccines, education and standby antibiotics.",
-    "pearl": "Risk is highest in the first 2 years and in children.",
-    "hook": "No spleen, sudden sepsis. Which bug?",
+    "answer": "C",
+    "reason": "Capnocytophaga from dog saliva causes fulminant sepsis with purpura in asplenic patients.",
+    "explanation": "Pasteurella is the commonest dog and cat bite infection, but usually causes rapid local cellulitis. In asplenia, Capnocytophaga canimorsus causes overwhelming sepsis with DIC and gangrene. Asplenic patients should get co-amoxiclav after any dog bite.",
+    "pearl": "Streptococcus pneumoniae remains the commonest cause of overwhelming post-splenectomy infection overall.",
+    "hook": "No spleen, dog bite, purpura. Which bug?",
     "clues": [
-      "post-splenectomy infection"
+      "after splenectomy"
     ],
-    "key_clue": "most often caused",
-    "trap": "D",
-    "takehome": "Post-splenectomy sepsis:\nmost often Streptococcus pneumoniae."
+    "key_clue": "2 days after a dog bite",
+    "trap": "A",
+    "takehome": "Asplenia + dog bite + purpuric sepsis:\nCapnocytophaga canimorsus.",
+    "hardened": true
   },
   {
     "id": "SB072-02",
@@ -10324,24 +10328,25 @@
     "route": "instagram",
     "chapter": "Ch 72 · The Spleen",
     "topic": "The Spleen",
-    "stem": "Where is an accessory spleen most commonly found?",
+    "stem": "A patient with ITP and a platelet count of 15,000/µL is having laparoscopic splenectomy. When should platelets be transfused, if needed?",
     "options": [
-      "Splenic hilum",
-      "Greater omentum",
-      "Pelvis",
-      "Left ovary"
+      "The night before surgery",
+      "At induction of anaesthesia",
+      "Routinely after skin closure",
+      "After the splenic artery is ligated"
     ],
-    "answer": "A",
-    "reason": "Most accessory spleens lie near the hilum.",
-    "explanation": "Accessory spleens are most often at the splenic hilum, followed by the tail of the pancreas and the ligaments around the spleen. They matter in haematological disease, where a missed accessory spleen causes relapse.",
-    "pearl": "Second commonest site is the pancreatic tail.",
-    "hook": "Accessory spleen. Where do you look first?",
+    "answer": "D",
+    "reason": "Platelets given before the splenic artery is controlled are destroyed by the spleen.",
+    "explanation": "In ITP, transfused platelets are rapidly removed by the spleen, so they are held until the splenic artery is clamped or ligated, and usually given only for bleeding. Steroids or IVIG raise the count before surgery. Accessory spleens are searched for and removed to prevent relapse.",
+    "pearl": "Most accessory spleens lie at the splenic hilum.",
+    "hook": "ITP splenectomy. When do the platelets go in?",
     "clues": [
-      "accessory spleen"
+      "platelet count of 15,000/µL"
     ],
-    "key_clue": "most commonly found",
-    "trap": "B",
-    "takehome": "Accessory spleen: most often at the splenic hilum,\nthen the pancreatic tail."
+    "key_clue": "When should platelets be transfused",
+    "trap": "A",
+    "takehome": "ITP splenectomy: give platelets after\nthe splenic artery is ligated.",
+    "hardened": true
   },
   {
     "id": "SB072-05",
@@ -10424,24 +10429,25 @@
     "route": "instagram",
     "chapter": "Ch 72 · The Spleen",
     "topic": "The Spleen",
-    "stem": "What is the most common source of a splenic abscess?",
+    "stem": "A diabetic with endocarditis has a single 5-cm unilocular splenic abscess and is stable. What is the first-line treatment?",
     "options": [
-      "Perforated peptic ulcer",
-      "Acute pyelonephritis",
-      "Acute pancreatitis",
-      "Bacterial endocarditis"
+      "Antibiotics with percutaneous drainage",
+      "Emergency open splenectomy",
+      "Antibiotics alone for 2 weeks",
+      "Splenic artery embolisation"
     ],
-    "answer": "D",
-    "reason": "Septic emboli from infected heart valves seed the spleen.",
-    "explanation": "Splenic abscess usually comes from blood-borne spread, most often endocarditis. Immunosuppression and drug use raise the risk. Single abscesses can be drained percutaneously; multiple ones may need splenectomy.",
-    "pearl": "Echo every patient with a splenic abscess.",
-    "hook": "Pus in the spleen. Where did it come from?",
+    "answer": "A",
+    "reason": "A single unilocular abscess in a stable patient usually responds to antibiotics with image-guided drainage.",
+    "explanation": "Percutaneous drainage succeeds in most unilocular abscesses and preserves the spleen. Splenectomy is reserved for multilocular or multiple abscesses, failed drainage or rupture. Endocarditis is the commonest source, so echocardiography is part of the work-up.",
+    "pearl": "Fungal splenic microabscesses in neutropenic patients are treated with antifungals, not drainage.",
+    "hook": "Single splenic abscess, patient stable. Knife or needle?",
     "clues": [
-      "splenic abscess"
+      "endocarditis"
     ],
-    "key_clue": "most common source",
-    "trap": "A",
-    "takehome": "Splenic abscess: think endocarditis first.\nGet an echocardiogram."
+    "key_clue": "single 5-cm unilocular splenic abscess",
+    "trap": "B",
+    "takehome": "Single splenic abscess: antibiotics + drainage.\nSplenectomy if multiloculated or it fails.",
+    "hardened": true
   },
   {
     "id": "SB072-09",
@@ -10549,24 +10555,25 @@
     "route": "instagram",
     "chapter": "Ch 73 · The Thyroid",
     "topic": "The Thyroid",
-    "stem": "Before thyroidectomy for medullary thyroid carcinoma, what must be excluded first?",
+    "stem": "A 35-year-old with medullary thyroid cancer has BP of 180/110 mmHg, raised plasma metanephrines and a 4-cm adrenal mass. What is the correct order of treatment?",
     "options": [
-      "Pituitary adenoma",
-      "Primary hyperparathyroidism",
-      "Phaeochromocytoma",
-      "Insulinoma"
+      "Thyroidectomy first, then adrenalectomy",
+      "Alpha-blockade, adrenalectomy, then thyroidectomy",
+      "Both operations together without preparation",
+      "Thyroidectomy under beta-blocker cover"
     ],
-    "answer": "C",
-    "reason": "An unrecognised phaeochromocytoma can cause a fatal crisis under anaesthesia.",
-    "explanation": "Medullary carcinoma may be part of MEN 2, which includes phaeochromocytoma. Plasma metanephrines are checked first. If positive, the adrenal tumour is removed before the thyroid.",
-    "pearl": "Adrenal first, then thyroid.",
-    "hook": "Medullary thyroid cancer. What do you check before the neck?",
+    "answer": "B",
+    "reason": "In MEN 2, a phaeochromocytoma is removed first, after alpha-blockade, to avoid a hypertensive crisis.",
+    "explanation": "Every patient with MTC needs plasma metanephrines before thyroid surgery, because about half of MEN 2A patients have phaeochromocytoma. Operating on the thyroid first risks a fatal catecholamine crisis under anaesthesia. Alpha-blockade comes first, then adrenalectomy, then thyroidectomy.",
+    "pearl": "Germline RET testing is advised for every patient with medullary thyroid cancer.",
+    "hook": "MTC plus high BP. Which operation first?",
     "clues": [
-      "medullary thyroid carcinoma"
+      "medullary thyroid cancer"
     ],
-    "key_clue": "must be excluded first",
-    "trap": "B",
-    "takehome": "Medullary carcinoma: exclude phaeochromocytoma\nbefore thyroid surgery."
+    "key_clue": "raised plasma metanephrines",
+    "trap": "A",
+    "takehome": "MTC + phaeochromocytoma: alpha-block, remove\nthe adrenal first, then the thyroid.",
+    "hardened": true
   },
   {
     "id": "SB073-04",
@@ -10649,24 +10656,25 @@
     "route": "instagram",
     "chapter": "Ch 73 · The Thyroid",
     "topic": "The Thyroid",
-    "stem": "After total thyroidectomy for papillary carcinoma, which blood test is used to watch for recurrence?",
+    "stem": "After total thyroidectomy and radioiodine for papillary cancer, stimulated thyroglobulin is rising, but neck ultrasound and the radioiodine scan are negative. What next?",
     "options": [
-      "Thyroglobulin with its antibodies",
-      "Carcinoembryonic antigen",
-      "Thyroid peroxidase antibodies",
-      "Calcitonin"
+      "Reassure, as the scans are negative",
+      "Empirical high-dose radioiodine for all",
+      "FDG PET-CT",
+      "Completion surgery to the thyroid bed"
     ],
-    "answer": "A",
-    "reason": "Thyroglobulin comes only from thyroid tissue, normal or cancerous.",
-    "explanation": "After total thyroidectomy and ablation, thyroglobulin should be very low. A rising level suggests recurrence. Thyroglobulin antibodies must be measured too, because they make the result unreliable.",
-    "pearl": "Calcitonin is the marker for medullary carcinoma.",
-    "hook": "Papillary cancer follow-up. Which blood test?",
+    "answer": "C",
+    "reason": "Rising thyroglobulin with a negative iodine scan suggests iodine-refractory disease, which is often FDG-avid.",
+    "explanation": "Dedifferentiated thyroid cancer loses iodine uptake but gains glucose uptake (the flip-flop phenomenon). FDG PET-CT localises disease for surgery or other treatment and predicts a worse prognosis. Thyroglobulin antibodies must be checked, as they make thyroglobulin falsely low.",
+    "pearl": "Rising thyroglobulin antibodies can themselves be a marker of recurrence.",
+    "hook": "Thyroglobulin rising, scans clear. Where is it?",
     "clues": [
-      "papillary carcinoma"
+      "papillary cancer"
     ],
-    "key_clue": "watch for recurrence",
-    "trap": "D",
-    "takehome": "Differentiated thyroid cancer follow-up:\nthyroglobulin plus thyroglobulin antibodies."
+    "key_clue": "stimulated thyroglobulin is rising",
+    "trap": "B",
+    "takehome": "Rising thyroglobulin, negative iodine scan:\nFDG PET-CT (flip-flop).",
+    "hardened": true
   },
   {
     "id": "SB073-08",
@@ -10724,24 +10732,25 @@
     "route": "instagram",
     "chapter": "Ch 73 · The Thyroid",
     "topic": "The Thyroid",
-    "stem": "Perioral tingling and a positive Chvostek sign appear the day after total thyroidectomy. What is the usual cause?",
+    "stem": "The morning after total thyroidectomy, a patient is symptom-free but PTH is 6 pg/mL and calcium is at the lower limit. What is the best plan?",
     "options": [
-      "Parathyroid devascularisation",
-      "Recurrent laryngeal nerve injury",
-      "Excess thyroxine replacement",
-      "Thyroid storm"
+      "Wait for symptoms before treating",
+      "Discharge with no treatment",
+      "IV calcium gluconate infusion for 3 days",
+      "Start oral calcium and calcitriol now"
     ],
-    "answer": "A",
-    "reason": "Damaged blood supply to the parathyroids lowers PTH.",
-    "explanation": "Temporary hypoparathyroidism is the commonest complication of total thyroidectomy. A low PTH on the morning after surgery predicts it. Calcium and calcitriol are given, and most cases recover within weeks.",
-    "pearl": "Check PTH the morning after total thyroidectomy.",
-    "hook": "Tingling lips after thyroidectomy. Why?",
+    "answer": "D",
+    "reason": "A very low PTH predicts hypocalcaemia, so early oral calcium and calcitriol prevent symptoms.",
+    "explanation": "A postoperative PTH below about 10–15 pg/mL predicts hypocalcaemia from parathyroid stunning or devascularisation. Starting oral calcium and active vitamin D early shortens the stay and prevents tetany. IV calcium is kept for symptomatic or severe hypocalcaemia.",
+    "pearl": "Hypoparathyroidism is usually called permanent if it lasts more than 6 months.",
+    "hook": "PTH 6 the morning after thyroidectomy. Treat now?",
     "clues": [
-      "total thyroidectomy"
+      "symptom-free"
     ],
-    "key_clue": "positive Chvostek sign",
-    "trap": "B",
-    "takehome": "Hypocalcaemia after thyroidectomy:\nusually parathyroid devascularisation."
+    "key_clue": "PTH is 6 pg/mL",
+    "trap": "A",
+    "takehome": "Low PTH after thyroidectomy: start oral calcium\nand calcitriol before symptoms.",
+    "hardened": true
   },
   {
     "id": "SB074-01",
@@ -11024,24 +11033,25 @@
     "route": "instagram",
     "chapter": "Ch 75 · The Adrenal Glands",
     "topic": "The Adrenal Glands",
-    "stem": "On non-contrast CT, which attenuation means an adrenal mass is a lipid-rich adenoma?",
+    "stem": "An incidental 3-cm adrenal mass measures 25 HU on non-contrast CT. On adrenal protocol CT, absolute washout at 15 minutes is 70%. What is it most likely to be?",
     "options": [
-      "Under 10 HU",
-      "20 to 30 HU",
-      "40 to 50 HU",
-      "Over 60 HU"
+      "Lipid-poor adenoma",
+      "Adrenocortical carcinoma",
+      "Phaeochromocytoma",
+      "Metastasis"
     ],
     "answer": "A",
-    "reason": "Fat in adenomas makes them low density.",
-    "explanation": "Lipid-rich adenomas measure 10 Hounsfield units or less without contrast. Higher values need more imaging, such as washout CT. Large, dense or irregular masses raise concern for carcinoma or phaeochromocytoma.",
-    "pearl": "Low density is reassuring.",
-    "hook": "Adrenal mass on CT. Which number reassures you?",
+    "reason": "Absolute washout of 60% or more (relative 40% or more) suggests an adenoma, even when lipid-poor.",
+    "explanation": "About a third of adenomas are lipid-poor, measuring over 10 HU. Adenomas wash out contrast quickly, while carcinomas, metastases and most phaeochromocytomas wash out slowly. Some phaeochromocytomas wash out fast, so metanephrines are still checked.",
+    "pearl": "Under 10 HU on non-contrast CT means a lipid-rich adenoma.",
+    "hook": "Adrenal mass 25 HU. Fast washout. Benign?",
     "clues": [
-      "non-contrast CT"
+      "incidental 3-cm adrenal mass"
     ],
-    "key_clue": "lipid-rich adenoma",
-    "trap": "B",
-    "takehome": "Non-contrast CT under 10 HU:\nlipid-rich benign adenoma."
+    "key_clue": "absolute washout at 15 minutes is 70%",
+    "trap": "C",
+    "takehome": "Adrenal washout: absolute 60% or more,\nrelative 40% or more = adenoma.",
+    "hardened": true
   },
   {
     "id": "SB075-03",
@@ -11049,24 +11059,25 @@
     "route": "instagram",
     "chapter": "Ch 75 · The Adrenal Glands",
     "topic": "The Adrenal Glands",
-    "stem": "Surgery is planned for a phaeochromocytoma. Which drug is started first?",
+    "stem": "A patient with phaeochromocytoma has taken phenoxybenzamine for 10 days. BP is controlled but heart rate is 120/min. What next?",
     "options": [
-      "Diuretic such as furosemide",
-      "ACE inhibitor alone",
-      "Beta-blocker such as propranolol",
-      "Alpha-blocker such as phenoxybenzamine"
+      "Stop phenoxybenzamine",
+      "Add a beta-blocker",
+      "Proceed to surgery today",
+      "Add a diuretic"
     ],
-    "answer": "D",
-    "reason": "Beta-blockade first leaves alpha effects unopposed.",
-    "explanation": "Alpha-blockade for 1 to 2 weeks controls blood pressure and expands the contracted blood volume. A beta-blocker is added only afterwards for tachycardia. Starting a beta-blocker first can cause a hypertensive crisis.",
-    "pearl": "Alpha first, beta second, never the reverse.",
-    "hook": "Phaeochromocytoma surgery. Which drug first?",
+    "answer": "B",
+    "reason": "Beta-blockers are added only after adequate alpha-blockade, to control reflex tachycardia.",
+    "explanation": "Alpha-blockade for 10–14 days, with salt and fluid loading, comes first. Reflex tachycardia is then treated with a beta-blocker. Starting a beta-blocker first leaves alpha effects unopposed and can cause a hypertensive crisis.",
+    "pearl": "Calcium channel blockers or metyrosine are alternatives or additions to alpha-blockers.",
+    "hook": "Alpha-blocked phaeo, pulse 120. Next?",
     "clues": [
-      "phaeochromocytoma"
+      "phenoxybenzamine for 10 days"
     ],
-    "key_clue": "started first",
+    "key_clue": "heart rate is 120/min",
     "trap": "C",
-    "takehome": "Phaeochromocytoma: alpha-blocker first,\nbeta-blocker only after."
+    "takehome": "Phaeo prep: alpha first, then beta for tachycardia.\nNever beta first.",
+    "hardened": true
   },
   {
     "id": "SB075-04",
@@ -11249,24 +11260,25 @@
     "route": "instagram",
     "chapter": "Ch 76 · Pancreatic Neuroendocrine Tumors",
     "topic": "Pancreatic Neuroendocrine Tumors",
-    "stem": "Which test confirms an insulinoma?",
+    "stem": "During a supervised fast, a nurse becomes confused with glucose of 40 mg/dL. Insulin is high, C-peptide is low and the sulfonylurea screen is negative. What is the cause?",
     "options": [
-      "Secretin stimulation test",
-      "Random insulin level",
-      "Oral glucose tolerance test",
-      "Supervised 72-hour fast"
+      "Insulinoma",
+      "Sulfonylurea ingestion",
+      "Injected insulin",
+      "Non-islet cell tumour hypoglycaemia"
     ],
-    "answer": "D",
-    "reason": "Hypoglycaemia with inappropriate insulin during a fast proves it.",
-    "explanation": "During a supervised fast, insulinoma patients become hypoglycaemic while insulin, C-peptide and proinsulin stay high. Most become hypoglycaemic within 48 hours. Sulfonylurea screening excludes drug-induced cases.",
-    "pearl": "Check sulfonylurea levels to exclude factitious cases.",
-    "hook": "Suspected insulinoma. How do you prove it?",
+    "answer": "C",
+    "reason": "High insulin with suppressed C-peptide means the insulin is not coming from the pancreas.",
+    "explanation": "Insulinoma and sulfonylureas raise both insulin and C-peptide, as well as proinsulin. Injected insulin suppresses the patient's own secretion, so C-peptide is low. Non-islet cell tumours cause hypoglycaemia through IGF-2, with low insulin.",
+    "pearl": "The 72-hour supervised fast is the gold-standard test for insulinoma.",
+    "hook": "Hypoglycaemic nurse. High insulin, low C-peptide.",
     "clues": [
-      "insulinoma"
+      "supervised fast"
     ],
-    "key_clue": "confirms",
-    "trap": "C",
-    "takehome": "Insulinoma: confirm with a supervised 72-hour fast."
+    "key_clue": "C-peptide is low",
+    "trap": "A",
+    "takehome": "High insulin, low C-peptide = injected insulin.\nBoth high = insulinoma or sulfonylurea.",
+    "hardened": true
   },
   {
     "id": "SB076-02",
@@ -11399,24 +11411,25 @@
     "route": "instagram",
     "chapter": "Ch 76 · Pancreatic Neuroendocrine Tumors",
     "topic": "Pancreatic Neuroendocrine Tumors",
-    "stem": "Which pancreatic tumour is linked to diabetes, gallstones and steatorrhoea?",
+    "stem": "A patient with neurofibromatosis type 1 has jaundice from a periampullary duodenal tumour with psammoma bodies. Which tumour is it most likely to be?",
     "options": [
       "Gastrinoma",
+      "VIPoma",
       "Insulinoma",
-      "Somatostatinoma",
-      "VIPoma"
+      "Somatostatinoma"
     ],
-    "answer": "C",
-    "reason": "Somatostatin inhibits insulin, gallbladder emptying and pancreatic enzymes.",
-    "explanation": "Somatostatin blocks many hormones, so these tumours cause diabetes, gallstones and fatty stools. Many arise in the duodenum, some with neurofibromatosis type 1. They are often found late.",
-    "pearl": "Duodenal somatostatinomas occur with neurofibromatosis.",
-    "hook": "Diabetes, gallstones, fatty stools. One tumour?",
+    "answer": "D",
+    "reason": "Duodenal (periampullary) somatostatinomas with psammoma bodies are linked to NF1.",
+    "explanation": "Duodenal somatostatinomas in NF1 are usually small and often non-functioning, presenting with jaundice or bleeding. Pancreatic somatostatinomas are larger and more often cause diabetes, gallstones and steatorrhoea. Psammoma bodies are a typical clue in the duodenal type.",
+    "pearl": "NF1 is also linked to GIST and phaeochromocytoma.",
+    "hook": "NF1 and a duodenal tumour. Which one?",
     "clues": [
-      "gallstones and steatorrhoea"
+      "neurofibromatosis type 1"
     ],
-    "key_clue": "diabetes",
-    "trap": "B",
-    "takehome": "Diabetes, gallstones and steatorrhoea:\nsomatostatinoma."
+    "key_clue": "psammoma bodies",
+    "trap": "A",
+    "takehome": "NF1 + duodenal NET with psammoma bodies:\nsomatostatinoma.",
+    "hardened": true
   },
   {
     "id": "SB076-08",
@@ -11524,24 +11537,25 @@
     "route": "instagram",
     "chapter": "Ch 77 · Neuroendocrine Neoplasms (Carcinoid Tumors)",
     "topic": "Neuroendocrine Neoplasms (Carcinoid Tumors)",
-    "stem": "Which urine test supports a diagnosis of carcinoid syndrome?",
+    "stem": "A patient's 24-hour urine 5-HIAA is mildly raised, but imaging is normal. Which diet before the test could explain it?",
     "options": [
-      "24-hour VMA",
-      "Urine metanephrines",
-      "24-hour 5-HIAA",
-      "Urine free cortisol"
+      "Bananas, avocados and walnuts",
+      "Red meat and eggs",
+      "Rice and lentils",
+      "Dairy products"
     ],
-    "answer": "C",
-    "reason": "5-HIAA is the breakdown product of serotonin.",
-    "explanation": "Urinary 5-hydroxyindoleacetic acid is raised in most patients with carcinoid syndrome. Bananas, walnuts, avocado and some drugs can raise it falsely, so diet is restricted before the test.",
-    "pearl": "Avoid bananas and walnuts before the test.",
-    "hook": "Flushing and diarrhoea. Which urine test?",
+    "answer": "A",
+    "reason": "Serotonin-rich foods such as bananas, avocados, pineapple and walnuts raise urinary 5-HIAA.",
+    "explanation": "These foods, and some drugs, should be avoided for 2–3 days before the collection. Urinary 5-HIAA is most useful for midgut NETs with liver metastases. Plasma 5-HIAA is an alternative.",
+    "pearl": "Hindgut NETs rarely raise 5-HIAA because they make little serotonin.",
+    "hook": "5-HIAA raised, scans normal. What did they eat?",
     "clues": [
-      "urine test"
+      "imaging is normal"
     ],
-    "key_clue": "carcinoid syndrome",
-    "trap": "A",
-    "takehome": "Carcinoid syndrome: 24-hour urine 5-HIAA."
+    "key_clue": "24-hour urine 5-HIAA is mildly raised",
+    "trap": "B",
+    "takehome": "Avoid bananas, avocados, pineapple, walnuts\nfor 2–3 days before a 5-HIAA test.",
+    "hardened": true
   },
   {
     "id": "SB077-03",
@@ -11624,24 +11638,25 @@
     "route": "instagram",
     "chapter": "Ch 77 · Neuroendocrine Neoplasms (Carcinoid Tumors)",
     "topic": "Neuroendocrine Neoplasms (Carcinoid Tumors)",
-    "stem": "Which heart lesions are typical of carcinoid heart disease?",
+    "stem": "Why does carcinoid heart disease usually spare the left-sided valves?",
     "options": [
-      "Tricuspid regurgitation and pulmonary stenosis",
-      "Aortic stenosis",
-      "Left atrial myxoma",
-      "Mitral stenosis and aortic regurgitation"
+      "Left-sided valves are thicker",
+      "The lungs break down serotonin first",
+      "Octreotide protects the mitral valve",
+      "Serotonin acts only on right-sided endothelium"
     ],
-    "answer": "A",
-    "reason": "Serotonin is inactivated in the lungs, so the left heart is spared.",
-    "explanation": "Vasoactive substances reaching the right heart cause fibrous plaques on the tricuspid and pulmonary valves. Right heart failure follows. Left-sided lesions suggest a lung primary or a hole in the heart.",
-    "pearl": "Echo all patients with carcinoid syndrome.",
-    "hook": "Carcinoid syndrome and a murmur. Which valves?",
+    "answer": "B",
+    "reason": "Lung monoamine oxidase inactivates serotonin before it reaches the left heart.",
+    "explanation": "Liver metastases release serotonin into the hepatic veins, so the right heart valves are exposed first, causing tricuspid regurgitation and pulmonary stenosis. The lungs inactivate it before it reaches the left heart. Left-sided disease suggests a patent foramen ovale, a bronchial NET or very high levels.",
+    "pearl": "NT-proBNP is used to screen for carcinoid heart disease.",
+    "hook": "Carcinoid heart: why only the right side?",
     "clues": [
       "carcinoid heart disease"
     ],
-    "key_clue": "heart lesions",
-    "trap": "D",
-    "takehome": "Carcinoid heart disease: right-sided valves,\ntricuspid regurgitation and pulmonary stenosis."
+    "key_clue": "spare the left-sided valves",
+    "trap": "A",
+    "takehome": "Carcinoid heart: right-sided valves.\nLeft-sided? Think PFO or bronchial NET.",
+    "hardened": true
   },
   {
     "id": "SB077-07",
@@ -11749,24 +11764,25 @@
     "route": "instagram",
     "chapter": "Ch 78 · The Multiple Endocrine Neoplasia Syndromes",
     "topic": "The Multiple Endocrine Neoplasia Syndromes",
-    "stem": "What is the most common manifestation of MEN 1?",
+    "stem": "A patient with MEN 1 has both primary hyperparathyroidism and Zollinger–Ellison syndrome. Which is usually treated surgically first?",
     "options": [
-      "Primary hyperparathyroidism",
-      "Gastrinoma",
-      "Insulinoma",
-      "Pituitary prolactinoma"
+      "The duodenal gastrinomas",
+      "The pituitary",
+      "The parathyroid glands",
+      "Neither; total gastrectomy first"
     ],
-    "answer": "A",
-    "reason": "Almost all MEN 1 patients develop hyperparathyroidism.",
-    "explanation": "Hyperparathyroidism affects about 95 percent of MEN 1 patients and is usually the first feature. Pancreatic and duodenal tumours and pituitary adenomas are the other main parts. It involves all four glands.",
-    "pearl": "MEN 1 hyperparathyroidism is multiglandular.",
-    "hook": "MEN 1. What shows up first and most?",
+    "answer": "C",
+    "reason": "Correcting hypercalcaemia lowers gastrin and acid output, often easing the ZES.",
+    "explanation": "Calcium stimulates gastrin release, so parathyroidectomy (subtotal, or total with autotransplant, plus thymectomy) comes first. MEN 1 gastrinomas are usually small and multiple in the duodenum, and PPIs control the acid. Primary hyperparathyroidism is the commonest feature of MEN 1.",
+    "pearl": "MEN 1 gastrinomas are usually multiple duodenal tumours under 1 cm.",
+    "hook": "MEN 1 with high calcium and ulcers. Operate where first?",
     "clues": [
       "MEN 1"
     ],
-    "key_clue": "most common manifestation",
-    "trap": "B",
-    "takehome": "Most common feature of MEN 1:\nprimary hyperparathyroidism."
+    "key_clue": "primary hyperparathyroidism and Zollinger–Ellison syndrome",
+    "trap": "A",
+    "takehome": "MEN 1 with PHPT and ZES: fix the parathyroids\nfirst; calcium drives gastrin.",
+    "hardened": true
   },
   {
     "id": "SB078-02",
@@ -12199,24 +12215,25 @@
     "route": "instagram",
     "chapter": "Ch 79 · Preoperative Management of the Hernia Patient",
     "topic": "Preoperative Management of the Hernia Patient",
-    "stem": "A 72-year-old man is listed for inguinal hernia repair. Which symptom should prompt assessment before surgery?",
+    "stem": "Which anaesthetic technique gives the lowest rate of urinary retention after open inguinal hernia repair?",
     "options": [
-      "Occasional heartburn",
-      "Straining to pass urine",
-      "Seasonal hay fever",
-      "Mild knee pain"
+      "General anaesthesia",
+      "Spinal anaesthesia",
+      "Epidural anaesthesia",
+      "Local anaesthesia"
     ],
-    "answer": "B",
-    "reason": "Urinary retention is common after groin hernia repair in older men.",
-    "explanation": "Prostatic obstruction raises the risk of postoperative urinary retention and may contribute to hernia formation through straining. Assessing and treating it before surgery reduces retention and catheterisation.",
-    "pearl": "Spinal anaesthesia adds to retention risk.",
-    "hook": "Old man, groin hernia. What else do you ask about?",
+    "answer": "D",
+    "reason": "Local infiltration avoids the bladder effects of spinal and general anaesthesia.",
+    "explanation": "Urinary retention after hernia repair is commoner with spinal or general anaesthesia, older age, prostatic symptoms and large IV fluid volumes. Local anaesthesia also allows fast discharge. Guidelines favour local anaesthesia for open repair of reducible primary hernias.",
+    "pearl": "Asking about prostatic symptoms before surgery helps predict retention.",
+    "hook": "Hernia repair and urinary retention. Which anaesthesia is safest?",
     "clues": [
-      "inguinal hernia repair"
+      "open inguinal hernia repair"
     ],
-    "key_clue": "prompt assessment",
-    "trap": "D",
-    "takehome": "Before inguinal repair in older men:\nask about urinary straining."
+    "key_clue": "urinary retention",
+    "trap": "B",
+    "takehome": "Open hernia repair: local anaesthesia gives\nthe least urinary retention.",
+    "hardened": true
   },
   {
     "id": "SB079-10",
@@ -12224,24 +12241,25 @@
     "route": "instagram",
     "chapter": "Ch 79 · Preoperative Management of the Hernia Patient",
     "topic": "Preoperative Management of the Hernia Patient",
-    "stem": "When should prophylactic cefazolin be given before hernia repair?",
+    "stem": "A 130-kg patient is having open mesh hernia repair that may last over 4 hours. What is the correct cefazolin prophylaxis?",
     "options": [
-      "At skin closure, after the mesh is in",
-      "Daily for 5 days after surgery",
-      "Within 60 minutes before incision",
-      "The night before surgery on the ward"
+      "3 g within 60 minutes before incision, redosed at 4 hours",
+      "2 g within 60 minutes before incision",
+      "1 g at induction only",
+      "3 g after skin closure"
     ],
-    "answer": "C",
-    "reason": "Antibiotic levels must be high when the skin is cut.",
-    "explanation": "A single dose given within 60 minutes before incision gives peak tissue levels during surgery. Re-dosing is needed for long operations. Continuing antibiotics after surgery does not lower infection.",
-    "pearl": "Re-dose cefazolin after about 4 hours.",
-    "hook": "Antibiotic for hernia repair. When exactly?",
+    "answer": "A",
+    "reason": "Patients weighing 120 kg or more need 3 g, and cefazolin is redosed every 4 hours.",
+    "explanation": "Standard dosing is 2 g, increased to 3 g at 120 kg or more. It is given within 60 minutes before incision and redosed after about 4 hours or heavy blood loss. Continuing prophylaxis after surgery adds no benefit.",
+    "pearl": "Vancomycin and fluoroquinolones start up to 120 minutes before incision because of their longer infusions.",
+    "hook": "130 kg, long hernia repair. Cefazolin dose?",
     "clues": [
-      "prophylactic cefazolin"
+      "130-kg patient"
     ],
-    "key_clue": "before hernia repair",
-    "trap": "A",
-    "takehome": "Prophylactic antibiotic:\nwithin 60 minutes before incision."
+    "key_clue": "may last over 4 hours",
+    "trap": "B",
+    "takehome": "Cefazolin: 2 g, 3 g if 120 kg or more,\nwithin 60 min of incision, redose at 4 h.",
+    "hardened": true
   },
   {
     "id": "SB080-01",
@@ -12499,24 +12517,25 @@
     "route": "instagram",
     "chapter": "Ch 81 · Hernias of the Abdominal Wall: Atypical Locations",
     "topic": "Hernias of the Abdominal Wall: Atypical Locations",
-    "stem": "Where does a Spigelian hernia typically occur?",
+    "stem": "A Spigelian hernia is found on CT in a patient with occasional pain. Why is repair advised rather than observation?",
     "options": [
-      "Linea alba, above the umbilicus",
-      "Inferior lumbar triangle of Petit",
-      "Obturator canal in the pelvis",
-      "Semilunar line, below the arcuate line"
+      "It usually contains bladder",
+      "Its narrow neck carries a high risk of incarceration",
+      "It can turn malignant",
+      "It cannot be repaired laparoscopically later"
     ],
-    "answer": "D",
-    "reason": "The Spigelian aponeurosis is weakest below the arcuate line.",
-    "explanation": "Spigelian hernias pass through the aponeurosis between the lateral edge of rectus and the semilunar line, most often below the arcuate line. They are small, so the risk of incarceration is high and repair is advised.",
-    "pearl": "Small neck means high incarceration risk.",
-    "hook": "Hernia lateral to rectus, low down. Name it?",
+    "answer": "B",
+    "reason": "The defect in the aponeurosis is small and rigid, so incarceration and strangulation are relatively common.",
+    "explanation": "Spigelian hernias pass through the Spigelian aponeurosis along the semilunar line, usually below the arcuate line. They lie under the intact external oblique, so they are hard to feel and are often found on ultrasound or CT. Laparoscopic or open mesh repair is advised.",
+    "pearl": "Most lie in the Spigelian belt, within about 6 cm above the line joining the anterior superior iliac spines.",
+    "hook": "Spigelian hernia, mild pain. Watch or repair?",
     "clues": [
-      "Spigelian hernia"
+      "occasional pain"
     ],
-    "key_clue": "typically occur",
+    "key_clue": "Spigelian hernia",
     "trap": "A",
-    "takehome": "Spigelian hernia: at the semilunar line,\nusually below the arcuate line."
+    "takehome": "Spigelian hernia: narrow neck, high strangulation risk.\nRepair it.",
+    "hardened": true
   },
   {
     "id": "SB081-02",
@@ -12599,24 +12618,25 @@
     "route": "instagram",
     "chapter": "Ch 81 · Hernias of the Abdominal Wall: Atypical Locations",
     "topic": "Hernias of the Abdominal Wall: Atypical Locations",
-    "stem": "What is special about a Richter hernia?",
+    "stem": "An 80-year-old woman has a tender, irreducible femoral lump for 2 days. She is barely vomiting and is still passing flatus. Why may obstruction be absent?",
     "options": [
-      "It contains a Meckel diverticulum",
-      "It contains the appendix",
-      "Only part of the bowel wall is trapped",
-      "It passes through the sciatic notch"
+      "It is a Littre hernia",
+      "Femoral hernias never obstruct",
+      "Only part of the bowel wall circumference is trapped",
+      "It holds only omentum, so no surgery is needed"
     ],
     "answer": "C",
-    "reason": "Part of the wall can strangulate without obstruction.",
-    "explanation": "In a Richter hernia only part of the antimesenteric wall is caught. The bowel can strangulate and perforate while still passing contents, so obstruction may be absent. Small femoral and port-site hernias are common sites.",
-    "pearl": "No obstruction does not mean no strangulation.",
-    "hook": "Strangulated bowel, but no obstruction. How?",
+    "reason": "In a Richter hernia only part of the antimesenteric wall is trapped, so the lumen stays open while the wall can die.",
+    "explanation": "Richter hernias are commonest in femoral hernias. Because the lumen is not fully blocked, obstruction may be absent or late, delaying diagnosis while the trapped wall becomes gangrenous. A tender, irreducible femoral lump needs urgent surgery.",
+    "pearl": "A Littre hernia contains a Meckel diverticulum.",
+    "hook": "Strangulated, but still passing flatus?",
     "clues": [
-      "Richter hernia"
+      "tender, irreducible femoral lump"
     ],
-    "key_clue": "special",
-    "trap": "B",
-    "takehome": "Richter hernia: part of the bowel wall trapped;\nit can strangulate without obstructing."
+    "key_clue": "still passing flatus",
+    "trap": "D",
+    "takehome": "Richter hernia: part of the wall trapped,\nno obstruction, but it can still strangulate.",
+    "hardened": true
   },
   {
     "id": "SB081-06",
@@ -12749,24 +12769,25 @@
     "route": "instagram",
     "chapter": "Ch 82 · Inguinal Hernias",
     "topic": "Inguinal Hernias",
-    "stem": "An adult man has a primary unilateral inguinal hernia. Which repair do international guidelines recommend?",
+    "stem": "A fit 50-year-old man has primary bilateral inguinal hernias. Which repair do the HerniaSurge guidelines favour?",
     "options": [
-      "Bassini repair",
-      "Herniotomy alone",
-      "Mesh repair, open or laparoscopic",
-      "Shouldice tissue repair for all"
+      "Bilateral open Lichtenstein repair",
+      "Watchful waiting only",
+      "Bilateral Shouldice repair",
+      "Laparoendoscopic repair (TEP or TAPP)"
     ],
-    "answer": "C",
-    "reason": "Mesh lowers recurrence compared with tissue repair.",
-    "explanation": "International guidelines recommend mesh for adult inguinal hernias, by Lichtenstein or a laparoscopic approach depending on expertise. The Shouldice repair remains an option in experienced hands when mesh is not wanted.",
-    "pearl": "Choice of approach depends on the surgeon's expertise.",
-    "hook": "Adult inguinal hernia. Mesh or no mesh?",
+    "answer": "D",
+    "reason": "Laparoscopic repair treats both sides through the same ports, with less chronic pain and faster recovery.",
+    "explanation": "HerniaSurge recommends a laparoendoscopic approach for bilateral hernias when the expertise exists. For unilateral primary hernias, open Lichtenstein or laparoendoscopic repair are both acceptable. Recurrence after an anterior repair is best treated posteriorly, and vice versa.",
+    "pearl": "Mesh repair is preferred over tissue repair in adults.",
+    "hook": "Bilateral inguinal hernias. Open or keyhole?",
     "clues": [
-      "primary unilateral inguinal hernia"
+      "fit 50-year-old man"
     ],
-    "key_clue": "guidelines",
-    "trap": "D",
-    "takehome": "Adult inguinal hernia:\nmesh repair, open or laparoscopic."
+    "key_clue": "primary bilateral inguinal hernias",
+    "trap": "A",
+    "takehome": "Bilateral inguinal hernias:\nlaparoendoscopic repair (TEP or TAPP).",
+    "hardened": true
   },
   {
     "id": "SB082-02",
@@ -12899,24 +12920,25 @@
     "route": "instagram",
     "chapter": "Ch 82 · Inguinal Hernias",
     "topic": "Inguinal Hernias",
-    "stem": "Where does a direct inguinal hernia emerge relative to the inferior epigastric vessels?",
+    "stem": "During TAPP repair, a hernia is seen passing through the femoral ring. Which structure forms its lateral boundary?",
     "options": [
-      "Lateral to them",
-      "Below the inguinal ligament",
-      "Through the deep ring",
-      "Medial to them"
+      "Femoral vein",
+      "Lacunar ligament",
+      "Inferior epigastric vessels",
+      "Pectineal (Cooper's) ligament"
     ],
-    "answer": "D",
-    "reason": "Direct hernias come through Hesselbach's triangle.",
-    "explanation": "Hesselbach's triangle is bounded by the inferior epigastric vessels, the lateral edge of rectus and the inguinal ligament. Direct hernias push through its floor, medial to the vessels. Indirect hernias leave through the deep ring, lateral to them.",
-    "pearl": "Medial is direct, lateral is indirect.",
-    "hook": "Direct hernia. Which side of the epigastric vessels?",
+    "answer": "A",
+    "reason": "The femoral canal lies just medial to the femoral vein.",
+    "explanation": "The femoral ring is bounded in front by the inguinal (iliopubic) tract, behind by Cooper's ligament, medially by the lacunar ligament and laterally by the femoral vein. The mesh must cover the femoral space to prevent femoral recurrence. Femoral hernias are commoner in women.",
+    "pearl": "A direct hernia lies medial to the inferior epigastric vessels; an indirect hernia lies lateral.",
+    "hook": "Femoral ring at laparoscopy. What's on its lateral side?",
     "clues": [
-      "direct inguinal hernia"
+      "TAPP repair"
     ],
-    "key_clue": "inferior epigastric vessels",
-    "trap": "A",
-    "takehome": "Direct hernia: medial to the inferior epigastric vessels.\nIndirect: lateral."
+    "key_clue": "lateral boundary",
+    "trap": "B",
+    "takehome": "Femoral ring: lateral = femoral vein, medial = lacunar,\nback = Cooper's, front = iliopubic tract.",
+    "hardened": true
   },
   {
     "id": "SB082-08",
@@ -12924,24 +12946,25 @@
     "route": "instagram",
     "chapter": "Ch 82 · Inguinal Hernias",
     "topic": "Inguinal Hernias",
-    "stem": "What is the standard operation for an inguinal hernia in a child?",
+    "stem": "An ex-premature infant, now 44 weeks postconceptional age, has an inguinal herniotomy. What is required after surgery?",
     "options": [
-      "Laparoscopic mesh repair",
-      "Lichtenstein mesh repair",
-      "Herniotomy",
-      "Shouldice repair"
+      "Same-day discharge",
+      "Overnight apnoea monitoring",
+      "Mesh check at 6 weeks",
+      "Routine contralateral exploration"
     ],
-    "answer": "C",
-    "reason": "Paediatric hernias are a patent processus vaginalis, not a weak wall.",
-    "explanation": "Childhood inguinal hernias come from a patent processus vaginalis. Ligating and dividing the sac at the deep ring cures them. Mesh is not used because the posterior wall is normal and growth continues.",
-    "pearl": "Premature infants have higher rates and bilateral hernias.",
-    "hook": "Child with an inguinal hernia. Which operation?",
+    "answer": "B",
+    "reason": "Ex-premature infants under about 60 weeks postconceptional age risk apnoea after anaesthesia.",
+    "explanation": "Anaesthesia can trigger apnoea and bradycardia in ex-premature infants, so they are admitted for monitoring. Spinal anaesthesia may lower the risk. Children's hernias are treated by herniotomy alone, without mesh.",
+    "pearl": "Inguinal hernias in premature infants carry a high risk of incarceration, so repair is not delayed long.",
+    "hook": "Ex-prem baby after herniotomy. Home today?",
     "clues": [
-      "in a child"
+      "ex-premature infant"
     ],
-    "key_clue": "standard operation",
-    "trap": "B",
-    "takehome": "Paediatric inguinal hernia:\nherniotomy, no mesh."
+    "key_clue": "44 weeks postconceptional age",
+    "trap": "A",
+    "takehome": "Ex-prem infant under 60 weeks PCA after anaesthesia:\nmonitor overnight for apnoea.",
+    "hardened": true
   },
   {
     "id": "SB082-09",
@@ -13074,24 +13097,25 @@
     "route": "instagram",
     "chapter": "Ch 83 · Benign Esophageal Disorders",
     "topic": "Benign Esophageal Disorders",
-    "stem": "Through which weak area does a Zenker diverticulum herniate?",
+    "stem": "During open repair of a Zenker diverticulum, which step is essential to prevent recurrence?",
     "options": [
-      "Killian triangle",
-      "Laimer triangle",
-      "Lower oesophageal sphincter",
-      "Killian–Jamieson area"
+      "Diverticulectomy alone",
+      "Fundoplication",
+      "Cricopharyngeal myotomy",
+      "Tracheostomy"
     ],
-    "answer": "A",
-    "reason": "Between thyropharyngeus and cricopharyngeus.",
-    "explanation": "Zenker diverticulum is a pulsion diverticulum through the Killian triangle, above cricopharyngeus. It causes dysphagia, regurgitation of old food and halitosis. Treatment is cricopharyngeal myotomy, often by endoscopic stapling.",
-    "pearl": "Cricopharyngeal myotomy is the key step.",
-    "hook": "Zenker diverticulum. Where does it come through?",
+    "answer": "C",
+    "reason": "A non-relaxing cricopharyngeus causes the diverticulum; dividing it treats the cause.",
+    "explanation": "A Zenker diverticulum pushes out through Killian's triangle, between thyropharyngeus and cricopharyngeus, because the upper sphincter fails to relax. Excision, suspension or inversion without myotomy has a high recurrence. Endoscopic stapling or flexible endoscopic myotomy divides the common wall and the muscle together.",
+    "pearl": "Small diverticula of 1–2 cm can be treated by myotomy alone.",
+    "hook": "Zenker repair. Which step can't you skip?",
     "clues": [
       "Zenker diverticulum"
     ],
-    "key_clue": "weak area",
-    "trap": "B",
-    "takehome": "Zenker diverticulum: through Killian triangle,\nabove cricopharyngeus."
+    "key_clue": "prevent recurrence",
+    "trap": "A",
+    "takehome": "Zenker diverticulum: always divide\nthe cricopharyngeus.",
+    "hardened": true
   },
   {
     "id": "SB083-05",
@@ -13099,24 +13123,25 @@
     "route": "instagram",
     "chapter": "Ch 83 · Benign Esophageal Disorders",
     "topic": "Benign Esophageal Disorders",
-    "stem": "Where does a Boerhaave rupture most commonly occur?",
+    "stem": "A stable patient is diagnosed with Boerhaave rupture 10 hours after vomiting. The tear is in the left lower oesophagus, which is otherwise healthy. What is the best treatment?",
     "options": [
-      "Gastric fundus",
-      "Left posterolateral distal oesophagus",
-      "Cervical oesophagus",
-      "Right side of the upper oesophagus"
+      "Right thoracotomy and oesophagectomy",
+      "Cervical oesophagostomy and gastrostomy",
+      "Nil by mouth and antibiotics alone",
+      "Left thoracotomy, primary repair with a tissue buttress"
     ],
-    "answer": "B",
-    "reason": "The distal left wall is thinnest and least supported.",
-    "explanation": "Forceful vomiting against a closed glottis tears the left posterolateral wall just above the diaphragm. Patients have chest pain, sepsis and left pleural effusion. Early repair or drainage greatly improves survival.",
-    "pearl": "Delay beyond 24 hours sharply raises mortality.",
-    "hook": "Vomiting, then chest pain. Where's the tear?",
+    "answer": "D",
+    "reason": "An early rupture in a healthy oesophagus is repaired primarily, through the left chest where the tear lies.",
+    "explanation": "Most Boerhaave tears are in the left posterolateral distal oesophagus, so a left thoracotomy gives access. The muscle is opened to expose the full mucosal tear, which is closed in two layers and buttressed with pleura, intercostal muscle or diaphragm. Stenting with drainage is an option in selected patients.",
+    "pearl": "Mackler triad: vomiting, chest pain and surgical emphysema.",
+    "hook": "Boerhaave at 10 hours. Which side, what operation?",
     "clues": [
-      "Boerhaave rupture"
+      "10 hours after vomiting"
     ],
-    "key_clue": "most commonly occur",
-    "trap": "D",
-    "takehome": "Boerhaave: tear in the left posterolateral\ndistal oesophagus."
+    "key_clue": "left lower oesophagus",
+    "trap": "A",
+    "takehome": "Early Boerhaave, healthy oesophagus:\nleft thoracotomy, primary repair + buttress.",
+    "hardened": true
   },
   {
     "id": "SB083-06",
@@ -13174,24 +13199,25 @@
     "route": "instagram",
     "chapter": "Ch 83 · Benign Esophageal Disorders",
     "topic": "Benign Esophageal Disorders",
-    "stem": "Before antireflux surgery, which tests are essential?",
+    "stem": "Before a planned Nissen fundoplication, high-resolution manometry shows absent contractility. What should change?",
     "options": [
-      "Barium swallow and nothing else",
-      "pH study and oesophageal manometry",
-      "CT of the chest and abdomen",
-      "Gastric emptying study only"
+      "Avoid a total wrap; consider partial or none",
+      "Proceed with a 360° Nissen",
+      "Add a Heller myotomy",
+      "No change; manometry does not matter"
     ],
-    "answer": "B",
-    "reason": "Confirm reflux and exclude a motility disorder.",
-    "explanation": "Objective proof of reflux and a check of oesophageal motility are needed before fundoplication. Manometry excludes achalasia, in which a fundoplication would cause severe dysphagia. Endoscopy is also done.",
-    "pearl": "Fundoplication in achalasia is a disaster.",
-    "hook": "Before a Nissen. Which tests?",
+    "answer": "A",
+    "reason": "Without effective peristalsis, a tight total wrap can cause severe dysphagia.",
+    "explanation": "Manometry before antireflux surgery excludes achalasia and major motility disorders. Absent contractility is a relative contraindication to fundoplication; a partial wrap or another option is chosen with care. A pH study confirms reflux before any operation.",
+    "pearl": "Achalasia misdiagnosed as reflux is a classic cause of a failed fundoplication.",
+    "hook": "No peristalsis on manometry. Still do a Nissen?",
     "clues": [
-      "antireflux surgery"
+      "planned Nissen fundoplication"
     ],
-    "key_clue": "essential",
-    "trap": "A",
-    "takehome": "Before antireflux surgery:\npH study and manometry, plus endoscopy."
+    "key_clue": "absent contractility",
+    "trap": "B",
+    "takehome": "Absent contractility on manometry:\navoid a total (360°) fundoplication.",
+    "hardened": true
   },
   {
     "id": "SB083-09",
@@ -13349,24 +13375,25 @@
     "route": "instagram",
     "chapter": "Ch 84 · Esophageal Cancer",
     "topic": "Esophageal Cancer",
-    "stem": "Which complication is most common after oesophagectomy?",
+    "stem": "On day 5 after Ivor Lewis oesophagectomy, a patient develops new atrial fibrillation and a low-grade fever. What must be excluded first?",
     "options": [
-      "Pneumonia",
-      "Chyle leak",
+      "Hypokalaemia alone",
       "Anastomotic leak",
-      "Recurrent laryngeal nerve palsy"
+      "Pulmonary embolism",
+      "Thyrotoxicosis"
     ],
-    "answer": "A",
-    "reason": "Pulmonary complications lead the list.",
-    "explanation": "Pneumonia and other lung complications are the commonest problems after oesophagectomy and a major cause of death. Minimally invasive surgery, early mobilisation and physiotherapy lower them.",
-    "pearl": "Minimally invasive surgery cuts lung complications.",
-    "hook": "After oesophagectomy, what goes wrong most?",
+    "answer": "B",
+    "reason": "New AF after oesophagectomy is a classic early sign of anastomotic leak or other sepsis.",
+    "explanation": "AF occurs in about a fifth of patients after oesophagectomy and is linked to leak, pneumonia and higher mortality. CT with oral contrast and endoscopy look for a leak. Electrolytes are corrected, but the cause is sought first.",
+    "pearl": "Pneumonia is the commonest complication after oesophagectomy.",
+    "hook": "New AF on day 5 after oesophagectomy. Think what?",
     "clues": [
-      "oesophagectomy"
+      "Ivor Lewis oesophagectomy"
     ],
-    "key_clue": "most common",
-    "trap": "C",
-    "takehome": "Most common complication after oesophagectomy:\npneumonia."
+    "key_clue": "new atrial fibrillation",
+    "trap": "A",
+    "takehome": "New AF after oesophagectomy:\nlook for an anastomotic leak.",
+    "hardened": true
   },
   {
     "id": "SB084-06",
@@ -13549,24 +13576,25 @@
     "route": "instagram",
     "chapter": "Ch 85 · The Acute Abdomen",
     "topic": "The Acute Abdomen",
-    "stem": "After blunt trauma, a patient has left upper quadrant pain referred to the left shoulder tip. What does this suggest?",
+    "stem": "A stable patient with a grade III splenic injury and no contrast blush is managed non-operatively. Which statement is correct?",
     "options": [
-      "Splenic injury with diaphragmatic irritation",
-      "Left kidney injury with urine leak",
-      "Cardiac contusion from the impact",
-      "Fracture of the left lower ribs only"
+      "Strict bed rest for 2 weeks is required",
+      "Routine repeat CT is needed before discharge",
+      "Most failures occur within the first 72 hours",
+      "Vaccines are needed in case of later splenectomy"
     ],
-    "answer": "A",
-    "reason": "Blood under the diaphragm irritates the phrenic nerve.",
-    "explanation": "Kehr's sign is left shoulder pain from blood irritating the diaphragm, referred through the phrenic nerve to the C4 area. It suggests splenic injury after trauma.",
-    "pearl": "Shoulder tip pain comes from the diaphragm.",
-    "hook": "Left shoulder pain after belly trauma. Why?",
+    "answer": "C",
+    "reason": "Most non-operative failures occur early, so close monitoring in the first days matters most.",
+    "explanation": "Haemodynamically stable patients without peritonitis are managed non-operatively, with angioembolisation for a blush or high-grade injury. Routine follow-up CT is not needed in adults without new symptoms. Early mobilisation is safe, and vaccines are for patients who lose their spleen.",
+    "pearl": "Kehr sign is pain at the left shoulder tip from diaphragmatic irritation.",
+    "hook": "Grade III spleen, managed without surgery. When does it fail?",
     "clues": [
-      "blunt trauma"
+      "grade III splenic injury"
     ],
-    "key_clue": "left shoulder tip",
-    "trap": "D",
-    "takehome": "Left shoulder tip pain after trauma (Kehr's sign):\nthink splenic injury."
+    "key_clue": "no contrast blush",
+    "trap": "B",
+    "takehome": "Non-operative spleen: most failures happen\nin the first 72 hours.",
+    "hardened": true
   },
   {
     "id": "SB085-04",
@@ -13749,24 +13777,25 @@
     "route": "instagram",
     "chapter": "Ch 86 · Stomach",
     "topic": "Stomach",
-    "stem": "After endoscopic control of a bleeding duodenal ulcer, which step best prevents rebleeding in the long term?",
+    "stem": "A patient bleeding from a duodenal ulcer has a negative biopsy urease test for H. pylori at the first endoscopy, while on IV PPI. What next?",
     "options": [
-      "Lifelong aspirin",
-      "Truncal vagotomy",
-      "Repeat endoscopy every year",
-      "H. pylori eradication"
+      "Treat as H. pylori-negative",
+      "Arrange a vagotomy",
+      "Restart NSAIDs",
+      "Repeat H. pylori testing later"
     ],
     "answer": "D",
-    "reason": "Curing H. pylori removes the main cause of ulcer recurrence.",
-    "explanation": "Eradicating H. pylori greatly lowers ulcer recurrence and rebleeding. Testing in acute bleeding can be falsely negative, so a negative test should be repeated later. NSAIDs should be stopped if possible.",
-    "pearl": "Repeat a negative test later; bleeding causes false negatives.",
-    "hook": "Bleeding ulcer stopped. How do you keep it from coming back?",
+    "reason": "Acute bleeding and PPIs cause false-negative tests, so a negative result must be confirmed later.",
+    "explanation": "Blood in the stomach and PPI use lower the sensitivity of urease tests, histology and culture. Retesting off PPI for 2 weeks, by breath test or stool antigen, is advised. Eradication is the most important step in preventing rebleeding.",
+    "pearl": "Confirm eradication after treatment with a urea breath test or stool antigen.",
+    "hook": "Bleeding ulcer, negative urease test. Done?",
     "clues": [
-      "duodenal ulcer"
+      "bleeding from a duodenal ulcer"
     ],
-    "key_clue": "long term",
+    "key_clue": "while on IV PPI",
     "trap": "A",
-    "takehome": "Bleeding ulcer: eradicate H. pylori\nto prevent rebleeding."
+    "takehome": "Negative H. pylori test during a bleed or on PPI:\nretest later.",
+    "hardened": true
   },
   {
     "id": "SB086-02",
@@ -13899,24 +13928,25 @@
     "route": "instagram",
     "chapter": "Ch 86 · Stomach",
     "topic": "Stomach",
-    "stem": "A patient with long-standing gastric outlet obstruction vomits for days. Which metabolic picture is expected?",
+    "stem": "A patient with gastric outlet obstruction has vomited for days. Despite a metabolic alkalosis, the urine is acidic. Why?",
     "options": [
-      "Hyperkalaemic acidosis",
-      "Hyperchloraemic normal anion gap acidosis",
-      "Hypochloraemic hypokalaemic alkalosis",
-      "Normal electrolytes"
+      "The kidneys save sodium and lose H+ and K+",
+      "The kidneys are failing",
+      "Lactic acidosis from ischaemia",
+      "Ketoacidosis from starvation"
     ],
-    "answer": "C",
-    "reason": "Loss of acid and chloride causes alkalosis.",
-    "explanation": "Vomiting gastric juice loses hydrogen and chloride. The kidney holds sodium at the cost of potassium and hydrogen, causing paradoxical aciduria. Treatment is saline with potassium before surgery.",
-    "pearl": "Paradoxical aciduria means severe depletion.",
-    "hook": "Days of vomiting from outlet obstruction. Which blood gas?",
+    "answer": "A",
+    "reason": "Hypovolaemia drives aldosterone, so the distal tubule saves sodium and loses H+ and K+: paradoxical aciduria.",
+    "explanation": "Loss of gastric HCl causes a hypochloraemic, hypokalaemic metabolic alkalosis. Low chloride and volume make the kidney save sodium at the cost of hydrogen and potassium ions. Treatment is 0.9% saline with potassium, which corrects the alkalosis.",
+    "pearl": "Correct volume and potassium before any surgery for outlet obstruction.",
+    "hook": "Alkalotic blood, acidic urine. Why?",
     "clues": [
       "gastric outlet obstruction"
     ],
-    "key_clue": "vomits for days",
-    "trap": "B",
-    "takehome": "Gastric outlet obstruction:\nhypochloraemic hypokalaemic metabolic alkalosis."
+    "key_clue": "the urine is acidic",
+    "trap": "D",
+    "takehome": "Paradoxical aciduria: kidneys swap H+ and K+\nfor sodium. Treat with saline and potassium.",
+    "hardened": true
   },
   {
     "id": "SB086-08",
@@ -13974,24 +14004,25 @@
     "route": "instagram",
     "chapter": "Ch 86 · Stomach",
     "topic": "Stomach",
-    "stem": "Which ICU patient most clearly needs stress ulcer prophylaxis?",
+    "stem": "In the REVISE trial of ventilated ICU patients, what did prophylactic pantoprazole do compared with placebo?",
     "options": [
-      "Ventilated over 48 hours with coagulopathy",
-      "Any patient on a general surgical ward",
-      "Fit patient after day surgery",
-      "Patient on paracetamol only"
+      "Lowered 90-day mortality",
+      "Cut important upper GI bleeding, without changing mortality",
+      "Clearly increased ventilator-associated pneumonia",
+      "Had no effect on bleeding"
     ],
-    "answer": "A",
-    "reason": "Ventilation and coagulopathy are the main risk factors.",
-    "explanation": "Prolonged mechanical ventilation and coagulopathy are the strongest risk factors for stress ulcer bleeding. Prophylaxis is targeted to high-risk patients because acid suppression raises pneumonia and C. difficile risk.",
-    "pearl": "Target high-risk patients only.",
-    "hook": "ICU patient. Who really needs stress ulcer cover?",
+    "answer": "B",
+    "reason": "Pantoprazole reduced clinically important bleeding, with no significant change in 90-day mortality.",
+    "explanation": "REVISE (2024) randomised over 4,800 ventilated adults. Clinically important upper GI bleeding fell from about 3.5% to 1.0%, with no significant difference in mortality, pneumonia or C. difficile infection. Prophylaxis is most useful in high-risk patients.",
+    "pearl": "Ventilation over 48 hours and coagulopathy are the strongest risk factors for stress ulcer bleeding.",
+    "hook": "PPI for every ventilated patient? What REVISE found.",
     "clues": [
-      "ICU patient"
+      "ventilated ICU patients"
     ],
-    "key_clue": "stress ulcer prophylaxis",
-    "trap": "B",
-    "takehome": "Stress ulcer prophylaxis:\nventilated over 48 hours or coagulopathic."
+    "key_clue": "prophylactic pantoprazole",
+    "trap": "A",
+    "takehome": "REVISE: pantoprazole cut GI bleeding in ventilated\npatients, with no mortality change.",
+    "hardened": true
   },
   {
     "id": "SB087-01",
@@ -13999,24 +14030,25 @@
     "route": "instagram",
     "chapter": "Ch 87 · Gastric Cancer",
     "topic": "Gastric Cancer",
-    "stem": "What lymphadenectomy is standard for curative gastric cancer surgery?",
+    "stem": "A proximal gastric cancer does not invade the greater curvature. During total gastrectomy with D2 dissection, should the spleen be removed for the hilar nodes?",
     "options": [
-      "D3 with para-aortic nodes",
-      "D1 only",
-      "D2 lymphadenectomy",
-      "No formal lymphadenectomy"
+      "Yes, always",
+      "Only if the patient is under 60",
+      "No; it adds morbidity without survival benefit",
+      "Yes, with the distal pancreas"
     ],
     "answer": "C",
-    "reason": "The Dutch trial showed fewer cancer deaths with D2 at 15 years.",
-    "explanation": "D2 lymphadenectomy removes nodes along the coeliac branches. Long-term follow-up of the Dutch trial showed lower locoregional recurrence and cancer-related death. Spleen and pancreas preservation lowers its morbidity.",
-    "pearl": "Preserve spleen and pancreas when possible.",
-    "hook": "Gastrectomy for cancer. How many nodes?",
+    "reason": "JCOG0110 showed no survival benefit from splenectomy, with more complications.",
+    "explanation": "Routine splenectomy for hilar nodes raised morbidity without improving survival when the tumour did not involve the greater curvature. D2 lymphadenectomy remains standard for curable gastric cancer. Splenectomy may still be considered for greater curvature tumours.",
+    "pearl": "At least 16 nodes are needed for accurate staging of gastric cancer.",
+    "hook": "D2 for proximal gastric cancer. Take the spleen?",
     "clues": [
-      "curative gastric cancer surgery"
+      "proximal gastric cancer"
     ],
-    "key_clue": "standard",
-    "trap": "B",
-    "takehome": "Curative gastrectomy:\nD2 lymphadenectomy."
+    "key_clue": "does not invade the greater curvature",
+    "trap": "A",
+    "takehome": "D2 total gastrectomy: keep the spleen unless\nthe greater curve is involved (JCOG0110).",
+    "hardened": true
   },
   {
     "id": "SB087-02",
@@ -14049,24 +14081,25 @@
     "route": "instagram",
     "chapter": "Ch 87 · Gastric Cancer",
     "topic": "Gastric Cancer",
-    "stem": "An adenocarcinoma lies in the gastric antrum. What is the usual operation?",
+    "stem": "A T3 antral adenocarcinoma has an infiltrative growth pattern. What gross proximal margin does the Japanese guideline advise for distal gastrectomy?",
     "options": [
-      "Distal gastrectomy with D2",
-      "Wedge resection",
-      "Gastrojejunostomy bypass",
-      "Total gastrectomy with D2"
+      "1 cm",
+      "2 cm",
+      "3 cm",
+      "5 cm"
     ],
-    "answer": "A",
-    "reason": "A distal tumour with a clear margin does not need total gastrectomy.",
-    "explanation": "For distal cancers, subtotal gastrectomy gives the same survival as total gastrectomy, with better nutrition and quality of life. Total gastrectomy is used for proximal or diffuse tumours.",
-    "pearl": "Diffuse-type tumours need wider margins.",
-    "hook": "Antral cancer. Total or subtotal?",
+    "answer": "D",
+    "reason": "For T2 or deeper tumours, 3 cm is advised for expansive growth and 5 cm for infiltrative growth.",
+    "explanation": "Early (T1) cancers need a 2 cm gross margin. When the margin is close, frozen section of the resection line confirms clearance. If an adequate proximal margin cannot be achieved, total gastrectomy is needed.",
+    "pearl": "Distal gastrectomy is standard for antral cancer when an adequate proximal margin is possible.",
+    "hook": "Infiltrative antral cancer. How much margin?",
     "clues": [
-      "gastric antrum"
+      "T3 antral adenocarcinoma"
     ],
-    "key_clue": "usual operation",
-    "trap": "D",
-    "takehome": "Antral gastric cancer:\ndistal gastrectomy with D2."
+    "key_clue": "infiltrative growth pattern",
+    "trap": "C",
+    "takehome": "Gastric cancer margins (T2+): 3 cm expansive,\n5 cm infiltrative; 2 cm for early cancer.",
+    "hardened": true
   },
   {
     "id": "SB087-04",
@@ -14149,24 +14182,25 @@
     "route": "instagram",
     "chapter": "Ch 87 · Gastric Cancer",
     "topic": "Gastric Cancer",
-    "stem": "Metastatic gastric adenocarcinoma is HER2-positive. What is added to first-line chemotherapy?",
+    "stem": "Metastatic gastric adenocarcinoma is HER2-positive with a PD-L1 CPS of 5. Besides trastuzumab and chemotherapy, which drug improved outcomes in KEYNOTE-811?",
     "options": [
-      "Imatinib",
-      "Cetuximab",
-      "Bevacizumab",
-      "Trastuzumab"
+      "Pembrolizumab",
+      "Zolbetuximab",
+      "Ramucirumab",
+      "Imatinib"
     ],
-    "answer": "D",
-    "reason": "ToGA showed survival benefit from trastuzumab.",
-    "explanation": "In HER2-positive advanced gastric cancer, adding trastuzumab to platinum and fluoropyrimidine chemotherapy improved survival. Pembrolizumab may be added depending on PD-L1 expression.",
-    "pearl": "Test all advanced gastric cancers for HER2.",
-    "hook": "HER2-positive gastric cancer. Which drug?",
+    "answer": "A",
+    "reason": "Adding pembrolizumab to trastuzumab and chemotherapy improved response and survival in PD-L1-positive tumours.",
+    "explanation": "In KEYNOTE-811, pembrolizumab added to trastuzumab and fluoropyrimidine–platinum chemotherapy improved response rates and progression-free survival, with benefit in tumours with a CPS of 1 or more. Zolbetuximab targets Claudin 18.2 in HER2-negative disease. Ramucirumab is a second-line VEGFR2 antibody.",
+    "pearl": "ToGA established trastuzumab with chemotherapy for HER2-positive gastric cancer.",
+    "hook": "HER2-positive gastric cancer. What's added now?",
     "clues": [
       "HER2-positive"
     ],
-    "key_clue": "first-line chemotherapy",
-    "trap": "C",
-    "takehome": "HER2-positive advanced gastric cancer:\nadd trastuzumab."
+    "key_clue": "PD-L1 CPS of 5",
+    "trap": "B",
+    "takehome": "HER2+ gastric, PD-L1 CPS 1 or more:\ntrastuzumab + chemo + pembrolizumab.",
+    "hardened": true
   },
   {
     "id": "SB087-08",
@@ -14224,24 +14258,25 @@
     "route": "instagram",
     "chapter": "Ch 87 · Gastric Cancer",
     "topic": "Gastric Cancer",
-    "stem": "Linitis plastica corresponds to which Lauren type of gastric cancer?",
+    "stem": "Which feature is typical of diffuse-type (Lauren) gastric cancer compared with the intestinal type?",
     "options": [
-      "Intestinal type",
-      "Mixed type",
-      "Diffuse type",
-      "Papillary type"
+      "Arises through intestinal metaplasia",
+      "Loss of E-cadherin with peritoneal spread",
+      "Mostly affects elderly men",
+      "Liver metastases are the commonest spread"
     ],
-    "answer": "C",
-    "reason": "Diffuse-type cells infiltrate the wall without forming glands.",
-    "explanation": "Diffuse gastric cancer spreads through the wall as single signet ring cells, making the stomach rigid. It affects younger patients, is linked to CDH1, and has a worse prognosis than intestinal type.",
-    "pearl": "Diffuse type needs wide margins and total gastrectomy.",
-    "hook": "Leather-bottle stomach. Which Lauren type?",
+    "answer": "B",
+    "reason": "Diffuse cancers lack cohesion from E-cadherin (CDH1) loss and spread through the wall and peritoneum.",
+    "explanation": "Intestinal-type cancers follow the gastritis–metaplasia–dysplasia sequence, occur in older men and tend to spread to the liver. Diffuse-type cancers are poorly cohesive with signet ring cells, affect younger patients of both sexes and spread to the peritoneum. Linitis plastica is the extreme form.",
+    "pearl": "Germline CDH1 mutation causes hereditary diffuse gastric cancer.",
+    "hook": "Diffuse vs intestinal gastric cancer. What's different?",
     "clues": [
-      "Linitis plastica"
+      "diffuse-type (Lauren) gastric cancer"
     ],
-    "key_clue": "Lauren type",
+    "key_clue": "compared with the intestinal type",
     "trap": "A",
-    "takehome": "Linitis plastica: diffuse-type gastric cancer."
+    "takehome": "Diffuse gastric cancer: E-cadherin loss,\nsignet rings, peritoneal spread.",
+    "hardened": true
   },
   {
     "id": "SB088-01",
@@ -14824,24 +14859,25 @@
     "route": "instagram",
     "chapter": "Ch 91 · Small Intestine",
     "topic": "Small Intestine",
-    "stem": "A 2-year-old has painless, heavy rectal bleeding. Which scan best shows the likely cause?",
+    "stem": "A 2-year-old has painless, heavy rectal bleeding. A technetium-99m pertechnetate scan is negative, but suspicion of a Meckel diverticulum remains high. What next?",
     "options": [
+      "Reassure, as the scan excludes it",
       "Barium enema",
-      "Plain abdominal X-ray, erect",
-      "Technetium-99m pertechnetate scan",
-      "Colonoscopy"
+      "Diagnostic laparoscopy",
+      "Repeat the scan in a year"
     ],
     "answer": "C",
-    "reason": "Ectopic gastric mucosa in a Meckel diverticulum takes up the tracer.",
-    "explanation": "Meckel diverticulum with gastric mucosa causes acid ulceration of nearby ileum and painless bleeding in young children. The pertechnetate scan detects gastric mucosa. Treatment is resection.",
-    "pearl": "Remember the rule of twos.",
-    "hook": "Toddler, painless heavy bleeding. Which scan?",
+    "reason": "The scan misses diverticula without enough ectopic gastric mucosa; laparoscopy is diagnostic and therapeutic.",
+    "explanation": "Scan sensitivity is about 85% in children and can be improved with an H2 blocker beforehand. A negative scan does not exclude the diagnosis when bleeding is significant. Laparoscopy allows resection at the same sitting.",
+    "pearl": "Rule of 2s: 2% of people, 2 feet from the ileocaecal valve, 2 inches long, often under 2 years at presentation.",
+    "hook": "Meckel scan negative. Still bleeding. Now what?",
     "clues": [
-      "2-year-old"
+      "painless, heavy rectal bleeding"
     ],
-    "key_clue": "painless, heavy rectal bleeding",
+    "key_clue": "pertechnetate scan is negative",
     "trap": "A",
-    "takehome": "Painless rectal bleeding in a child:\nMeckel scan with technetium pertechnetate."
+    "takehome": "Negative Meckel scan, high suspicion:\ndiagnostic laparoscopy.",
+    "hardened": true
   },
   {
     "id": "SB091-05",
@@ -14949,24 +14985,25 @@
     "route": "instagram",
     "chapter": "Ch 91 · Small Intestine",
     "topic": "Small Intestine",
-    "stem": "Which feature prevents spontaneous closure of an enterocutaneous fistula?",
+    "stem": "A patient develops an enterocutaneous fistula 10 days after laparotomy. Sepsis is now controlled. When is definitive surgery usually done if it does not close?",
     "options": [
-      "Good nutrition",
-      "Output under 200 mL a day",
-      "Distal bowel obstruction",
-      "Long fistula tract"
+      "Within the next week",
+      "At 6 weeks, before the abdomen softens",
+      "Never; fistulas always close",
+      "After 3–6 months, well nourished, with a soft abdomen"
     ],
-    "answer": "C",
-    "reason": "Downstream blockage keeps the fistula open.",
-    "explanation": "Foreign body, radiation, inflammatory bowel disease, epithelialised tract, neoplasm, distal obstruction and sepsis all stop fistulas closing. Long tracts and low output favour closure.",
-    "pearl": "Remember FRIENDS for non-healing fistulas.",
-    "hook": "Enterocutaneous fistula won't close. Why?",
+    "answer": "D",
+    "reason": "Operating early on a hostile abdomen raises recurrence and further bowel injury.",
+    "explanation": "Management follows SNAP: sepsis and skin care, nutrition, anatomy defined, then planned procedure. Many fistulas close within 6 weeks once sepsis is controlled. Those that persist are repaired after several months, when adhesions have softened and nutrition is optimised.",
+    "pearl": "Distal obstruction, epithelialisation and foreign bodies stop a fistula from closing.",
+    "hook": "Fistula not closing. When do you operate?",
     "clues": [
       "enterocutaneous fistula"
     ],
-    "key_clue": "prevents spontaneous closure",
-    "trap": "B",
-    "takehome": "Fistula won't close with distal obstruction,\nsepsis, cancer, radiation, foreign body or IBD."
+    "key_clue": "Sepsis is now controlled",
+    "trap": "A",
+    "takehome": "Persistent enterocutaneous fistula:\noperate after 3–6 months, well nourished.",
+    "hardened": true
   },
   {
     "id": "SB091-10",
@@ -15424,24 +15461,25 @@
     "route": "instagram",
     "chapter": "Ch 93 · Pancreatic Cancer",
     "topic": "Pancreatic Cancer",
-    "stem": "Painless jaundice with a palpable, non-tender gallbladder suggests which cause?",
+    "stem": "A jaundiced, fit patient has a resectable pancreatic head mass on CT. EUS-guided biopsy is negative for cancer. What next?",
     "options": [
-      "Gallstones impacted in the common bile duct",
-      "Acute cholecystitis",
-      "Malignant distal bile duct obstruction",
-      "Hepatitis"
+      "Proceed to pancreatoduodenectomy",
+      "Repeat biopsy until positive before surgery",
+      "Observe with CT in 6 months",
+      "Chemotherapy without a diagnosis"
     ],
-    "answer": "C",
-    "reason": "Courvoisier's law.",
-    "explanation": "A distended, non-tender gallbladder with painless jaundice points to slowly progressive obstruction, as with pancreatic head cancer. Gallstone disease usually leaves a fibrosed gallbladder that cannot distend.",
-    "pearl": "Stones scar the gallbladder; cancer distends it.",
-    "hook": "Painless jaundice, palpable gallbladder. Think?",
+    "answer": "A",
+    "reason": "A negative biopsy does not exclude cancer; a resectable, suspicious mass can go straight to resection.",
+    "explanation": "Tissue diagnosis is not mandatory before resecting a typical resectable pancreatic head mass in a fit patient. Biopsy is needed before neoadjuvant therapy or if autoimmune pancreatitis or lymphoma is suspected. IgG4 testing helps exclude autoimmune pancreatitis.",
+    "pearl": "A palpable, non-tender gallbladder with jaundice (Courvoisier) suggests malignant obstruction.",
+    "hook": "Pancreatic head mass, biopsy negative. Operate?",
     "clues": [
-      "Painless jaundice"
+      "resectable pancreatic head mass"
     ],
-    "key_clue": "palpable, non-tender gallbladder",
-    "trap": "A",
-    "takehome": "Courvoisier's sign:\nmalignant obstruction, often pancreatic head."
+    "key_clue": "EUS-guided biopsy is negative",
+    "trap": "B",
+    "takehome": "Resectable pancreatic head mass:\na negative biopsy doesn't stop resection.",
+    "hardened": true
   },
   {
     "id": "SB093-09",
@@ -15999,24 +16037,25 @@
     "route": "instagram",
     "chapter": "Ch 96 · Cancers of the Colon, Rectum, and Anus",
     "topic": "Cancers of the Colon, Rectum, and Anus",
-    "stem": "What is the key surgical principle that lowers local recurrence in rectal cancer?",
+    "stem": "In low rectal cancer, an 8-mm short-axis lateral pelvic node persists after chemoradiotherapy. What is advised?",
     "options": [
-      "Wide lateral pelvic node clearance",
-      "Abdominoperineal resection for all",
-      "Local excision",
-      "Total mesorectal excision"
+      "TME alone",
+      "TME with lateral lymph node dissection",
+      "Watch and wait",
+      "Lateral node radiotherapy boost only"
     ],
-    "answer": "D",
-    "reason": "Removing the mesorectum intact clears the tumour's spread zone.",
-    "explanation": "Total mesorectal excision removes the rectum with its fatty envelope intact. It sharply reduces local recurrence. Quality is graded on the specimen.",
-    "pearl": "Grade the mesorectal specimen.",
-    "hook": "Rectal cancer surgery. What matters most?",
+    "answer": "B",
+    "reason": "Lateral nodes of 7 mm or more that persist carry a high lateral recurrence risk with TME alone.",
+    "explanation": "The Lateral Node Study showed that lateral nodes of 7 mm or more short axis carry a high lateral local recurrence rate after chemoradiotherapy and TME. Selective lateral lymph node dissection lowers this. TME remains the foundation of rectal cancer surgery.",
+    "pearl": "TME removes the mesorectum intact within the mesorectal fascia.",
+    "hook": "Persistent 8-mm lateral pelvic node. Is TME enough?",
     "clues": [
-      "rectal cancer"
+      "low rectal cancer"
     ],
-    "key_clue": "lowers local recurrence",
+    "key_clue": "8-mm short-axis lateral pelvic node",
     "trap": "A",
-    "takehome": "Rectal cancer: total mesorectal excision\nwith an intact fascia."
+    "takehome": "Lateral pelvic node 7 mm or more: TME alone\nisn't enough; add lateral node dissection.",
+    "hardened": true
   },
   {
     "id": "SB096-02",
@@ -16124,24 +16163,25 @@
     "route": "instagram",
     "chapter": "Ch 96 · Cancers of the Colon, Rectum, and Anus",
     "topic": "Cancers of the Colon, Rectum, and Anus",
-    "stem": "What is the first-line treatment for squamous cell carcinoma of the anal canal?",
+    "stem": "A 1.5-cm well-differentiated squamous cell carcinoma lies at the anal margin, clear of the sphincters, with no nodes. What is the treatment?",
     "options": [
       "Chemoradiotherapy with mitomycin and 5-FU",
-      "Local excision",
-      "Abdominoperineal resection as first step",
-      "Chemotherapy alone"
+      "Abdominoperineal resection",
+      "Wide local excision with clear margins",
+      "Observation"
     ],
-    "answer": "A",
-    "reason": "The Nigro protocol cures most patients without surgery.",
-    "explanation": "Chemoradiotherapy with mitomycin and fluorouracil cures most anal squamous cancers and preserves the sphincter. Abdominoperineal resection is kept for persistent or recurrent disease.",
-    "pearl": "Surgery is salvage, not first-line.",
-    "hook": "Anal squamous cancer. Surgery first?",
+    "answer": "C",
+    "reason": "Small, well-differentiated anal margin (perianal) cancers can be cured by local excision.",
+    "explanation": "T1 N0 perianal cancers that are well or moderately differentiated and away from the sphincters can be excised with about 1 cm margins. Anal canal cancers, and larger or node-positive margin cancers, are treated with chemoradiotherapy (Nigro regimen). APR is kept for persistent or recurrent disease.",
+    "pearl": "Response to chemoradiotherapy for anal cancer is assessed at about 26 weeks.",
+    "hook": "Small anal margin cancer. Chemoradiation?",
     "clues": [
-      "anal canal"
+      "anal margin"
     ],
-    "key_clue": "squamous cell carcinoma",
-    "trap": "C",
-    "takehome": "Anal squamous carcinoma:\nchemoradiotherapy with mitomycin and 5-FU."
+    "key_clue": "1.5-cm well-differentiated",
+    "trap": "A",
+    "takehome": "Small, well-differentiated anal margin SCC:\nlocal excision. Anal canal: chemoradiation.",
+    "hardened": true
   },
   {
     "id": "SB096-07",
