@@ -18622,5 +18622,525 @@
     "explanation": "Renal cell carcinoma tends to grow into the renal vein and IVC. Even with thrombus up to the right atrium, complete resection gives meaningful long-term survival. The level of thrombus decides the need for liver mobilisation or cardiopulmonary bypass.",
     "pearl": "MRI is the best test to define the upper extent of the thrombus.",
     "hardened": true
+  },
+  {
+    "id": "SB089-01",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 89 · The Liver",
+    "topic": "The Liver",
+    "stem": "A 30-year-old on the pill has a 6-cm hepatocellular adenoma. Six months after stopping the pill it is still 5.5 cm. What next?",
+    "options": [
+      "Resection",
+      "Continue yearly ultrasound",
+      "Restart the pill and observe",
+      "Liver transplant"
+    ],
+    "answer": "A",
+    "reason": "Adenomas that stay 5 cm or larger after stopping oestrogen carry real risks of bleeding and malignant change.",
+    "explanation": "Most adenomas shrink after stopping the pill, so they are reassessed at about 6 months. Those still 5 cm or more are resected. Any adenoma in a man, and beta-catenin-activated subtypes, are resected regardless of size.",
+    "pearl": "Bleeding adenomas are first treated by arterial embolisation, then elective resection.",
+    "hook": "Liver adenoma won't shrink off the pill. Now what?",
+    "clues": [
+      "on the pill"
+    ],
+    "key_clue": "still 5.5 cm",
+    "trap": "B",
+    "takehome": "Hepatic adenoma 5 cm or more after stopping\noestrogen, or any adenoma in a man: resect.",
+    "hardened": true
+  },
+  {
+    "id": "SB089-02",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 89 · The Liver",
+    "topic": "The Liver",
+    "stem": "An incidental 4-cm liver lesion has a central scar and is iso- to hyperintense in the hepatobiliary phase of gadoxetic acid MRI. What is the management?",
+    "options": [
+      "Resection",
+      "Reassurance; no follow-up needed",
+      "Biopsy",
+      "Radiofrequency ablation"
+    ],
+    "answer": "B",
+    "reason": "These features are typical of focal nodular hyperplasia, which is benign and does not bleed or become cancer.",
+    "explanation": "FNH contains functioning hepatocytes with abnormal bile ductules, so it retains hepatobiliary contrast. Adenomas are usually hypointense in that phase. Typical FNH needs no treatment or follow-up, even in women on the pill.",
+    "pearl": "FNH is thought to be a reaction to an abnormal artery.",
+    "hook": "Liver lesion with a central scar. Do anything?",
+    "clues": [
+      "incidental 4-cm liver lesion"
+    ],
+    "key_clue": "hyperintense in the hepatobiliary phase",
+    "trap": "A",
+    "takehome": "Central scar + bright on hepatobiliary MRI = FNH.\nLeave it alone.",
+    "hardened": true
+  },
+  {
+    "id": "SB089-03",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 89 · The Liver",
+    "topic": "The Liver",
+    "stem": "A 6-cm unilocular hydatid cyst (WHO CE1) is found in the right liver, with no biliary communication. What is the usual treatment?",
+    "options": [
+      "Albendazole alone for life",
+      "Right hepatectomy",
+      "PAIR with albendazole cover",
+      "Observation only"
+    ],
+    "answer": "C",
+    "reason": "For CE1 and CE3a cysts of about 5–10 cm, puncture, aspiration, injection and reaspiration (PAIR) with albendazole works well.",
+    "explanation": "Small CE1 or CE3a cysts under 5 cm may respond to albendazole alone. Larger cysts, multivesicular cysts or those with biliary communication need percutaneous or surgical treatment. Albendazole is given before and after to reduce spillage and recurrence.",
+    "pearl": "Biliary communication is a contraindication to PAIR because of sclerosant cholangitis.",
+    "hook": "6-cm hydatid cyst in the liver. Needle or knife?",
+    "clues": [
+      "right liver"
+    ],
+    "key_clue": "6-cm unilocular hydatid cyst (WHO CE1)",
+    "trap": "B",
+    "takehome": "Hydatid CE1/CE3a, 5–10 cm: PAIR + albendazole.\nBiliary communication: surgery.",
+    "hardened": true
+  },
+  {
+    "id": "SB089-04",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 89 · The Liver",
+    "topic": "The Liver",
+    "stem": "A patient with an amoebic liver abscess improves on metronidazole. What must be added once the course is complete?",
+    "options": [
+      "Repeat aspiration of the abscess",
+      "Surgical drainage",
+      "Long-term ciprofloxacin",
+      "A luminal amoebicide such as paromomycin"
+    ],
+    "answer": "D",
+    "reason": "Metronidazole does not clear cysts from the gut lumen, so a luminal agent prevents relapse and spread.",
+    "explanation": "Most amoebic abscesses respond to metronidazole alone. Aspiration is reserved for large left-lobe abscesses at risk of rupture into the pericardium, failure to respond or diagnostic doubt. Paromomycin or diloxanide furoate then eradicates luminal carriage.",
+    "pearl": "Serology for Entamoeba histolytica is positive in most patients with liver abscess.",
+    "hook": "Amoebic abscess is better. Treatment finished?",
+    "clues": [
+      "amoebic liver abscess"
+    ],
+    "key_clue": "improves on metronidazole",
+    "trap": "A",
+    "takehome": "Amoebic liver abscess: metronidazole, then\na luminal agent (paromomycin or diloxanide).",
+    "hardened": true
+  },
+  {
+    "id": "SB089-05",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 89 · The Liver",
+    "topic": "The Liver",
+    "stem": "A diabetic with a Klebsiella pneumoniae liver abscess develops eye pain and blurred vision on day 3. What is the most likely complication?",
+    "options": [
+      "Endogenous endophthalmitis",
+      "Diabetic retinopathy",
+      "Acute glaucoma from antibiotics",
+      "Hypertensive retinopathy"
+    ],
+    "answer": "A",
+    "reason": "Hypervirulent K. pneumoniae spreads through the blood to the eye, lungs and brain.",
+    "explanation": "Hypervirulent (hypermucoviscous) Klebsiella liver abscess is common in East and South Asia, especially in diabetics. Endophthalmitis needs urgent ophthalmic review and intravitreal antibiotics to save sight. The abscess is drained percutaneously.",
+    "pearl": "A positive string test suggests the hypermucoviscous strain.",
+    "hook": "Klebsiella liver abscess, now the eye hurts. Why?",
+    "clues": [
+      "Klebsiella pneumoniae liver abscess"
+    ],
+    "key_clue": "eye pain and blurred vision",
+    "trap": "B",
+    "takehome": "Klebsiella liver abscess + eye symptoms:\nendogenous endophthalmitis. Act fast.",
+    "hardened": true
+  },
+  {
+    "id": "SB089-06",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 89 · The Liver",
+    "topic": "The Liver",
+    "stem": "A Child–Pugh A cirrhotic has a single 3-cm HCC, but platelets are 70,000/µL with oesophageal varices. Which option fits best?",
+    "options": [
+      "Right hepatectomy",
+      "Ablation or liver transplant rather than resection",
+      "Sorafenib",
+      "Observation"
+    ],
+    "answer": "B",
+    "reason": "Clinically significant portal hypertension raises the risk of liver failure after resection.",
+    "explanation": "In BCLC terms, a single early HCC with preserved function and no portal hypertension suits resection. With portal hypertension, ablation (for tumours up to 3 cm) or transplant is preferred. Systemic therapy is for advanced stages.",
+    "pearl": "A hepatic venous pressure gradient of 10 mmHg or more defines significant portal hypertension.",
+    "hook": "Early HCC but varices. Can you resect?",
+    "clues": [
+      "single 3-cm HCC"
+    ],
+    "key_clue": "platelets are 70,000/µL with oesophageal varices",
+    "trap": "A",
+    "takehome": "Early HCC with portal hypertension:\nablate or transplant, avoid resection.",
+    "hardened": true
+  },
+  {
+    "id": "SB089-07",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 89 · The Liver",
+    "topic": "The Liver",
+    "stem": "During liver resection, bleeding continues from the cut surface despite a Pringle manoeuvre. Where is it most likely coming from?",
+    "options": [
+      "The hepatic artery",
+      "The portal vein",
+      "The hepatic veins or IVC",
+      "The cystic artery"
+    ],
+    "answer": "C",
+    "reason": "The Pringle manoeuvre clamps inflow (hepatic artery and portal vein) but not hepatic venous backflow.",
+    "explanation": "Back-bleeding from hepatic veins is reduced by keeping the central venous pressure low (under about 5 cmH2O). Total vascular exclusion, with IVC clamping, is used for tumours near the caval confluence. An aberrant left hepatic artery outside the clamp is another cause.",
+    "pearl": "Intermittent Pringle (15 minutes on, 5 off) is safer than continuous clamping.",
+    "hook": "Pringle on, still bleeding. From where?",
+    "clues": [
+      "liver resection"
+    ],
+    "key_clue": "despite a Pringle manoeuvre",
+    "trap": "A",
+    "takehome": "Bleeding despite Pringle: hepatic veins or IVC.\nLower the CVP.",
+    "hardened": true
+  },
+  {
+    "id": "SB089-08",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 89 · The Liver",
+    "topic": "The Liver",
+    "stem": "On day 5 after major hepatectomy, prothrombin index is below 50% and bilirubin is above 50 µmol/L. What does this predict?",
+    "options": [
+      "Normal recovery",
+      "Need for a second resection",
+      "Bile leak only",
+      "High risk of death from liver failure"
+    ],
+    "answer": "D",
+    "reason": "The 50-50 criteria on day 5 predict post-hepatectomy liver failure and high mortality.",
+    "explanation": "When both criteria are met on day 5, mortality is high. The ISGLS grades liver failure by the clinical management needed. Small future liver remnant, cirrhosis and chemotherapy-related injury are major risk factors.",
+    "pearl": "Bilirubin above 7 mg/dL at any time after hepatectomy is another warning sign.",
+    "hook": "Day 5 after hepatectomy: the 50-50 rule.",
+    "clues": [
+      "major hepatectomy"
+    ],
+    "key_clue": "below 50% and bilirubin is above 50",
+    "trap": "C",
+    "takehome": "Day 5: PT below 50% + bilirubin above 50 µmol/L\n= liver failure, high mortality.",
+    "hardened": true
+  },
+  {
+    "id": "SB089-09",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 89 · The Liver",
+    "topic": "The Liver",
+    "stem": "Two weeks after a liver biopsy, a patient has right upper quadrant pain, jaundice and melaena. What is the most likely diagnosis and treatment?",
+    "options": [
+      "Haemobilia; angiography and embolisation",
+      "Duodenal ulcer; PPI",
+      "Cholangitis; ERCP",
+      "Variceal bleed; banding"
+    ],
+    "answer": "A",
+    "reason": "Quincke triad after liver injury suggests a hepatic artery pseudoaneurysm bleeding into the bile ducts.",
+    "explanation": "Haemobilia follows biopsy, trauma or biliary procedures. Endoscopy may show blood from the ampulla. Angiography both diagnoses and treats it by selective embolisation.",
+    "pearl": "Quincke triad: biliary colic, jaundice and GI bleeding.",
+    "hook": "Pain, jaundice, melaena after a liver biopsy.",
+    "clues": [
+      "after a liver biopsy"
+    ],
+    "key_clue": "jaundice and melaena",
+    "trap": "B",
+    "takehome": "Quincke triad after liver injury = haemobilia.\nAngiography and embolisation.",
+    "hardened": true
+  },
+  {
+    "id": "SB089-10",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 89 · The Liver",
+    "topic": "The Liver",
+    "stem": "A 50-year-old with Caroli disease confined to the left lobe has recurrent cholangitis. What is the best treatment?",
+    "options": [
+      "Lifelong antibiotics",
+      "Left hepatectomy",
+      "ERCP stenting every 3 months",
+      "Roux-en-Y hepaticojejunostomy alone"
+    ],
+    "answer": "B",
+    "reason": "Resection of disease confined to one lobe removes the source of infection and the cancer risk.",
+    "explanation": "Caroli disease is segmental cystic dilatation of the intrahepatic ducts, with stones, cholangitis and a risk of cholangiocarcinoma. Localised disease is treated by hepatectomy. Diffuse disease, especially with liver failure, may need transplantation.",
+    "pearl": "Caroli syndrome includes congenital hepatic fibrosis.",
+    "hook": "Caroli disease in one lobe. Cure it how?",
+    "clues": [
+      "recurrent cholangitis"
+    ],
+    "key_clue": "confined to the left lobe",
+    "trap": "D",
+    "takehome": "Caroli disease confined to one lobe:\nhepatectomy.",
+    "hardened": true
+  },
+  {
+    "id": "SB098-01",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 98 · Acute Gastrointestinal Hemorrhage",
+    "topic": "Acute Gastrointestinal Hemorrhage",
+    "stem": "A man with melaena has a Glasgow-Blatchford score of 0: normal haemoglobin and urea, pulse and BP normal, no comorbidities. What is appropriate?",
+    "options": [
+      "Urgent endoscopy within 2 hours",
+      "ICU admission",
+      "Outpatient management with early endoscopy",
+      "Blood transfusion"
+    ],
+    "answer": "C",
+    "reason": "A Glasgow-Blatchford score of 0–1 identifies very low-risk patients who can be managed as outpatients.",
+    "explanation": "The score uses urea, haemoglobin, systolic BP, pulse, melaena, syncope, liver disease and heart failure. Very low scores predict no need for transfusion, endoscopic therapy or surgery. Higher scores need admission and endoscopy within 24 hours.",
+    "pearl": "The Rockall score needs endoscopy findings; Glasgow-Blatchford does not.",
+    "hook": "Melaena, Blatchford score 0. Admit?",
+    "clues": [
+      "melaena"
+    ],
+    "key_clue": "Glasgow-Blatchford score of 0",
+    "trap": "A",
+    "takehome": "Glasgow-Blatchford 0–1: safe for outpatient care\nwith early endoscopy.",
+    "hardened": true
+  },
+  {
+    "id": "SB098-02",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 98 · Acute Gastrointestinal Hemorrhage",
+    "topic": "Acute Gastrointestinal Hemorrhage",
+    "stem": "A cirrhotic with suspected variceal bleeding gets terlipressin and endoscopic banding. Which other drug has been shown to reduce mortality?",
+    "options": [
+      "Vitamin K",
+      "Tranexamic acid",
+      "Proton pump inhibitor infusion",
+      "Prophylactic antibiotics such as ceftriaxone"
+    ],
+    "answer": "D",
+    "reason": "Bacterial infection is common after variceal bleeding, and antibiotics reduce rebleeding and death.",
+    "explanation": "Short-course antibiotics (often ceftriaxone for up to 7 days) are standard. Vasoactive drugs and endoscopic band ligation within 12 hours are the other pillars. Over-transfusion raises portal pressure, so a restrictive threshold is used.",
+    "pearl": "Terlipressin is avoided in patients with ischaemic heart disease.",
+    "hook": "Variceal bleed. Which drug cuts mortality?",
+    "clues": [
+      "terlipressin and endoscopic banding"
+    ],
+    "key_clue": "reduce mortality",
+    "trap": "B",
+    "takehome": "Variceal bleed: vasoactive drug + band ligation\n+ antibiotics (ceftriaxone).",
+    "hardened": true
+  },
+  {
+    "id": "SB098-03",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 98 · Acute Gastrointestinal Hemorrhage",
+    "topic": "Acute Gastrointestinal Hemorrhage",
+    "stem": "A Child–Pugh C (score 12) cirrhotic has variceal bleeding controlled with drugs and banding. What improves survival?",
+    "options": [
+      "Pre-emptive TIPS within 72 hours",
+      "Repeat banding in 6 months only",
+      "Surgical portacaval shunt",
+      "Beta-blocker alone"
+    ],
+    "answer": "A",
+    "reason": "In high-risk patients, early (pre-emptive) TIPS lowers rebleeding and mortality.",
+    "explanation": "Pre-emptive TIPS within 72 hours, ideally 24, is advised for Child C 10–13 and Child B with active bleeding at endoscopy. Child C 14–15 patients usually do too poorly to benefit. Rescue TIPS is used when bleeding cannot be controlled.",
+    "pearl": "Covered stents have improved TIPS patency.",
+    "hook": "Child C variceal bleed controlled. Done?",
+    "clues": [
+      "Child–Pugh C (score 12)"
+    ],
+    "key_clue": "bleeding controlled",
+    "trap": "B",
+    "takehome": "Child C 10–13 or Child B bleeding at endoscopy:\npre-emptive TIPS within 72 h.",
+    "hardened": true
+  },
+  {
+    "id": "SB098-04",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 98 · Acute Gastrointestinal Hemorrhage",
+    "topic": "Acute Gastrointestinal Hemorrhage",
+    "stem": "In the Villanueva trial of acute upper GI bleeding, what did a transfusion threshold of 7 g/dL achieve compared with 9 g/dL?",
+    "options": [
+      "Higher mortality",
+      "Lower mortality and less rebleeding",
+      "More myocardial infarctions",
+      "No difference"
+    ],
+    "answer": "B",
+    "reason": "Restrictive transfusion lowered mortality and rebleeding, especially in Child A and B cirrhosis.",
+    "explanation": "Liberal transfusion can raise portal pressure and rebleeding in cirrhotics. Patients with massive bleeding or heart disease were excluded. A target of about 8 g/dL is often used in cardiovascular disease.",
+    "pearl": "Restrictive transfusion also reduced adverse events overall.",
+    "hook": "Upper GI bleed: transfuse at 7 or 9?",
+    "clues": [
+      "acute upper GI bleeding"
+    ],
+    "key_clue": "threshold of 7 g/dL",
+    "trap": "D",
+    "takehome": "Upper GI bleeding: transfuse below 7 g/dL\n(restrictive) unless massive or cardiac.",
+    "hardened": true
+  },
+  {
+    "id": "SB098-05",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 98 · Acute Gastrointestinal Hemorrhage",
+    "topic": "Acute Gastrointestinal Hemorrhage",
+    "stem": "A patient with brisk upper GI bleeding is going for endoscopy. What can be given 30–120 minutes before to improve the view?",
+    "options": [
+      "IV ondansetron",
+      "Oral lactulose",
+      "IV erythromycin",
+      "Gastric lavage with ice water"
+    ],
+    "answer": "C",
+    "reason": "Erythromycin is a motilin agonist that empties blood and clots from the stomach.",
+    "explanation": "A single IV dose of erythromycin before endoscopy improves mucosal views and reduces the need for repeat endoscopy. QT prolongation should be checked. Ice-water lavage has no proven benefit.",
+    "pearl": "A dose of 250 mg IV is typical.",
+    "hook": "Stomach full of blood. Clear it before the scope?",
+    "clues": [
+      "brisk upper GI bleeding"
+    ],
+    "key_clue": "improve the view",
+    "trap": "D",
+    "takehome": "Before endoscopy for upper GI bleeding:\nIV erythromycin clears the stomach.",
+    "hardened": true
+  },
+  {
+    "id": "SB098-06",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 98 · Acute Gastrointestinal Hemorrhage",
+    "topic": "Acute Gastrointestinal Hemorrhage",
+    "stem": "A patient has brisk haematochezia with a pulse of 125 and a raised urea. Which test should come first?",
+    "options": [
+      "Colonoscopy after bowel preparation",
+      "Barium enema",
+      "Capsule endoscopy",
+      "Upper GI endoscopy"
+    ],
+    "answer": "D",
+    "reason": "A brisk upper GI bleed can present as haematochezia, and a raised urea suggests an upper source.",
+    "explanation": "About 10–15% of patients with severe haematochezia have an upper GI source. Blood digested in the small bowel raises urea. After excluding an upper source, CT angiography helps in unstable patients.",
+    "pearl": "A urea:creatinine ratio over about 30 suggests upper GI bleeding.",
+    "hook": "Fresh blood per rectum, raised urea. Look where first?",
+    "clues": [
+      "brisk haematochezia"
+    ],
+    "key_clue": "raised urea",
+    "trap": "A",
+    "takehome": "Haematochezia with shock or raised urea:\nexclude an upper GI source first.",
+    "hardened": true
+  },
+  {
+    "id": "SB098-07",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 98 · Acute Gastrointestinal Hemorrhage",
+    "topic": "Acute Gastrointestinal Hemorrhage",
+    "stem": "A patient has recurrent melaena. Upper endoscopy and colonoscopy are normal. What is the next investigation if stable?",
+    "options": [
+      "Capsule endoscopy",
+      "Repeat colonoscopy in 1 year",
+      "Exploratory laparotomy",
+      "Barium meal"
+    ],
+    "answer": "A",
+    "reason": "Small bowel bleeding is best investigated next with capsule endoscopy or CT enterography.",
+    "explanation": "Bleeding from the small bowel, between the ampulla and ileocaecal valve, accounts for most bleeding not found on upper and lower endoscopy. Angiodysplasia is common in older patients, and tumours and Meckel diverticulum in younger ones. Device-assisted enteroscopy treats lesions found.",
+    "pearl": "Capsule endoscopy is avoided when stricture is suspected, as it can get stuck.",
+    "hook": "Melaena, normal scopes both ends. Next?",
+    "clues": [
+      "recurrent melaena"
+    ],
+    "key_clue": "Upper endoscopy and colonoscopy are normal",
+    "trap": "C",
+    "takehome": "Normal upper and lower scopes: look at the\nsmall bowel (capsule or CT enterography).",
+    "hardened": true
+  },
+  {
+    "id": "SB098-08",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 98 · Acute Gastrointestinal Hemorrhage",
+    "topic": "Acute Gastrointestinal Hemorrhage",
+    "stem": "A man who had an aortic bifemoral graft 6 years ago has a self-limiting haematemesis and now feels well. What should be done?",
+    "options": [
+      "Discharge after a normal endoscopy",
+      "Urgent CT angiography for aortoenteric fistula",
+      "Repeat endoscopy in a month",
+      "Start a PPI and review"
+    ],
+    "answer": "B",
+    "reason": "A 'herald bleed' in a patient with an aortic graft may precede fatal haemorrhage from an aortoenteric fistula.",
+    "explanation": "Secondary aortoenteric fistula usually connects the graft to the third or fourth part of the duodenum. Endoscopy should reach the distal duodenum, but a normal result does not exclude it. Treatment is graft removal with extra-anatomic bypass or in-situ replacement.",
+    "pearl": "Graft infection often coexists with the fistula.",
+    "hook": "Old aortic graft, small bleed, feels fine.",
+    "clues": [
+      "aortic bifemoral graft"
+    ],
+    "key_clue": "self-limiting haematemesis",
+    "trap": "A",
+    "takehome": "Aortic graft + GI bleed = aortoenteric fistula\nuntil proven otherwise. CT angiography now.",
+    "hardened": true
+  },
+  {
+    "id": "SB098-09",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 98 · Acute Gastrointestinal Hemorrhage",
+    "topic": "Acute Gastrointestinal Hemorrhage",
+    "stem": "In the HALT-IT trial of GI bleeding, what was the effect of high-dose IV tranexamic acid?",
+    "options": [
+      "Lower death from bleeding",
+      "No reduction in death, with more venous thrombosis",
+      "Fewer rebleeds and less surgery",
+      "Lower need for transfusion"
+    ],
+    "answer": "B",
+    "reason": "Tranexamic acid did not reduce deaths from GI bleeding and raised venous thromboembolism and seizures.",
+    "explanation": "HALT-IT randomised over 12,000 patients with upper or lower GI bleeding. Unlike trauma (CRASH-2), tranexamic acid gave no benefit. It is not recommended for GI bleeding.",
+    "pearl": "Many patients in HALT-IT had variceal bleeding from liver disease.",
+    "hook": "Tranexamic acid works in trauma. In GI bleeding?",
+    "clues": [
+      "GI bleeding"
+    ],
+    "key_clue": "high-dose IV tranexamic acid",
+    "trap": "A",
+    "takehome": "HALT-IT: tranexamic acid doesn't help\nGI bleeding and adds clot risk.",
+    "hardened": true
+  },
+  {
+    "id": "SB098-10",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 98 · Acute Gastrointestinal Hemorrhage",
+    "topic": "Acute Gastrointestinal Hemorrhage",
+    "stem": "A spurting ulcer bleed (Forrest Ia) is controlled endoscopically. What is the next step to reduce rebleeding?",
+    "options": [
+      "Oral sucralfate alone",
+      "Stop PPI after endoscopy",
+      "Routine surgery the next day",
+      "High-dose PPI for 72 hours"
+    ],
+    "answer": "D",
+    "reason": "High-dose PPI keeps the gastric pH high, stabilising the clot after endoscopic therapy.",
+    "explanation": "After endoscopic treatment of high-risk stigmata, a high-dose PPI for 72 hours reduces rebleeding. Intermittent high-dose bolus is as effective as continuous infusion. Routine second-look endoscopy is not recommended for all patients.",
+    "pearl": "Over-the-scope clips are used for recurrent bleeding after standard therapy.",
+    "hook": "Spurting ulcer controlled at endoscopy. Then?",
+    "clues": [
+      "Forrest Ia"
+    ],
+    "key_clue": "controlled endoscopically",
+    "trap": "C",
+    "takehome": "After endoscopic control of a high-risk ulcer:\nhigh-dose PPI for 72 hours.",
+    "hardened": true
   }
 ]
