@@ -20182,5 +20182,525 @@
     "trap": "B",
     "takehome": "Fasting SMA PSV over 275 cm/s = 70% stenosis.\nCoeliac over 200 cm/s.",
     "hardened": true
+  },
+  {
+    "id": "SB108-01",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 108 · Venous Disease",
+    "topic": "Venous Disease",
+    "stem": "A patient has an open ulcer above the medial malleolus with lipodermatosclerosis and great saphenous reflux. What is the CEAP clinical class?",
+    "options": [
+      "C6",
+      "C5",
+      "C4",
+      "C3"
+    ],
+    "answer": "A",
+    "reason": "C6 is an active venous ulcer; C5 is a healed ulcer.",
+    "explanation": "CEAP clinical classes: C0 no signs, C1 telangiectasia, C2 varicose veins, C3 oedema, C4 skin changes such as pigmentation, eczema or lipodermatosclerosis, C5 healed ulcer and C6 active ulcer. The highest class present is recorded.",
+    "pearl": "Corona phlebectatica (ankle flare) was added as C4c in 2020.",
+    "hook": "Open venous ulcer. Which CEAP class?",
+    "clues": [
+      "lipodermatosclerosis"
+    ],
+    "key_clue": "open ulcer",
+    "trap": "B",
+    "takehome": "CEAP: C4 skin changes, C5 healed ulcer,\nC6 active ulcer.",
+    "hardened": true
+  },
+  {
+    "id": "SB108-02",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 108 · Venous Disease",
+    "topic": "Venous Disease",
+    "stem": "A patient with a venous leg ulcer and superficial reflux is on compression. What did the EVRA trial show about early endovenous ablation?",
+    "options": [
+      "No effect on healing",
+      "Faster ulcer healing and more ulcer-free time",
+      "Slower healing",
+      "More recurrence"
+    ],
+    "answer": "B",
+    "reason": "Ablating superficial reflux within 2 weeks, with compression, healed ulcers faster.",
+    "explanation": "EVRA compared early ablation with deferred ablation, both with compression. Early ablation shortened healing time and increased ulcer-free time over follow-up, and was cost-effective. ESCHAR earlier showed surgery reduced recurrence.",
+    "pearl": "Check ABI before compression; below about 0.8 needs reduced or no compression.",
+    "hook": "Venous ulcer: ablate early or wait?",
+    "clues": [
+      "venous leg ulcer"
+    ],
+    "key_clue": "early endovenous ablation",
+    "trap": "A",
+    "takehome": "Venous ulcer with superficial reflux:\nablate early (EVRA) plus compression.",
+    "hardened": true
+  },
+  {
+    "id": "SB108-03",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 108 · Venous Disease",
+    "topic": "Venous Disease",
+    "stem": "A patient has symptomatic varicose veins with great saphenous vein reflux on duplex. What is first-line treatment in current guidance?",
+    "options": [
+      "High ligation and stripping",
+      "Compression stockings for life",
+      "Endothermal ablation",
+      "Sclerotherapy of the trunk as first choice"
+    ],
+    "answer": "C",
+    "reason": "Radiofrequency or laser ablation has less pain and faster recovery than open stripping.",
+    "explanation": "NICE and other guidance recommend endothermal ablation first, then foam sclerotherapy, then surgery. Non-thermal options such as cyanoacrylate glue are alternatives. Compression is for patients unsuitable for or declining treatment.",
+    "pearl": "Tumescent anaesthesia protects tissue from heat during endothermal ablation.",
+    "hook": "Great saphenous reflux. Strip or ablate?",
+    "clues": [
+      "symptomatic varicose veins"
+    ],
+    "key_clue": "great saphenous vein reflux",
+    "trap": "A",
+    "takehome": "Truncal reflux: endothermal ablation first,\nthen foam, then surgery.",
+    "hardened": true
+  },
+  {
+    "id": "SB108-04",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 108 · Venous Disease",
+    "topic": "Venous Disease",
+    "stem": "In the ATTRACT trial of proximal DVT, what did adding catheter-directed thrombolysis to anticoagulation do to post-thrombotic syndrome?",
+    "options": [
+      "Halved it in all patients",
+      "No overall reduction, with more major bleeding",
+      "Eliminated it",
+      "Increased it"
+    ],
+    "answer": "B",
+    "reason": "Overall rates of post-thrombotic syndrome were similar, and bleeding increased.",
+    "explanation": "ATTRACT found no overall reduction in post-thrombotic syndrome, though severity was lower in some patients. Catheter-directed treatment is now kept for selected iliofemoral DVT with severe symptoms or limb threat. CaVenT earlier suggested some benefit.",
+    "pearl": "Phlegmasia cerulea dolens is a clear indication for urgent clot removal.",
+    "hook": "Lyse every proximal DVT?",
+    "clues": [
+      "proximal DVT"
+    ],
+    "key_clue": "catheter-directed thrombolysis",
+    "trap": "A",
+    "takehome": "ATTRACT: routine thrombolysis for DVT doesn't\nprevent post-thrombotic syndrome.",
+    "hardened": true
+  },
+  {
+    "id": "SB108-05",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 108 · Venous Disease",
+    "topic": "Venous Disease",
+    "stem": "A young woman has a left iliofemoral DVT. Imaging after thrombus removal shows the left common iliac vein compressed by the right common iliac artery. What is needed?",
+    "options": [
+      "Venous stenting of the compressed segment",
+      "Anticoagulation alone",
+      "Ligation of the left iliac vein",
+      "IVC filter"
+    ],
+    "answer": "A",
+    "reason": "May–Thurner compression must be relieved with a stent, or the DVT tends to recur.",
+    "explanation": "The right common iliac artery crosses and compresses the left common iliac vein. After clot removal, intravascular ultrasound confirms the lesion, and a dedicated venous stent is placed. Anticoagulation continues afterwards.",
+    "pearl": "May–Thurner explains why iliofemoral DVT is commoner on the left.",
+    "hook": "Left leg DVT in a young woman. Hidden cause?",
+    "clues": [
+      "left iliofemoral DVT"
+    ],
+    "key_clue": "compressed by the right common iliac artery",
+    "trap": "B",
+    "takehome": "May–Thurner: clear the clot, then\nstent the compressed left iliac vein.",
+    "hardened": true
+  },
+  {
+    "id": "SB108-06",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 108 · Venous Disease",
+    "topic": "Venous Disease",
+    "stem": "A patient with massive iliofemoral DVT has a blue, very swollen, painful leg with weakening pulses. What is required?",
+    "options": [
+      "Leg elevation and LMWH only",
+      "Urgent thrombus removal with anticoagulation",
+      "Compression bandaging",
+      "Oral DOAC and discharge"
+    ],
+    "answer": "B",
+    "reason": "Phlegmasia cerulea dolens threatens venous gangrene and needs urgent clot removal.",
+    "explanation": "Massive venous outflow obstruction raises compartment pressures until arterial inflow fails. Catheter-directed thrombolysis, mechanical thrombectomy or surgical thrombectomy is used, with fasciotomy if needed. Underlying cancer is common.",
+    "pearl": "Phlegmasia alba dolens is the earlier, white stage.",
+    "hook": "DVT with a blue, pulseless leg. Just heparin?",
+    "clues": [
+      "massive iliofemoral DVT"
+    ],
+    "key_clue": "weakening pulses",
+    "trap": "A",
+    "takehome": "Phlegmasia cerulea dolens: urgent clot removal.\nRisk of venous gangrene.",
+    "hardened": true
+  },
+  {
+    "id": "SB108-07",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 108 · Venous Disease",
+    "topic": "Venous Disease",
+    "stem": "Duplex shows superficial thrombophlebitis of the great saphenous vein extending to 2 cm from the saphenofemoral junction. What is the treatment?",
+    "options": [
+      "NSAIDs and warm compresses",
+      "Prophylactic fondaparinux for 45 days",
+      "Therapeutic anticoagulation as for DVT",
+      "No treatment"
+    ],
+    "answer": "C",
+    "reason": "Thrombus within 3 cm of the junction risks extension into the deep vein, so it is treated like a DVT.",
+    "explanation": "Superficial vein thrombosis of 5 cm or more, further than 3 cm from the junction, is treated with prophylactic fondaparinux 2.5 mg for 45 days (CALISTO). Within 3 cm, therapeutic anticoagulation is used for about 3 months. Short segments far from the junction get symptomatic care.",
+    "pearl": "Superficial thrombophlebitis in a normal vein can be a sign of cancer.",
+    "hook": "Saphenous phlebitis 2 cm from the junction.",
+    "clues": [
+      "great saphenous vein"
+    ],
+    "key_clue": "2 cm from the saphenofemoral junction",
+    "trap": "B",
+    "takehome": "Superficial vein clot within 3 cm of the SFJ:\ntreat as DVT.",
+    "hardened": true
+  },
+  {
+    "id": "SB108-08",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 108 · Venous Disease",
+    "topic": "Venous Disease",
+    "stem": "A 22-year-old swimmer has sudden arm swelling and a subclavian–axillary vein thrombosis. What is the usual treatment?",
+    "options": [
+      "Anticoagulation alone for 3 months",
+      "Arm elevation only",
+      "Superior vena cava filter",
+      "Thrombolysis followed by first rib resection"
+    ],
+    "answer": "D",
+    "reason": "Effort thrombosis (Paget–Schroetter) is caused by venous thoracic outlet compression, which must be relieved.",
+    "explanation": "Repetitive overhead activity compresses the subclavian vein between the first rib, clavicle and subclavius. Catheter-directed thrombolysis restores flow, and first rib resection decompresses the outlet. Anticoagulation alone leaves many with persistent symptoms.",
+    "pearl": "Venography with the arm abducted shows the compression.",
+    "hook": "Young swimmer, swollen arm. Just anticoagulate?",
+    "clues": [
+      "22-year-old swimmer"
+    ],
+    "key_clue": "subclavian–axillary vein thrombosis",
+    "trap": "A",
+    "takehome": "Paget–Schroetter: thrombolysis, then\nfirst rib resection.",
+    "hardened": true
+  },
+  {
+    "id": "SB108-09",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 108 · Venous Disease",
+    "topic": "Venous Disease",
+    "stem": "In the SOX trial, what did compression stockings worn for 2 years after proximal DVT do?",
+    "options": [
+      "Halved post-thrombotic syndrome",
+      "No reduction in post-thrombotic syndrome",
+      "Increased recurrent DVT",
+      "Reduced pulmonary embolism"
+    ],
+    "answer": "B",
+    "reason": "Active stockings were no better than placebo stockings at preventing post-thrombotic syndrome.",
+    "explanation": "Earlier small trials suggested benefit, but SOX, using placebo stockings, found no difference. Stockings are still used to relieve symptoms of swelling and aching. Early mobilisation is encouraged.",
+    "pearl": "Post-thrombotic syndrome affects a large share of patients after proximal DVT.",
+    "hook": "Stockings after DVT: do they prevent PTS?",
+    "clues": [
+      "proximal DVT"
+    ],
+    "key_clue": "compression stockings",
+    "trap": "A",
+    "takehome": "SOX: routine stockings after DVT don't prevent\npost-thrombotic syndrome. Use for symptoms.",
+    "hardened": true
+  },
+  {
+    "id": "SB108-10",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 108 · Venous Disease",
+    "topic": "Venous Disease",
+    "stem": "A week after radiofrequency ablation of the great saphenous vein, duplex shows thrombus protruding into the common femoral vein. What is advised?",
+    "options": [
+      "No action",
+      "Anticoagulation until it retracts",
+      "Immediate open thrombectomy",
+      "IVC filter"
+    ],
+    "answer": "B",
+    "reason": "Endothermal heat-induced thrombosis extending into the deep vein is treated with anticoagulation.",
+    "explanation": "EHIT is graded by extension into the femoral vein. Thrombus at or just below the junction needs observation or antiplatelets; thrombus protruding into the femoral vein is anticoagulated until it retracts. Ablation usually starts 2–2.5 cm below the junction to reduce this.",
+    "pearl": "Early duplex within 72 hours detects most cases.",
+    "hook": "Clot into the femoral vein after ablation.",
+    "clues": [
+      "radiofrequency ablation"
+    ],
+    "key_clue": "protruding into the common femoral vein",
+    "trap": "A",
+    "takehome": "Heat-induced thrombosis into the femoral vein:\nanticoagulate until it retracts.",
+    "hardened": true
+  },
+  {
+    "id": "SB117-01",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 117 · Pediatric Surgery",
+    "topic": "Pediatric Surgery",
+    "stem": "A 5-week-old boy with projectile vomiting has an olive-shaped mass. Bloods: chloride 86 mmol/L, bicarbonate 34 mmol/L, potassium 2.9 mmol/L. What is the next step?",
+    "options": [
+      "Pyloromyotomy tonight",
+      "Barium meal",
+      "IV fluid and electrolyte correction before pyloromyotomy",
+      "Endoscopic balloon dilatation"
+    ],
+    "answer": "C",
+    "reason": "Pyloric stenosis is not a surgical emergency; alkalosis must be corrected first to avoid post-operative apnoea.",
+    "explanation": "Vomiting gastric acid causes hypochloraemic, hypokalaemic metabolic alkalosis. Saline with dextrose and potassium corrects it over 24–48 hours. Surgery proceeds once chloride and bicarbonate are near normal.",
+    "pearl": "Ultrasound criteria: muscle thickness 3 mm or more, length 15 mm or more.",
+    "hook": "Pyloric stenosis with alkalosis. Operate now?",
+    "clues": [
+      "projectile vomiting"
+    ],
+    "key_clue": "bicarbonate 34 mmol/L",
+    "trap": "A",
+    "takehome": "Pyloric stenosis: correct alkalosis and\npotassium first, then pyloromyotomy.",
+    "hardened": true
+  },
+  {
+    "id": "SB117-02",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 117 · Pediatric Surgery",
+    "topic": "Pediatric Surgery",
+    "stem": "A 3-day-old has bilious vomiting and a soft, non-distended abdomen. What is the most urgent concern?",
+    "options": [
+      "Duodenal atresia",
+      "Gastro-oesophageal reflux",
+      "Pyloric stenosis",
+      "Malrotation with midgut volvulus"
+    ],
+    "answer": "D",
+    "reason": "Bilious vomiting in a neonate is volvulus until proven otherwise, as the whole midgut can die within hours.",
+    "explanation": "An urgent upper GI contrast study shows the duodenojejunal flexure position or a corkscrew. Volvulus needs immediate Ladd procedure. A flat abdomen does not exclude it, as the obstruction is high.",
+    "pearl": "The Ladd procedure includes widening the mesentery and appendicectomy.",
+    "hook": "Green vomit in a 3-day-old. Panic?",
+    "clues": [
+      "3-day-old"
+    ],
+    "key_clue": "bilious vomiting",
+    "trap": "A",
+    "takehome": "Neonate with bilious vomiting = malrotation\nwith volvulus until proven otherwise.",
+    "hardened": true
+  },
+  {
+    "id": "SB117-03",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 117 · Pediatric Surgery",
+    "topic": "Pediatric Surgery",
+    "stem": "A 9-month-old has colicky pain, red-currant jelly stools and a target sign on ultrasound, but no peritonitis. What is the first treatment?",
+    "options": [
+      "Air or hydrostatic enema reduction",
+      "Laparotomy",
+      "Antibiotics alone",
+      "Observation"
+    ],
+    "answer": "A",
+    "reason": "Most ileocolic intussusceptions reduce with image-guided enema.",
+    "explanation": "Enema reduction succeeds in most children without peritonitis or shock. Perforation and peritonitis are contraindications. Failed reduction needs surgery, laparoscopic or open.",
+    "pearl": "A lead point is commoner in older children and recurrent cases.",
+    "hook": "Target sign in a 9-month-old. Theatre?",
+    "clues": [
+      "red-currant jelly stools"
+    ],
+    "key_clue": "no peritonitis",
+    "trap": "B",
+    "takehome": "Intussusception without peritonitis:\nair or hydrostatic enema first.",
+    "hardened": true
+  },
+  {
+    "id": "SB117-04",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 117 · Pediatric Surgery",
+    "topic": "Pediatric Surgery",
+    "stem": "A neonate did not pass meconium in the first 48 hours and has abdominal distension. Contrast enema shows a transition zone at the rectosigmoid. What confirms the diagnosis?",
+    "options": [
+      "Anorectal manometry alone",
+      "Rectal suction biopsy showing absent ganglion cells",
+      "Sweat chloride test",
+      "Abdominal X-ray"
+    ],
+    "answer": "B",
+    "reason": "Absent ganglion cells with increased acetylcholinesterase-positive nerves confirm Hirschsprung disease.",
+    "explanation": "Rectal suction biopsy is the gold standard in infants. Calretinin staining also helps. Treatment is a pull-through procedure removing the aganglionic segment.",
+    "pearl": "Hirschsprung enterocolitis is the main cause of death.",
+    "hook": "No meconium by 48 hours. Prove it how?",
+    "clues": [
+      "did not pass meconium"
+    ],
+    "key_clue": "transition zone at the rectosigmoid",
+    "trap": "A",
+    "takehome": "Hirschsprung disease: confirm with\nrectal suction biopsy.",
+    "hardened": true
+  },
+  {
+    "id": "SB117-05",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 117 · Pediatric Surgery",
+    "topic": "Pediatric Surgery",
+    "stem": "A premature infant with necrotising enterocolitis has pneumatosis intestinalis. Which finding is an absolute indication for surgery?",
+    "options": [
+      "Pneumatosis alone",
+      "Bloody stools",
+      "Free intraperitoneal air",
+      "Abdominal distension"
+    ],
+    "answer": "C",
+    "reason": "Pneumoperitoneum means perforation, which needs laparotomy or peritoneal drainage.",
+    "explanation": "Most NEC is treated medically with bowel rest, decompression and antibiotics. Surgery is needed for perforation or clinical deterioration despite treatment. Portal venous gas suggests severe disease.",
+    "pearl": "Bell staging grades NEC severity.",
+    "hook": "Premature baby with NEC. When to operate?",
+    "clues": [
+      "premature infant"
+    ],
+    "key_clue": "pneumatosis intestinalis",
+    "trap": "A",
+    "takehome": "NEC: medical treatment first;\nsurgery for perforation (free air).",
+    "hardened": true
+  },
+  {
+    "id": "SB117-06",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 117 · Pediatric Surgery",
+    "topic": "Pediatric Surgery",
+    "stem": "A newborn with a left congenital diaphragmatic hernia is hypoxic. When is the hernia repaired?",
+    "options": [
+      "Immediately after birth",
+      "Never; it closes on its own",
+      "Only after 1 year",
+      "After stabilisation of breathing and pulmonary hypertension"
+    ],
+    "answer": "D",
+    "reason": "Death in CDH is from lung hypoplasia and pulmonary hypertension, not the hernia itself.",
+    "explanation": "Care includes intubation, avoiding bag-mask ventilation, gentle ventilation with permissive hypercapnia and treatment of pulmonary hypertension, with ECMO if needed. Repair follows once the infant is stable.",
+    "pearl": "Most CDHs are left-sided posterolateral (Bochdalek) hernias.",
+    "hook": "Newborn with CDH. Operate straight away?",
+    "clues": [
+      "congenital diaphragmatic hernia"
+    ],
+    "key_clue": "is hypoxic",
+    "trap": "A",
+    "takehome": "CDH: stabilise first (gentle ventilation,\ntreat pulmonary hypertension), then repair.",
+    "hardened": true
+  },
+  {
+    "id": "SB117-07",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 117 · Pediatric Surgery",
+    "topic": "Pediatric Surgery",
+    "stem": "A newborn drools frothy saliva, a nasogastric tube coils in the upper pouch on X-ray, and there is gas in the stomach. What is the type?",
+    "options": [
+      "Atresia with distal tracheo-oesophageal fistula",
+      "Pure atresia without fistula",
+      "H-type fistula without atresia",
+      "Atresia with proximal fistula only"
+    ],
+    "answer": "A",
+    "reason": "Gas in the stomach with a blind upper pouch means air enters through a distal fistula.",
+    "explanation": "Oesophageal atresia with distal tracheo-oesophageal fistula (Gross type C) is the commonest form, about 85%. A gasless abdomen suggests pure atresia. Screen for VACTERL anomalies, especially heart defects.",
+    "pearl": "H-type fistula presents later with choking on feeds and recurrent pneumonia.",
+    "hook": "Tube coils, but the stomach has gas. Which type?",
+    "clues": [
+      "frothy saliva"
+    ],
+    "key_clue": "gas in the stomach",
+    "trap": "B",
+    "takehome": "Coiled NG tube + gas in stomach:\nOA with distal TEF (type C, commonest).",
+    "hardened": true
+  },
+  {
+    "id": "SB117-08",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 117 · Pediatric Surgery",
+    "topic": "Pediatric Surgery",
+    "stem": "A 6-week-old has prolonged jaundice, pale stools and dark urine. Biliary atresia is confirmed. What most improves the outcome?",
+    "options": [
+      "Liver transplant at 2 years",
+      "Kasai portoenterostomy before about 60 days of age",
+      "Ursodeoxycholic acid alone",
+      "Phototherapy"
+    ],
+    "answer": "B",
+    "reason": "Bile drainage after Kasai is much better when done early.",
+    "explanation": "The Kasai operation joins a Roux loop to the porta hepatis. Success falls steeply after about 60 days. Many children still need liver transplant later, and biliary atresia is the commonest indication for paediatric liver transplant.",
+    "pearl": "Any infant jaundiced beyond 2 weeks needs a conjugated bilirubin check.",
+    "hook": "Jaundiced 6-week-old with pale stools.",
+    "clues": [
+      "pale stools"
+    ],
+    "key_clue": "Biliary atresia is confirmed",
+    "trap": "A",
+    "takehome": "Biliary atresia: Kasai before 60 days.\nJaundice beyond 2 weeks: check conjugated bilirubin.",
+    "hardened": true
+  },
+  {
+    "id": "SB117-09",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 117 · Pediatric Surgery",
+    "topic": "Pediatric Surgery",
+    "stem": "A newborn has a midline abdominal wall defect with bowel and liver covered by a membrane, into which the cord inserts. What must be looked for?",
+    "options": [
+      "Intestinal atresia only",
+      "Cardiac and chromosomal anomalies",
+      "Nothing; it is isolated",
+      "Cystic fibrosis"
+    ],
+    "answer": "B",
+    "reason": "Omphalocele is often associated with heart defects, chromosomal anomalies and Beckwith–Wiedemann syndrome.",
+    "explanation": "Gastroschisis lies to the right of the cord, has no sac and is usually isolated, apart from intestinal atresia. Omphalocele needs echocardiography and genetic assessment. Large omphaloceles may be managed by escharotic treatment and delayed closure.",
+    "pearl": "Beckwith–Wiedemann syndrome causes neonatal hypoglycaemia, so check glucose.",
+    "hook": "Membrane-covered defect at the cord. What else?",
+    "clues": [
+      "midline abdominal wall defect"
+    ],
+    "key_clue": "covered by a membrane",
+    "trap": "A",
+    "takehome": "Omphalocele: look for heart, chromosomal\nand Beckwith–Wiedemann anomalies.",
+    "hardened": true
+  },
+  {
+    "id": "SB117-10",
+    "subject": "surgery",
+    "route": "instagram",
+    "chapter": "Ch 117 · Pediatric Surgery",
+    "topic": "Pediatric Surgery",
+    "stem": "A 2-year-old has an abdominal mass that crosses the midline, with calcification on CT, raised urinary VMA and periorbital bruising. What is the diagnosis?",
+    "options": [
+      "Wilms tumour",
+      "Polycystic kidney",
+      "Hepatoblastoma",
+      "Neuroblastoma"
+    ],
+    "answer": "D",
+    "reason": "Midline crossing, calcification, raised catecholamine metabolites and orbital metastases point to neuroblastoma.",
+    "explanation": "Wilms tumour usually stays on one side, rarely calcifies and the child often looks well. Neuroblastoma arises from the adrenal or sympathetic chain and spreads to bone and orbits. MYCN amplification predicts poor prognosis.",
+    "pearl": "Opsoclonus–myoclonus is a paraneoplastic sign of neuroblastoma.",
+    "hook": "Abdominal mass crossing the midline in a toddler.",
+    "clues": [
+      "crosses the midline"
+    ],
+    "key_clue": "periorbital bruising",
+    "trap": "A",
+    "takehome": "Crosses midline + calcified + raised VMA\n+ raccoon eyes = neuroblastoma.",
+    "hardened": true
   }
 ]
