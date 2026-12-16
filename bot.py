@@ -284,6 +284,9 @@ def render(q, d, key, cfg, number):
     paths = []
     if d.get("style") == "teaser":
         slides = (slide_q_only, slide_options_only, slide_cta_teaser)
+    elif d.get("style") == "quiz":     # question, options; no answer, no Telegram (answers come as comment replies)
+        slides = (lambda *a: slide_q_only(*a, page="1 / 2"),
+                  lambda *a: slide_options_only(*a, page="2 / 2"))
     elif d.get("style") == "reveal":   # question, options (comment first), answer + why, explanation, Telegram
         slides = (lambda *a: slide_q_only(*a, page="1 / 5"),
                   lambda *a: slide_options_only(*a, page="2 / 5"),
@@ -316,6 +319,8 @@ def telegram_caption(q, d, cfg, number):
 
 
 def instagram_caption(q, d, cfg, number):
+    if d.get("short_caption") and d.get("no_link"):   # no Telegram line at all
+        return f"Save it for revision and send it to a co-resident.\n\n{d['hashtags']}"[:2200]
     if d.get("short_caption"):   # the slides carry the question; the caption is only the nudge + hashtags
         return ("Save it for revision and send it to a co-resident.\n\n"
                 + ("" if d.get("style") == "reveal" else "Want instant answers? ")
@@ -988,7 +993,7 @@ def main():
                              "at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")})
                     else:
                         media_id, poll_on = post_instagram(ig_token, q, d, cfg, number, paths)
-                        if d.get("answer_in_slides"):       # the answer is in the post, like the reels
+                        if d.get("answer_in_slides") or d.get("no_tg_answer"):   # no "Answer to Instagram" post on Telegram
                             state.setdefault("ig_answered", []).append(q["id"])
                         if d.get("pre_comment"):
                             try:

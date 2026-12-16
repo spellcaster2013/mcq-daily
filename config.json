@@ -99,17 +99,14 @@
       "hashtags": "#neetss #iniss #surgerymcq #generalsurgery #msgeneralsurgery #surgerypg #mchentrance #sabiston #surgeryresident #scalpelxlab",
       "posts_per_day": 1,
       "per_run": 1,
-      "swipe_text": "Comment your answer, then swipe  →",
-      "cta_label": "JOIN FREE ON TELEGRAM",
-      "cta_line": "2 more NEET SS · INI SS surgery MCQs every day, free on our Telegram channel.",
       "pre_comment": "🤔 What do you think the answer is? Comment A, B, C or D 👇",
-      "style": "reveal",
+      "style": "quiz",
       "poll": false,
-      "opt_line": "Comment A, B, C or D, then swipe for the answer.",
+      "opt_line": "Comment A, B, C or D below.",
       "no_disclaimer": true,
       "short_caption": true,
-      "answer_in_slides": true,
-      "cta_title": "Got it right?"
+      "no_link": true,
+      "no_tg_answer": true
     }
   }
 }
