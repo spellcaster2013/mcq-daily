@@ -16532,5 +16532,765 @@
     "key_clue": "crepitus",
     "trap": "A",
     "takehome": "Fournier gangrene:\nurgent and repeated surgical debridement."
+  },
+  {
+    "id": "SB100-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 100 · Hemostasis and Thrombosis",
+    "topic": "Hemostasis and Thrombosis",
+    "stem": "On day 7 of postoperative unfractionated heparin, platelets fall from 280,000 to 110,000/µL and a new DVT appears. What is the next step?",
+    "options": [
+      "Stop all heparin and start argatroban",
+      "Switch to enoxaparin",
+      "Start warfarin straight away",
+      "Transfuse platelets"
+    ],
+    "answer": "A",
+    "reason": "This is likely heparin-induced thrombocytopenia with thrombosis; all heparin stops and a non-heparin anticoagulant starts.",
+    "explanation": "HIT typically appears 5–10 days after heparin starts, with a platelet fall of over 50% and new thrombosis. LMWH cross-reacts with the antibodies. Warfarin alone can cause venous limb gangrene and is started only once platelets recover, overlapping with a non-heparin agent.",
+    "pearl": "The 4T score (thrombocytopenia, timing, thrombosis, other causes) guides pre-test probability.",
+    "hardened": true
+  },
+  {
+    "id": "SB100-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 100 · Hemostasis and Thrombosis",
+    "topic": "Hemostasis and Thrombosis",
+    "stem": "During massive bleeding after trauma, TEG shows a normal R time and normal maximum amplitude, but LY30 is 12%. What should be given?",
+    "options": [
+      "Fresh frozen plasma",
+      "Tranexamic acid",
+      "Platelets",
+      "Cryoprecipitate"
+    ],
+    "answer": "B",
+    "reason": "A high LY30 means hyperfibrinolysis, treated with an antifibrinolytic.",
+    "explanation": "On TEG, a long R time means low clotting factors (give plasma), a low alpha angle means low fibrinogen (cryoprecipitate or fibrinogen concentrate), and a low MA means poor platelet function (platelets). LY30 measures clot breakdown 30 minutes after MA. A raised LY30 calls for tranexamic acid.",
+    "pearl": "ROTEM uses different names: CT for R time and MCF for MA.",
+    "hardened": true
+  },
+  {
+    "id": "SB100-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 100 · Hemostasis and Thrombosis",
+    "topic": "Hemostasis and Thrombosis",
+    "stem": "A bleeding trauma patient reaches hospital 4 hours after injury and has not had tranexamic acid. What did CRASH-2 suggest about giving it now?",
+    "options": [
+      "Give it, as benefit is the same at any time",
+      "Give double the dose to catch up",
+      "Avoid starting it, as late use raised bleeding deaths",
+      "Give it only if the INR is raised"
+    ],
+    "answer": "C",
+    "reason": "Benefit was greatest within 1 hour and lost after 3 hours, with more bleeding deaths when started late.",
+    "explanation": "CRASH-2 gave 1 g over 10 minutes then 1 g over 8 hours. Started within 3 hours it reduced death from bleeding; started after 3 hours it increased it. The timing rule comes from this analysis.",
+    "pearl": "CRASH-3 found benefit in mild to moderate head injury when given within 3 hours.",
+    "hardened": true
+  },
+  {
+    "id": "SB100-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 100 · Hemostasis and Thrombosis",
+    "topic": "Hemostasis and Thrombosis",
+    "stem": "A patient on dabigatran has a perforated duodenal ulcer and needs an emergency laparotomy. Which agent reverses the anticoagulant?",
+    "options": [
+      "Andexanet alfa",
+      "Protamine sulphate",
+      "Vitamin K",
+      "Idarucizumab"
+    ],
+    "answer": "D",
+    "reason": "Idarucizumab is a monoclonal antibody fragment that binds dabigatran.",
+    "explanation": "Idarucizumab reverses dabigatran within minutes. Andexanet alfa reverses the factor Xa inhibitors apixaban and rivaroxaban. Four-factor PCC is an alternative when a specific agent is not available. Dabigatran is also removed by dialysis.",
+    "pearl": "Dabigatran is mostly cleared by the kidneys, so its effect lasts longer in renal impairment.",
+    "hardened": true
+  },
+  {
+    "id": "SB100-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 100 · Hemostasis and Thrombosis",
+    "topic": "Hemostasis and Thrombosis",
+    "stem": "A patient on warfarin with an INR of 4.5 has a strangulated hernia and needs surgery within the hour. What is the best reversal?",
+    "options": [
+      "Four-factor PCC with IV vitamin K",
+      "Oral vitamin K alone",
+      "Fresh frozen plasma alone",
+      "Recombinant factor VIIa"
+    ],
+    "answer": "A",
+    "reason": "PCC reverses the INR within minutes, and IV vitamin K keeps it reversed once PCC wears off.",
+    "explanation": "PCC acts faster and needs far less volume than plasma. Its effect fades over hours, so IV vitamin K (5–10 mg) is given at the same time. Recombinant VIIa is not recommended for warfarin reversal because of thrombotic risk.",
+    "pearl": "Oral vitamin K takes about 24 hours to correct the INR.",
+    "hardened": true
+  },
+  {
+    "id": "SB100-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 100 · Hemostasis and Thrombosis",
+    "topic": "Hemostasis and Thrombosis",
+    "stem": "A woman with known type 1 von Willebrand disease needs an elective cholecystectomy. She responded to a test dose of desmopressin. What is the plan?",
+    "options": [
+      "Platelet transfusion before incision",
+      "Desmopressin before surgery",
+      "Recombinant factor VIIa",
+      "No preparation is needed"
+    ],
+    "answer": "B",
+    "reason": "Desmopressin releases stored von Willebrand factor and factor VIII in type 1 disease.",
+    "explanation": "Type 1 is a partial quantitative deficiency, and most patients respond to desmopressin. Type 3 and many type 2 patients need von Willebrand factor concentrate. Desmopressin can cause hyponatraemia, so fluids are restricted and sodium checked.",
+    "pearl": "Tachyphylaxis limits desmopressin after 2–3 doses.",
+    "hardened": true
+  },
+  {
+    "id": "SB100-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 100 · Hemostasis and Thrombosis",
+    "topic": "Hemostasis and Thrombosis",
+    "stem": "In the PROPPR trial of massive transfusion in trauma, what did a 1:1:1 plasma:platelet:red cell ratio achieve compared with 1:1:2?",
+    "options": [
+      "Lower 30-day all-cause mortality",
+      "More acute lung injury",
+      "More haemostasis and fewer deaths from bleeding at 24 hours",
+      "No difference in any outcome"
+    ],
+    "answer": "C",
+    "reason": "1:1:1 achieved haemostasis more often and reduced deaths from exsanguination at 24 hours.",
+    "explanation": "PROPPR did not show a significant difference in 24-hour or 30-day all-cause mortality. Fewer patients died from bleeding in the first 24 hours with 1:1:1, without more complications. This supports balanced, high-ratio resuscitation.",
+    "pearl": "Calcium falls with massive transfusion because of citrate; check and replace it.",
+    "hardened": true
+  },
+  {
+    "id": "SB100-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 100 · Hemostasis and Thrombosis",
+    "topic": "Hemostasis and Thrombosis",
+    "stem": "A 35-year-old with triple-positive antiphospholipid syndrome has had an arterial thrombosis. Which long-term anticoagulant is preferred?",
+    "options": [
+      "Rivaroxaban",
+      "Apixaban",
+      "Aspirin alone",
+      "Warfarin"
+    ],
+    "answer": "D",
+    "reason": "DOACs had more arterial events than warfarin in high-risk APS.",
+    "explanation": "The TRAPS trial of rivaroxaban in triple-positive APS was stopped early because of excess thrombosis, mainly arterial. Warfarin with a target INR of 2–3 remains the standard. Aspirin alone is not enough after thrombosis.",
+    "pearl": "Triple-positive means lupus anticoagulant, anticardiolipin and anti-β2-glycoprotein I antibodies.",
+    "hardened": true
+  },
+  {
+    "id": "SB100-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 100 · Hemostasis and Thrombosis",
+    "topic": "Hemostasis and Thrombosis",
+    "stem": "Before cardiopulmonary bypass, the ACT barely rises despite 400 U/kg of heparin. Which deficiency is most likely?",
+    "options": [
+      "Antithrombin",
+      "Protein S",
+      "Protein C",
+      "Factor V Leiden"
+    ],
+    "answer": "A",
+    "reason": "Heparin works by boosting antithrombin, so low antithrombin causes heparin resistance.",
+    "explanation": "Heparin resistance is commonly due to acquired antithrombin deficiency, for example after prolonged heparin, sepsis or ECMO. Antithrombin concentrate or plasma restores the response. A direct thrombin inhibitor such as bivalirudin is an alternative.",
+    "pearl": "Factor V Leiden is the commonest inherited thrombophilia in white populations.",
+    "hardened": true
+  },
+  {
+    "id": "SB100-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 100 · Hemostasis and Thrombosis",
+    "topic": "Hemostasis and Thrombosis",
+    "stem": "On day 3 of warfarin started without heparin cover, a woman develops painful purple skin necrosis on the thigh. What is the mechanism?",
+    "options": [
+      "Heparin-induced thrombocytopenia",
+      "Protein C falls faster than the clotting factors",
+      "Drug-induced vasculitis",
+      "Calciphylaxis"
+    ],
+    "answer": "B",
+    "reason": "Protein C has a short half-life, so it drops before factors II and X, causing a brief prothrombotic state.",
+    "explanation": "Warfarin skin necrosis is commoner with protein C deficiency and large loading doses. It affects fatty areas such as the breasts, thighs and buttocks. Treatment is to stop warfarin, give vitamin K and heparin, and protein C concentrate if available.",
+    "pearl": "Starting warfarin with a heparin overlap prevents this.",
+    "hardened": true
+  },
+  {
+    "id": "SB103-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 103 · Peripheral Occlusive Disease",
+    "topic": "Peripheral Occlusive Disease",
+    "stem": "A cold leg has sensory loss beyond the toes, rest pain and mild weakness. Arterial Doppler signals are absent, venous signals present. What is the Rutherford class?",
+    "options": [
+      "I: viable",
+      "IIa: marginally threatened",
+      "IIb: immediately threatened",
+      "III: irreversible"
+    ],
+    "answer": "C",
+    "reason": "Sensory loss beyond the toes with mild to moderate weakness and absent arterial signals is class IIb.",
+    "explanation": "Class I has no sensory loss or weakness. IIa has minimal sensory loss confined to the toes. IIb has more extensive sensory loss with rest pain and mild to moderate weakness and needs immediate revascularisation. Class III has profound anaesthesia and paralysis, with no arterial or venous signals.",
+    "pearl": "Class III limbs usually need primary amputation.",
+    "hardened": true
+  },
+  {
+    "id": "SB103-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 103 · Peripheral Occlusive Disease",
+    "topic": "Peripheral Occlusive Disease",
+    "stem": "Six hours after embolectomy for 8 hours of acute ischaemia, the calf is tense and passive toe extension is very painful. What is the treatment?",
+    "options": [
+      "Elevate the leg and observe",
+      "Repeat embolectomy",
+      "Single lateral incision over the peroneal compartment",
+      "Four-compartment fasciotomy through two incisions"
+    ],
+    "answer": "D",
+    "reason": "Reperfusion compartment syndrome needs release of all four leg compartments.",
+    "explanation": "Ischaemia longer than about 4–6 hours raises the risk of reperfusion swelling. Medial and lateral incisions release the superficial and deep posterior, anterior and lateral compartments. Elevating the leg reduces perfusion pressure and worsens it.",
+    "pearl": "A pressure within 30 mmHg of diastolic pressure supports the diagnosis.",
+    "hardened": true
+  },
+  {
+    "id": "SB103-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 103 · Peripheral Occlusive Disease",
+    "topic": "Peripheral Occlusive Disease",
+    "stem": "A 60-year-old smoker has claudication at 200 m with an ABI of 0.7 and no rest pain. What is the first-line treatment?",
+    "options": [
+      "Supervised exercise with statin, antiplatelet and smoking cessation",
+      "Femoropopliteal bypass",
+      "Angioplasty of the superficial femoral artery",
+      "Warfarin"
+    ],
+    "answer": "A",
+    "reason": "Claudication is treated first with exercise and risk-factor control; limb loss is rare.",
+    "explanation": "Supervised exercise improves walking distance as much as angioplasty at longer follow-up in many trials. High-intensity statin, an antiplatelet drug and stopping smoking reduce cardiovascular death. Revascularisation is considered for lifestyle-limiting symptoms despite this.",
+    "pearl": "Fewer than about 5% of claudicants progress to amputation over 5 years.",
+    "hardened": true
+  },
+  {
+    "id": "SB103-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 103 · Peripheral Occlusive Disease",
+    "topic": "Peripheral Occlusive Disease",
+    "stem": "A claudicant asks for a drug to improve walking distance. He has heart failure with reduced ejection fraction. Which drug must be avoided?",
+    "options": [
+      "Atorvastatin",
+      "Cilostazol",
+      "Clopidogrel",
+      "Ramipril"
+    ],
+    "answer": "B",
+    "reason": "Cilostazol is a phosphodiesterase 3 inhibitor, a class linked to higher mortality in heart failure.",
+    "explanation": "Cilostazol can improve walking distance in claudication. Other PDE3 inhibitors such as milrinone increased mortality in heart failure, so cilostazol is contraindicated in any heart failure. Statins and antiplatelet drugs are given to all patients with peripheral arterial disease.",
+    "pearl": "Cilostazol's benefit is judged at about 3 months.",
+    "hardened": true
+  },
+  {
+    "id": "SB103-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 103 · Peripheral Occlusive Disease",
+    "topic": "Peripheral Occlusive Disease",
+    "stem": "In the COMPASS trial of stable peripheral arterial disease, what did adding rivaroxaban 2.5 mg twice daily to aspirin do?",
+    "options": [
+      "Increased amputations",
+      "Reduced events with no extra bleeding",
+      "Reduced major limb and cardiovascular events, with more major bleeding",
+      "No effect on any outcome"
+    ],
+    "answer": "C",
+    "reason": "Low-dose rivaroxaban plus aspirin lowered major adverse limb and cardiovascular events, at the cost of more bleeding.",
+    "explanation": "COMPASS showed fewer cardiovascular deaths, strokes, heart attacks and major limb events, including amputations. Major bleeding increased, but fatal and intracranial bleeding did not. VOYAGER PAD later showed similar benefit after revascularisation.",
+    "pearl": "The rivaroxaban dose is 2.5 mg twice daily, far below the treatment dose.",
+    "hardened": true
+  },
+  {
+    "id": "SB103-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 103 · Peripheral Occlusive Disease",
+    "topic": "Peripheral Occlusive Disease",
+    "stem": "A patient with chronic limb-threatening ischaemia has an adequate single-segment great saphenous vein. What did the BEST-CLI trial show?",
+    "options": [
+      "Endovascular treatment was better",
+      "Bypass had higher amputation rates",
+      "No difference between strategies",
+      "Surgical bypass gave fewer major limb events or deaths"
+    ],
+    "answer": "D",
+    "reason": "With good saphenous vein, bypass outperformed endovascular treatment for limb events or death.",
+    "explanation": "In BEST-CLI, patients with an adequate great saphenous vein had fewer major adverse limb events or deaths with surgical bypass. In patients without a suitable vein, outcomes were similar. Vein quality is key when choosing the approach.",
+    "pearl": "BASIL-2 found better results with vein bypass first for infrapopliteal disease.",
+    "hardened": true
+  },
+  {
+    "id": "SB103-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 103 · Peripheral Occlusive Disease",
+    "topic": "Peripheral Occlusive Disease",
+    "stem": "A fit 55-year-old has buttock claudication, erectile dysfunction and absent femoral pulses from long-segment aortoiliac occlusion. What is the most durable repair?",
+    "options": [
+      "Aortobifemoral bypass",
+      "Axillobifemoral bypass",
+      "Femorofemoral crossover bypass",
+      "Lumbar sympathectomy"
+    ],
+    "answer": "A",
+    "reason": "Aortobifemoral bypass has the best long-term patency for extensive aortoiliac disease.",
+    "explanation": "This is Leriche syndrome. Aortobifemoral bypass has 5-year patency of about 85–90%. Axillobifemoral and femorofemoral bypasses are extra-anatomic options for unfit patients, with lower patency. Endovascular stenting is increasingly used for suitable lesions.",
+    "pearl": "Retrograde ejaculation and ureteric injury are complications to discuss before aortic surgery.",
+    "hardened": true
+  },
+  {
+    "id": "SB103-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 103 · Peripheral Occlusive Disease",
+    "topic": "Peripheral Occlusive Disease",
+    "stem": "A 25-year-old athlete has calf claudication. His pedal pulses vanish with active plantar flexion of the foot. What is the most likely diagnosis?",
+    "options": [
+      "Thromboangiitis obliterans",
+      "Popliteal artery entrapment syndrome",
+      "Premature atherosclerosis",
+      "Chronic exertional compartment syndrome"
+    ],
+    "answer": "B",
+    "reason": "An abnormal course of the artery or the medial head of gastrocnemius compresses the popliteal artery during plantar flexion.",
+    "explanation": "Entrapment typically affects young active men. Duplex or MRI with provocative manoeuvres confirms it. Treatment is surgical release of the muscle, with arterial reconstruction if the artery is damaged.",
+    "pearl": "Cystic adventitial disease also affects young men and shows the scimitar sign on angiography.",
+    "hardened": true
+  },
+  {
+    "id": "SB103-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 103 · Peripheral Occlusive Disease",
+    "topic": "Peripheral Occlusive Disease",
+    "stem": "A 30-year-old heavy smoker has painful ischaemic finger ulcers and migratory superficial thrombophlebitis. What changes the course of the disease?",
+    "options": [
+      "Long-term anticoagulation",
+      "Surgical bypass",
+      "Complete cessation of all tobacco",
+      "Steroids"
+    ],
+    "answer": "C",
+    "reason": "Thromboangiitis obliterans (Buerger disease) progresses with any tobacco and settles when it stops.",
+    "explanation": "Buerger disease affects small and medium arteries and veins in young smokers. Angiography shows corkscrew collaterals and distal occlusions. Even small amounts of tobacco, including chewed or nicotine replacement, keep it active, and amputation risk is high with continued use.",
+    "pearl": "Bypass is rarely possible because the disease is distal and segmental.",
+    "hardened": true
+  },
+  {
+    "id": "SB103-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 103 · Peripheral Occlusive Disease",
+    "topic": "Peripheral Occlusive Disease",
+    "stem": "Days after cardiac catheterisation, a patient has painful blue toes with good pedal pulses, livedo reticularis, eosinophilia and rising creatinine. What is the diagnosis?",
+    "options": [
+      "Heparin-induced thrombocytopenia",
+      "Femoral pseudoaneurysm",
+      "Contrast nephropathy alone",
+      "Cholesterol crystal embolism"
+    ],
+    "answer": "D",
+    "reason": "Atheroembolism showers cholesterol crystals into small vessels of the skin and kidneys.",
+    "explanation": "Blue toes with palpable pulses, livedo, eosinophilia and kidney injury after an arterial procedure are typical. Biopsy shows cholesterol clefts. Treatment is supportive with statins and antiplatelets; anticoagulation and thrombolysis are avoided as they may worsen it.",
+    "pearl": "Find and exclude the embolic source if showers recur.",
+    "hardened": true
+  },
+  {
+    "id": "SB104-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 104 · Limb Amputation",
+    "topic": "Limb Amputation",
+    "stem": "Which transcutaneous oxygen tension (TcPO2) at the proposed amputation level predicts good wound healing?",
+    "options": [
+      "Above 40 mmHg",
+      "Between 10 and 20 mmHg",
+      "Below 10 mmHg",
+      "TcPO2 does not predict healing"
+    ],
+    "answer": "A",
+    "reason": "A TcPO2 above about 40 mmHg predicts healing; below about 20 mmHg predicts failure.",
+    "explanation": "Choosing the level is a balance between healing and function. TcPO2, skin perfusion pressure and clinical signs such as bleeding at the skin edge help. Toe pressures above 30 mmHg also predict healing of foot wounds.",
+    "pearl": "TcPO2 rises with oxygen inhalation if tissue is viable.",
+    "hardened": true
+  },
+  {
+    "id": "SB104-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 104 · Limb Amputation",
+    "topic": "Limb Amputation",
+    "stem": "In an elderly vascular patient, which amputation level gives the best chance of walking with a prosthesis?",
+    "options": [
+      "Transfemoral",
+      "Transtibial",
+      "Hip disarticulation",
+      "Through-knee"
+    ],
+    "answer": "B",
+    "reason": "Keeping the knee joint lowers the energy cost of walking and improves prosthetic use.",
+    "explanation": "Walking with a transfemoral prosthesis needs much more energy than with a transtibial one, and many elderly vascular patients never walk after an above-knee amputation. The level is chosen as distal as healing allows.",
+    "pearl": "Bilateral above-knee amputees rarely walk with prostheses.",
+    "hardened": true
+  },
+  {
+    "id": "SB104-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 104 · Limb Amputation",
+    "topic": "Limb Amputation",
+    "stem": "Which flap is most commonly used for a transtibial amputation in an ischaemic limb?",
+    "options": [
+      "Equal anterior and posterior fish-mouth flaps",
+      "Long anterior flap",
+      "Long posterior myocutaneous flap",
+      "Circular guillotine closure"
+    ],
+    "answer": "C",
+    "reason": "The posterior calf has the best blood supply in ischaemic legs, through the gastrocnemius and soleus.",
+    "explanation": "The Burgess long posterior flap brings well-vascularised muscle over the tibial end. The anterior skin is thin and poorly supplied. Skew flaps are an alternative with similar results.",
+    "pearl": "The tibia is bevelled anteriorly and the fibula cut slightly shorter.",
+    "hardened": true
+  },
+  {
+    "id": "SB104-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 104 · Limb Amputation",
+    "topic": "Limb Amputation",
+    "stem": "A diabetic has wet gangrene of the forefoot with ascending cellulitis and septic shock. What is the best plan?",
+    "options": [
+      "Primary below-knee amputation with closure",
+      "IV antibiotics alone for 48 hours",
+      "Above-knee amputation",
+      "Guillotine ankle amputation, then formal below-knee amputation later"
+    ],
+    "answer": "D",
+    "reason": "Staged amputation controls sepsis fast and lets the definitive stump heal in a clean field.",
+    "explanation": "A quick guillotine amputation through the ankle removes the septic source. Once infection settles, a formal below-knee amputation is closed. This lowers stump infection and revision compared with a single-stage operation.",
+    "pearl": "Cryoamputation can be used in patients too sick even for a guillotine.",
+    "hardened": true
+  },
+  {
+    "id": "SB104-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 104 · Limb Amputation",
+    "topic": "Limb Amputation",
+    "stem": "A diabetic with good foot perfusion has osteomyelitis of the second toe extending into the metatarsal head. Which operation is most appropriate?",
+    "options": [
+      "Ray amputation of the second toe",
+      "Disarticulation at the metatarsophalangeal joint",
+      "Transmetatarsal amputation",
+      "Below-knee amputation"
+    ],
+    "answer": "A",
+    "reason": "Ray amputation removes the toe with the infected metatarsal head.",
+    "explanation": "Disarticulation at the MTP joint leaves the infected metatarsal head. A ray amputation removes both and keeps the rest of the foot. Transmetatarsal amputation is for more extensive forefoot disease.",
+    "pearl": "Removing the first ray shifts load and raises later ulcer risk.",
+    "hardened": true
+  },
+  {
+    "id": "SB104-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 104 · Limb Amputation",
+    "topic": "Limb Amputation",
+    "stem": "After a transmetatarsal amputation, a patient develops recurrent ulcers at the end of the stump because of equinus. Which added procedure helps prevent this?",
+    "options": [
+      "Plantar fascia release",
+      "Achilles tendon lengthening",
+      "Tibialis anterior transfer to the cuboid",
+      "Ankle arthrodesis"
+    ],
+    "answer": "B",
+    "reason": "A tight Achilles tendon pulls the shortened foot into equinus, overloading the stump end.",
+    "explanation": "Loss of the toe extensors' lever lets the calf muscles dominate. Percutaneous Achilles lengthening reduces forefoot pressure and ulcer recurrence. A total contact insert and shoe filler protect the stump.",
+    "pearl": "Equinovarus is a common late problem after Chopart amputation for the same reason.",
+    "hardened": true
+  },
+  {
+    "id": "SB104-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 104 · Limb Amputation",
+    "topic": "Limb Amputation",
+    "stem": "What is the main advantage of a Syme amputation through the ankle?",
+    "options": [
+      "It needs no prosthesis",
+      "It preserves the talus",
+      "It keeps the heel pad for end-bearing",
+      "It suits poorly perfused heels"
+    ],
+    "answer": "C",
+    "reason": "The heel pad is brought under the tibial end, allowing weight-bearing on the stump.",
+    "explanation": "In a Syme amputation the malleoli are trimmed and the heel pad is anchored under the tibia. Patients can walk short distances without a prosthesis. It needs good perfusion of the heel, so it is less used in ischaemic limbs.",
+    "pearl": "Migration of the heel pad is a recognised complication.",
+    "hardened": true
+  },
+  {
+    "id": "SB104-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 104 · Limb Amputation",
+    "topic": "Limb Amputation",
+    "stem": "At major limb amputation, what has targeted muscle reinnervation (TMR) of the cut nerves been shown to reduce?",
+    "options": [
+      "Wound infection",
+      "Need for a prosthesis",
+      "Stump oedema",
+      "Phantom limb pain and symptomatic neuroma"
+    ],
+    "answer": "D",
+    "reason": "Giving cut nerves a muscle target to reinnervate prevents disorganised neuroma formation.",
+    "explanation": "In TMR, divided mixed nerves are joined to motor nerve branches of nearby muscles. A randomised trial in established amputees and later studies at primary amputation showed less phantom and residual limb pain. Simple traction neurectomy leaves a nerve end free to form a neuroma.",
+    "pearl": "Regenerative peripheral nerve interfaces (RPNI) are an alternative technique.",
+    "hardened": true
+  },
+  {
+    "id": "SB104-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 104 · Limb Amputation",
+    "topic": "Limb Amputation",
+    "stem": "After a below-knee amputation, what best prevents knee flexion contracture?",
+    "options": [
+      "Keeping the knee extended with a rigid dressing or immobiliser",
+      "A pillow under the knee for comfort",
+      "Bed rest for 2 weeks",
+      "Delaying physiotherapy until the wound heals"
+    ],
+    "answer": "A",
+    "reason": "Keeping the knee straight stops a contracture that would prevent prosthetic fitting.",
+    "explanation": "A flexion contracture beyond about 15–20 degrees makes a transtibial prosthesis hard or impossible to use. Rigid dressings, knee immobilisers and early physiotherapy keep the knee extended. Pillows under the knee encourage contracture.",
+    "pearl": "Rigid dressings also reduce oedema and protect the stump from falls.",
+    "hardened": true
+  },
+  {
+    "id": "SB104-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 104 · Limb Amputation",
+    "topic": "Limb Amputation",
+    "stem": "Compared with an above-knee amputation, what is an advantage of a through-knee amputation?",
+    "options": [
+      "It heals better in poorly perfused limbs",
+      "It allows end-bearing on a long lever without cutting muscle bellies",
+      "It never needs a prosthesis",
+      "It has lower energy cost than below-knee amputation"
+    ],
+    "answer": "B",
+    "reason": "The femoral condyles bear weight and the long lever keeps thigh muscles balanced.",
+    "explanation": "Through-knee amputation preserves the full femur and its muscle insertions, giving good sitting balance and transfers. It needs reasonable perfusion around the knee. A below-knee amputation is still better if it can heal.",
+    "pearl": "Through-knee amputation is useful in bedbound patients for sitting balance.",
+    "hardened": true
+  },
+  {
+    "id": "SB105-01",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 105 · Peripheral Arterial Aneurysms",
+    "topic": "Peripheral Arterial Aneurysms",
+    "stem": "What is the commonest true peripheral arterial aneurysm outside the aorta and iliac arteries?",
+    "options": [
+      "Common femoral",
+      "Subclavian",
+      "Popliteal",
+      "Radial"
+    ],
+    "answer": "C",
+    "reason": "Popliteal aneurysms account for most peripheral arterial aneurysms.",
+    "explanation": "Popliteal aneurysms make up about 70% of peripheral aneurysms. They rarely rupture; the danger is thrombosis or distal embolisation causing acute limb ischaemia. Femoral aneurysms are the next commonest.",
+    "pearl": "A prominent, easily felt popliteal pulse should raise suspicion.",
+    "hardened": true
+  },
+  {
+    "id": "SB105-02",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 105 · Peripheral Arterial Aneurysms",
+    "topic": "Peripheral Arterial Aneurysms",
+    "stem": "A 70-year-old man has a 2.5-cm asymptomatic popliteal aneurysm with mural thrombus on duplex. What else must be imaged?",
+    "options": [
+      "The carotid arteries only",
+      "The other popliteal artery and the abdominal aorta",
+      "The renal arteries",
+      "Nothing else"
+    ],
+    "answer": "B",
+    "reason": "About half are bilateral, and a large proportion have an abdominal aortic aneurysm.",
+    "explanation": "Popliteal aneurysms often come with aneurysms elsewhere, reflecting a general dilating tendency. Ultrasound of the other popliteal artery and the aorta is routine. This aneurysm, with thrombus and size of 2 cm or more, should be repaired electively.",
+    "pearl": "Conversely, a patient with an AAA should have the popliteal arteries checked.",
+    "hardened": true
+  },
+  {
+    "id": "SB105-03",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 105 · Peripheral Arterial Aneurysms",
+    "topic": "Peripheral Arterial Aneurysms",
+    "stem": "A popliteal aneurysm thromboses, causing acute ischaemia without motor loss. Angiography shows no runoff vessels. What is the best initial step?",
+    "options": [
+      "Catheter-directed thrombolysis to open the runoff",
+      "Immediate bypass to the below-knee popliteal artery",
+      "Primary amputation",
+      "Heparin alone"
+    ],
+    "answer": "A",
+    "reason": "Thrombolysis clears the occluded tibial vessels to provide a target for bypass.",
+    "explanation": "Repeated embolisation from the aneurysm often occludes the tibial arteries. When the limb is not immediately threatened, thrombolysis can restore runoff before bypass and exclusion of the aneurysm. Bypass without runoff fails early.",
+    "pearl": "Limbs with sensory loss and weakness need urgent surgery rather than slow lysis.",
+    "hardened": true
+  },
+  {
+    "id": "SB105-04",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 105 · Peripheral Arterial Aneurysms",
+    "topic": "Peripheral Arterial Aneurysms",
+    "stem": "Years after medial-approach bypass with proximal and distal ligation of a popliteal aneurysm, the sac has grown. What is the likely cause?",
+    "options": [
+      "Graft infection",
+      "Continued filling of the sac through genicular branches",
+      "Rupture of the bypass anastomosis",
+      "Normal finding after ligation"
+    ],
+    "answer": "B",
+    "reason": "Ligation leaves genicular collaterals that can keep the sac pressurised.",
+    "explanation": "Sac growth after ligation occurs in a significant minority and can compress nearby nerves and veins or rupture. The posterior approach allows opening of the sac and oversewing of branches (endoaneurysmorrhaphy). Duplex surveillance of the sac is needed after the medial approach.",
+    "pearl": "The posterior approach suits aneurysms confined to the popliteal fossa.",
+    "hardened": true
+  },
+  {
+    "id": "SB105-05",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 105 · Peripheral Arterial Aneurysms",
+    "topic": "Peripheral Arterial Aneurysms",
+    "stem": "After femoral catheterisation, a 3-cm pseudoaneurysm with a narrow neck is found on duplex. The patient is stable. What is the first-line treatment?",
+    "options": [
+      "Open surgical repair",
+      "Observation for 6 months",
+      "Ultrasound-guided thrombin injection",
+      "Covered stent across the common femoral artery"
+    ],
+    "answer": "C",
+    "reason": "Thrombin injection under ultrasound thromboses most pseudoaneurysms quickly and safely.",
+    "explanation": "Small pseudoaneurysms under about 2 cm often close by themselves. Larger ones are treated with ultrasound-guided thrombin injection, which succeeds in most. Surgery is for infection, rapid expansion, skin compromise or failure of injection.",
+    "pearl": "A wide, short neck raises the risk of thrombin escaping into the artery.",
+    "hardened": true
+  },
+  {
+    "id": "SB105-06",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 105 · Peripheral Arterial Aneurysms",
+    "topic": "Peripheral Arterial Aneurysms",
+    "stem": "A 24-year-old violinist has digital ischaemia of the right hand. Imaging shows a cervical rib and a subclavian artery aneurysm with thrombus. What is the treatment?",
+    "options": [
+      "Anticoagulation alone",
+      "Physiotherapy for thoracic outlet syndrome",
+      "Sympathectomy alone",
+      "Cervical and first rib resection with subclavian artery repair"
+    ],
+    "answer": "D",
+    "reason": "Arterial thoracic outlet syndrome needs removal of the bony cause and repair of the damaged artery.",
+    "explanation": "Repeated compression by a cervical rib causes post-stenotic dilatation, aneurysm and thrombus that embolises to the hand. Decompression without arterial repair leaves the embolic source. Distal emboli may need embolectomy or thrombolysis.",
+    "pearl": "Arterial thoracic outlet syndrome is the rarest type; neurogenic is the commonest.",
+    "hardened": true
+  },
+  {
+    "id": "SB105-07",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 105 · Peripheral Arterial Aneurysms",
+    "topic": "Peripheral Arterial Aneurysms",
+    "stem": "A mechanic who strikes tools with the heel of his hand has cold, painful ring and little fingers. Which artery is most likely damaged?",
+    "options": [
+      "Ulnar artery in Guyon's canal",
+      "Radial artery in the snuffbox",
+      "Deep palmar arch",
+      "Brachial artery"
+    ],
+    "answer": "A",
+    "reason": "Hypothenar hammer syndrome injures the ulnar artery over the hook of the hamate.",
+    "explanation": "Repetitive trauma causes ulnar artery aneurysm or thrombosis with emboli to the fingers. Duplex or angiography shows the lesion. Treatment includes stopping the trauma, and resection with vein graft reconstruction when symptomatic.",
+    "pearl": "Allen's test is abnormal on the ulnar side.",
+    "hardened": true
+  },
+  {
+    "id": "SB105-08",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 105 · Peripheral Arterial Aneurysms",
+    "topic": "Peripheral Arterial Aneurysms",
+    "stem": "An injecting drug user has a pulsatile, tender, red groin mass. Which organism is most often responsible for an infected femoral pseudoaneurysm?",
+    "options": [
+      "Salmonella species",
+      "Staphylococcus aureus",
+      "Escherichia coli",
+      "Candida albicans"
+    ],
+    "answer": "B",
+    "reason": "Staphylococcus aureus, often MRSA, is the commonest organism in injection-related femoral infections.",
+    "explanation": "These pseudoaneurysms can rupture suddenly. Treatment is excision of the infected artery, usually with ligation and selective reconstruction through clean tissue planes. Salmonella is a classic cause of infected aortic aneurysms.",
+    "pearl": "Never aspirate a groin abscess in a drug user before excluding a pseudoaneurysm.",
+    "hardened": true
+  },
+  {
+    "id": "SB105-09",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 105 · Peripheral Arterial Aneurysms",
+    "topic": "Peripheral Arterial Aneurysms",
+    "stem": "Popliteal aneurysm repair with a covered stent-graft is being considered. Which factor most predicts stent-graft failure?",
+    "options": [
+      "Patient age over 70",
+      "Aneurysm diameter of 2.5 cm",
+      "Poor tibial runoff",
+      "Previous AAA repair"
+    ],
+    "answer": "C",
+    "reason": "Few patent tibial vessels give poor outflow and early stent-graft occlusion.",
+    "explanation": "Endovascular repair suits older patients with good runoff and suitable landing zones. Poor runoff, small landing vessels and long coverage across the knee raise occlusion risk. Open bypass with vein gives better long-term patency in fit patients.",
+    "pearl": "Stent-grafts across the knee joint face repeated bending stress.",
+    "hardened": true
+  },
+  {
+    "id": "SB105-10",
+    "subject": "surgery",
+    "route": "telegram",
+    "chapter": "Ch 105 · Peripheral Arterial Aneurysms",
+    "topic": "Peripheral Arterial Aneurysms",
+    "stem": "Which finding is an indication to repair an asymptomatic popliteal aneurysm?",
+    "options": [
+      "Diameter of 1.5 cm without thrombus",
+      "Calcification of the wall",
+      "Any size in a patient over 80",
+      "Diameter of 2 cm or more, or mural thrombus"
+    ],
+    "answer": "D",
+    "reason": "Size of 2 cm or more, or thrombus within, predicts thrombosis and embolism.",
+    "explanation": "Most guidelines advise repair of popliteal aneurysms of 2 cm or more in fit patients, and of smaller aneurysms with thrombus or distorted shape. Small aneurysms without thrombus are watched with duplex. Rupture is rare compared with thrombosis.",
+    "pearl": "Elective repair has far better limb salvage than repair after thrombosis.",
+    "hardened": true
   }
 ]
