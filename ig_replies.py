@@ -162,6 +162,7 @@ def main():
             seen += 1
             letter = pick(c.get("text", ""), q["options"])
             if letter is None:
+                print(f"[unclear] #{number:03d} @{c.get('username')}: {c.get('text', '')[:120]!r} (answer {q['answer']})")
                 if c["id"] not in flagged and (DOUBT.search(c.get("text", "")) or
                                                len(set(re.findall(r"\b[a-d]\b", clean(c.get("text", ""))))) > 1):
                     msg = (f"Instagram comment on MCQ #{number:03d} needs you (answer {q['answer']}):\n"
