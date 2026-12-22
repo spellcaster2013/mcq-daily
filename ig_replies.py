@@ -132,6 +132,8 @@ def main():
         tag = TAG.search((m.get("caption") or "")[:80])
         number = int(tag.group(1)) if tag else by_media.get(m["id"]) or by_link.get(m.get("permalink"))
         if not number:
+            if m.get("comments_count"):
+                print(f"[nomatch] {m['id']} {m.get('permalink')} comments={m.get('comments_count')}")
             continue
         if not 1 <= number <= len(posted) or posted[number - 1] not in qs:
             continue
