@@ -167,6 +167,11 @@ def main():
         # (and the recent ones every run); the rest only when the count says there is something
         if not (m.get("comments_count") or due or full or age <= 3 * 24 * 60):
             continue
+        if "--full" in sys.argv and number == 58:
+            print("[raw]", json.dumps(ig_call(cfg, "GET", f"{m['id']}/comments", fields="id,text,username,timestamp,hidden,parent_id",
+                                            access_token=token))[:1500])
+            print("[raw-media]", json.dumps(ig_call(cfg, "GET", m["id"], fields="id,comments_count,media_product_type,is_comment_enabled,permalink",
+                                                    access_token=token)))
         comments = pages(cfg, f"{m['id']}/comments", token, fields="id,text,username,replies{username}", limit=50)
         if due and not any((c.get("username") or "").lower() == me and "Answer:" in (c.get("text") or "")
                            for c in comments):
