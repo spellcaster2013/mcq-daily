@@ -168,6 +168,8 @@ def main():
                     ig_call(cfg, "POST", f"{m['id']}/comments", message=bot.ig_answer_text(q), access_token=token)
                 except Exception as e:
                     print("answer comment failed:", e)
+        if m.get("comments_count") or comments:
+            print(f"[scan] #{number:03d} {m.get('media_type')} count={m.get('comments_count')} fetched={len(comments)}")
         for c in comments:
             user = (c.get("username") or "").lower()
             if not user or user == me:
