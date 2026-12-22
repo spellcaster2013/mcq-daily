@@ -148,11 +148,6 @@ def main():
     for m in media:
         tag = TAG.search((m.get("caption") or "")[:80])
         number = int(tag.group(1)) if tag else by_media.get(m["id"]) or by_link.get(m.get("permalink"))
-        if "--full" in sys.argv and not number:
-            r = ig_call(cfg, "GET", f"{m['id']}/comments", fields="id,text,username", access_token=token)
-            print("[rawn]", m["id"], m.get("permalink"), (m.get("caption") or "")[:70].replace("\n", " "), json.dumps(r)[:300])
-        if "--full" in sys.argv:
-            print(f"[list] {m['id']} {m.get('media_type')} {m.get('timestamp','')[:10]} n={number} c={m.get('comments_count')} {m.get('permalink')}")
         if not number:
             if m.get("comments_count"):
                 print(f"[nomatch] {m['id']} {m.get('permalink')} comments={m.get('comments_count')}")
@@ -170,11 +165,6 @@ def main():
         # (and the recent ones every run); the rest only when the count says there is something
         if not (m.get("comments_count") or due or full or age <= 3 * 24 * 60):
             continue
-        if "--full" in sys.argv and number == 58:
-            print("[raw]", json.dumps(ig_call(cfg, "GET", f"{m['id']}/comments", fields="id,text,username,timestamp,hidden,parent_id",
-                                            access_token=token))[:1500])
-            print("[raw-media]", json.dumps(ig_call(cfg, "GET", m["id"], fields="id,comments_count,media_product_type,is_comment_enabled,permalink",
-                                                    access_token=token)))
         comments = pages(cfg, f"{m['id']}/comments", token, fields="id,text,username,replies{username}", limit=50)
         if due and not any((c.get("username") or "").lower() == me and "Answer:" in (c.get("text") or "")
                            for c in comments):
