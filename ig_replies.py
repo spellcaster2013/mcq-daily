@@ -128,6 +128,19 @@ def main():
     sent = seen = 0
     by_media = {v: int(k) for k, v in state.get("ig_media", {}).items()}
     by_link = {v: int(k) for k, v in state.get("ig_links", {}).items()}
+    listed = {m["id"] for m in media}                       # posts the media list leaves out are fetched by id
+    extra = {str(r["media"]): int(r["number"]) for r in state.get("reels", [])[-80:] if r.get("media")}
+    extra.update({v: int(k) for k, v in state.get("ig_media", {}).items()})
+    for mid in extra:
+        if mid not in listed:
+            try:
+                info = ig_call(cfg, "GET", mid, fields="id,caption,comments_count,permalink,media_type,timestamp",
+                               access_token=token)
+            except Exception as e:
+                print(f"[extra] {mid} failed: {e}")
+                continue
+            print(f"[extra] #{extra[mid]:03d} {mid} comments={info.get('comments_count')}")
+            media.append(info)
     for m in media:
         tag = TAG.search((m.get("caption") or "")[:80])
         number = int(tag.group(1)) if tag else by_media.get(m["id"]) or by_link.get(m.get("permalink"))
