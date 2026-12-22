@@ -128,6 +128,9 @@ def main():
     sent = seen = 0
     full = "--full" in sys.argv or now.minute < 15
     by_media = {v: int(k) for k, v in state.get("ig_media", {}).items()}
+    for r in state.get("reels", []):                        # every posted reel, by media id
+        if r.get("media") and r.get("number"):
+            by_media.setdefault(str(r["media"]), int(r["number"]))
     by_link = {v: int(k) for k, v in state.get("ig_links", {}).items()}
     listed = {m["id"] for m in media}                       # posts the media list leaves out are fetched by id
     extra = {str(r["media"]): int(r["number"]) for r in state.get("reels", [])[-80:] if r.get("media")}
