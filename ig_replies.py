@@ -126,6 +126,7 @@ def main():
     after_min = int(cfg["destinations"].get("carousel", {}).get("answer_comment_after", 0) or 0)
     now = dt.datetime.now(dt.timezone.utc)
     sent = seen = 0
+    full = "--full" in sys.argv or now.minute < 15
     by_media = {v: int(k) for k, v in state.get("ig_media", {}).items()}
     by_link = {v: int(k) for k, v in state.get("ig_links", {}).items()}
     listed = {m["id"] for m in media}                       # posts the media list leaves out are fetched by id
@@ -157,7 +158,9 @@ def main():
             age = 0
         # question-only carousels: comment the answer once the post is an hour old (checked for 3 days)
         due = after_min and m.get("media_type") == "CAROUSEL_ALBUM" and after_min <= age <= 3 * 24 * 60
-        if not m.get("comments_count") and not due:
+        # Instagram's comments_count is often 0 for reels that do have comments, so every post is read once an hour
+        # (and the recent ones every run); the rest only when the count says there is something
+        if not (m.get("comments_count") or due or full or age <= 3 * 24 * 60):
             continue
         comments = pages(cfg, f"{m['id']}/comments", token, fields="id,text,username,replies{username}", limit=50)
         if due and not any((c.get("username") or "").lower() == me and "Answer:" in (c.get("text") or "")
