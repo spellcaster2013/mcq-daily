@@ -148,6 +148,9 @@ def main():
     for m in media:
         tag = TAG.search((m.get("caption") or "")[:80])
         number = int(tag.group(1)) if tag else by_media.get(m["id"]) or by_link.get(m.get("permalink"))
+        if "--full" in sys.argv and not number:
+            r = ig_call(cfg, "GET", f"{m['id']}/comments", fields="id,text,username", access_token=token)
+            print("[rawn]", m["id"], m.get("permalink"), (m.get("caption") or "")[:70].replace("\n", " "), json.dumps(r)[:300])
         if "--full" in sys.argv:
             print(f"[list] {m['id']} {m.get('media_type')} {m.get('timestamp','')[:10]} n={number} c={m.get('comments_count')} {m.get('permalink')}")
         if not number:
