@@ -320,7 +320,9 @@
    "SB070-07",
    "SB070-08",
    "SB070-09",
-   "SB070-10"
+   "SB070-10",
+   "SB071-01",
+   "SB071-02"
   ]
  },
  "low_alert_on": "2026-11-19",
@@ -328,9 +330,9 @@
   "surgery": "2026-12"
  },
  "ig_token": {
-  "fp": "c5ad5ff2301a",
-  "since": "2026-12-08",
-  "refreshed": "2026-12-08"
+  "fp": "ca05641c11c6",
+  "since": "2026-12-25",
+  "refreshed": "2026-12-25"
  },
  "ig_answered": [
   "SB004-01",
@@ -462,7 +464,9 @@
   "SB070-07",
   "SB070-08",
   "SB070-09",
-  "SB070-10"
+  "SB070-10",
+  "SB071-01",
+  "SB071-02"
  ],
  "ig_links": {
   "10": "https://www.instagram.com/p/DgDmeLXEkRR/",
@@ -585,7 +589,9 @@
   "127": "https://www.instagram.com/reel/DhVRnsuu8Mg/",
   "128": "https://www.instagram.com/p/DhVUNuYCd-x/",
   "129": "https://www.instagram.com/reel/DhW7todC6qg/",
-  "130": "https://www.instagram.com/reel/DhW8F82u0VA/"
+  "130": "https://www.instagram.com/reel/DhW8F82u0VA/",
+  "131": "https://www.instagram.com/reel/DhX2IJSNHwJ/",
+  "132": "https://www.instagram.com/reel/DhX2r6YpwQM/"
  },
  "ig_to_answer": [],
  "reels": [
@@ -1188,6 +1194,18 @@
    "qid": "SB070-10",
    "media": "18195142507418922",
    "at": "2026-12-25T04:41:31+00:00"
+  },
+  {
+   "number": 131,
+   "qid": "SB071-01",
+   "media": "18041456675663189",
+   "at": "2026-12-25T13:07:44+00:00"
+  },
+  {
+   "number": 132,
+   "qid": "SB071-02",
+   "media": "18028761116714018",
+   "at": "2026-12-25T13:13:34+00:00"
   }
  ],
  "ig_media": {
@@ -1251,11 +1269,18 @@
   "127": "18124878938050415",
   "128": "17948457015392488",
   "129": "17970730578230596",
-  "130": "18195142507418922"
+  "130": "18195142507418922",
+  "131": "18041456675663189",
+  "132": "18028761116714018"
  },
  "ig_flagged": [
   "17873698698659714",
   "18010375497007893"
  ],
- "why_not_alert": "2026-12-16"
+ "why_not_alert": "2026-12-16",
+ "threads_token": {
+  "fp": "3d3bc7292a40",
+  "since": "2026-12-25",
+  "refreshed": "2026-12-25"
+ }
 }
