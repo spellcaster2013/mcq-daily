@@ -14,7 +14,7 @@
  "reason": "Honey coats the battery and slows the alkaline burn.",
  "explanation": "Honey coats the battery and slows the alkaline burn. Give 10 mL every 10 minutes, up to 6 doses, if the child is over one year old and swallowed it within the last 12 hours. Never delay the journey for it. A battery stuck in the esophagus needs emergency endoscopic removal, ideally within 2 hours.",
  "pearl": "In hospital, sucralfate takes over from honey until the battery is out.",
- "hook": "Toddler swallowed a button battery. What do you give?",
+ "hook": "Toddler swallowed a button battery. Give honey?",
  "clues": ["3-year-old"],
  "key_clue": "button battery 1 hour ago",
  "trap": "B",
