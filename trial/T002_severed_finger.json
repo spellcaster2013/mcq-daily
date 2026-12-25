@@ -1,0 +1,24 @@
+{
+ "id": "T002",
+ "subject": "surgery",
+ "chapter": "Hand Surgery",
+ "topic": "Amputated digit",
+ "stem": "A carpenter cuts off his index finger. The hand unit is 3 hours away. How should the finger travel?",
+ "options": [
+  "Packed directly in ice",
+  "In moist gauze, in a sealed bag, on ice",
+  "Floating in a jar of tap water",
+  "In dry gauze at room temperature"
+ ],
+ "answer": "B",
+ "reason": "Cold protects the finger, but direct ice contact freezes the tissue.",
+ "explanation": "Direct ice can freeze the tissue and ruin the vessels needed for repair. Wrap the finger in saline-moist gauze, seal it in a plastic bag, and rest that bag in ice and water. A finger has no muscle, so it can last about 12 hours warm and 24 hours cold.",
+ "pearl": "Parts with muscle, such as a hand, tolerate only about 6 hours of warm ischemia.",
+ "hook": "Severed finger. Straight onto ice?",
+ "clues": [
+  "cuts off his index finger"
+ ],
+ "key_clue": "3 hours away",
+ "trap": "A",
+ "takehome": "Severed finger: moist gauze, sealed bag,\nthen ice. Never directly on ice."
+}

@@ -1,0 +1,24 @@
+{
+ "id": "T003",
+ "subject": "surgery",
+ "chapter": "Trauma and Emergency Surgery",
+ "topic": "Snakebite",
+ "stem": "A farmer has a cobra bite, drooping eyelids and a tight cloth tied above the wound. There is no pulse below it. What comes first?",
+ "options": [
+  "Cut the cloth off at once",
+  "Leave the cloth on for 24 hours",
+  "Start antivenom, then release the cloth",
+  "Cut the wound and suck out the venom"
+ ],
+ "answer": "C",
+ "reason": "Sudden release can send a surge of venom into the circulation.",
+ "explanation": "Sudden release can send a surge of venom into the circulation, causing paralysis and low blood pressure. India's national guideline says to start the antivenom loading dose first, with atropine and neostigmine ready. Then release the cloth with a doctor present. Do not wait longer than that, because the limb has no blood supply.",
+ "pearl": "First aid for snakebite is a splint and fast transport, never a tourniquet.",
+ "hook": "Snakebite with a tight tourniquet. Cut it off?",
+ "clues": [
+  "drooping eyelids"
+ ],
+ "key_clue": "no pulse below it",
+ "trap": "A",
+ "takehome": "Tight tourniquet after a snakebite:\nantivenom running first, then release."
+}

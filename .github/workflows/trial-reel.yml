@@ -8,7 +8,7 @@ on:
         options: [render, publish]
         default: render
       file:
-        description: "Question file, e.g. trial/T001_button_battery.json"
+        description: "Question file, e.g. trial/T001_button_battery.json (render takes several, separated by spaces)"
         required: true
       strategy:
         description: "MANUAL: you share it to followers in the app. SS_PERFORMANCE: Instagram does if it performs well"
@@ -43,7 +43,7 @@ jobs:
           key: chatterbox-hf-v1
       - if: inputs.action == 'render'
         run: |
-          python trial_reel.py render "$FILE"
+          for f in $FILE; do python trial_reel.py render "$f"; done
           git config user.name "mcq-daily-bot"
           git config user.email "actions@users.noreply.github.com"
           git add trial && git commit -m "Render trial reel" && (git push || (git pull --rebase && git push))

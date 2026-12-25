@@ -1,0 +1,24 @@
+{
+ "id": "T004",
+ "subject": "surgery",
+ "chapter": "Burns",
+ "topic": "Burn first aid",
+ "stem": "A child scalded her forearm with tea 2 hours ago. Only toothpaste has been applied. What should be done now?",
+ "options": [
+  "Ice pack for 10 minutes",
+  "Dressing only, too late to cool",
+  "Silver sulfadiazine straight away",
+  "Cool running water for 20 minutes"
+ ],
+ "answer": "D",
+ "reason": "Cooling still limits burn depth up to 3 hours after the injury.",
+ "explanation": "Cooling still helps up to 3 hours after a burn. Wipe off the toothpaste and hold the arm under cool running tap water for 20 minutes. Keep the rest of the child warm. Never use ice, because it can deepen the burn. Then cover it with cling film or a clean dressing and get it assessed.",
+ "pearl": "In large burns, watch for hypothermia while cooling.",
+ "hook": "Burnt 2 hours ago. Too late for water?",
+ "clues": [
+  "Only toothpaste"
+ ],
+ "key_clue": "2 hours ago",
+ "trap": "B",
+ "takehome": "Burn under 3 hours old: 20 minutes of\ncool running water. No ice, no toothpaste."
+}
