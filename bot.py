@@ -691,7 +691,77 @@ def post_reel(token, q, d, cfg, number, publish=True, not_before=0.0):
         time.sleep(not_before - time.time())
     media = ig_call(cfg, "POST", f"{ig_id}/media_publish", creation_id=box, access_token=token)["id"]
     share_reel_to_facebook(token, cfg, url, caption, number)
+    share_reel_to_threads(url, caption, number)
     return media
+
+
+def threads_call(method, path, **params):
+    import requests
+    url = f"https://graph.threads.net/{path}"
+    r = requests.request(method, url, timeout=60, **({"params": params} if method == "GET" else {"data": params}))
+    body = r.json()
+    if "error" in body:
+        raise RuntimeError(f"Threads {path.split('?')[0]}: {body['error'].get('message')}")
+    return body
+
+
+def threads_text(caption):
+    """Instagram caption cut for Threads: 500 characters, and one hashtag (Threads makes only the first a topic)."""
+    lines = caption.strip().split("\n")
+    if lines and lines[-1].startswith("#"):
+        lines[-1] = "#neetss"
+    return "\n".join(lines)[:500]
+
+
+def share_reel_to_threads(url, caption, number):
+    """Post the same reel on Threads. Needs the THREADS_TOKEN secret; never stops the Instagram run."""
+    token = os.environ.get("THREADS_TOKEN")
+    if not token:
+        return None
+    try:
+        box = threads_call("POST", "v1.0/me/threads", media_type="VIDEO", video_url=url,
+                           text=threads_text(caption), access_token=token)["id"]
+        status = {}
+        for _ in range(60):
+            status = threads_call("GET", f"v1.0/{box}", fields="status,error_message", access_token=token)
+            if status.get("status") in ("FINISHED", "ERROR", "EXPIRED"):
+                break
+            time.sleep(5)
+        if status.get("status") != "FINISHED":
+            raise RuntimeError(f"container {status.get('status')}: {status.get('error_message')}")
+        tid = threads_call("POST", "v1.0/me/threads_publish", creation_id=box, access_token=token)["id"]
+        print(f"threads: reel #{number:03d} posted ({tid})")
+        return tid
+    except Exception as e:
+        print("threads failed:", e)
+        NOTES.append(f"Reel #{number:03d} went to Instagram but not to Threads: {str(e)[:200]}")
+        return None
+
+
+def check_threads_token(cfg, state, alerts):
+    """Threads tokens last 60 days: refresh weekly, and warn the owner if that stops working."""
+    token = os.environ.get("THREADS_TOKEN")
+    if not token:
+        return
+    today = dt.date.today()
+    info = state.setdefault("threads_token", {})
+    fp = hashlib.sha256(token.encode()).hexdigest()[:12]
+    if info.get("fp") != fp:
+        info.clear()
+        info.update(fp=fp, since=today.isoformat(), refreshed=today.isoformat())
+    if (today - dt.date.fromisoformat(info["refreshed"])).days >= 7:
+        try:
+            r = threads_call("GET", "refresh_access_token", grant_type="th_refresh_token", access_token=token)
+            info["refreshed"] = today.isoformat()
+            if r.get("access_token") == token:     # same token, 60 more days
+                info["since"] = today.isoformat()
+        except Exception as e:
+            print("threads token refresh failed:", e)
+    age = (today - dt.date.fromisoformat(info["since"])).days
+    if age >= cfg["ig_token_warn_days"] and info.get("alert_on") != today.isoformat():
+        alerts.append(f"Threads token is {age} days old and stops working at about 60 days. "
+                      "Generate a new one and replace the THREADS_TOKEN secret.")
+        info["alert_on"] = today.isoformat()
 
 
 FB_SKIP = []   # set once the token turns out not to allow Page posting, so it is tried once per run
@@ -981,6 +1051,7 @@ def main():
                     post_telegram(tg_token, chat_id, q, d, cfg, number, paths)
                 else:
                     check_ig_token(ig_token, cfg, state, alerts)
+                    check_threads_token(cfg, state, alerts)
                     if d.get("answer_in_comment"):
                         reveal_instagram(ig_token, cfg, state, qs, d, alerts)
                     if is_reel:

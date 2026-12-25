@@ -12,6 +12,16 @@ if tok.startswith("EA"):  # show what the token may do (never the token itself)
         print("TOKEN app", d.get("app_id"), "expires", d.get("expires_at"), "scopes", ",".join(d.get("scopes", [])))
     except Exception as e:
         print("token check failed:", e)
+if os.environ.get("THREADS_TOKEN"):   # reading the publishing limit also proves the token may publish
+    try:
+        t = os.environ["THREADS_TOKEN"]
+        me = bot.threads_call("GET", "v1.0/me", fields="id,username", access_token=t)
+        lim = bot.threads_call("GET", "v1.0/me/threads_publishing_limit", fields="quota_usage,config", access_token=t)
+        print("THREADS", me.get("username"), json.dumps(lim.get("data")))
+    except Exception as e:
+        print("threads check failed:", e)
+else:
+    print("THREADS no token yet")
 acc =bot.ig_call(cfg, "GET", uid, fields="username,followers_count,follows_count,media_count,biography,website,name", access_token=tok)
 print("ACCOUNT", json.dumps(acc))
 res = bot.ig_call(cfg, "GET", f"{uid}/media", fields="id,timestamp,media_type,like_count,comments_count,caption,permalink", limit=60, access_token=tok)

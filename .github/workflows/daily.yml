@@ -80,6 +80,7 @@ jobs:
           SURGERY_CHAT_ID: ${{ secrets.SURGERY_CHAT_ID }}
           OWNER_CHAT_ID: ${{ secrets.OWNER_CHAT_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
         run: |
           ONLY=instagram; [ "${{ steps.tg.outputs.subj }}" = "reeltest" ] && ONLY=reeltest
           python bot.py ${{ steps.tg.outputs.args }} --only $ONLY
