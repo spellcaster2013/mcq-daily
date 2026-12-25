@@ -1,0 +1,22 @@
+{
+ "id": "T001",
+ "subject": "surgery",
+ "chapter": "Pediatric Surgery",
+ "topic": "Button battery ingestion",
+ "stem": "A 3-year-old swallowed a button battery 1 hour ago. He is well and can swallow. The hospital is 40 minutes away. What should he be given on the way?",
+ "options": [
+  "Ipecac syrup to make him vomit",
+  "Nothing at all by mouth",
+  "Honey, 10 mL every 10 minutes",
+  "Activated charcoal"
+ ],
+ "answer": "C",
+ "reason": "Honey coats the battery and slows the alkaline burn.",
+ "explanation": "Honey coats the battery and slows the alkaline burn. Give 10 mL every 10 minutes, up to 6 doses, if the child is over one year old and swallowed it within the last 12 hours. Never delay the journey for it. A battery stuck in the esophagus needs emergency endoscopic removal, ideally within 2 hours.",
+ "pearl": "In hospital, sucralfate takes over from honey until the battery is out.",
+ "hook": "Toddler swallowed a button battery. Give honey?",
+ "clues": ["3-year-old"],
+ "key_clue": "button battery 1 hour ago",
+ "trap": "B",
+ "takehome": "Button battery, over 1 year, under 12 hours:\nhoney on the way, then urgent endoscopy."
+}

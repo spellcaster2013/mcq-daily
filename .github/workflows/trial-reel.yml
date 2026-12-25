@@ -1,0 +1,53 @@
+name: Instagram trial reel
+# Separate from the daily MCQ queue. "render" makes the video and commits it; "publish" posts it as a trial reel.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        type: choice
+        options: [render, publish]
+        default: render
+      file:
+        description: "Question file, e.g. trial/T001_button_battery.json"
+        required: true
+      strategy:
+        description: "MANUAL: you share it to followers in the app. SS_PERFORMANCE: Instagram does if it performs well"
+        type: choice
+        options: [MANUAL, SS_PERFORMANCE]
+        default: MANUAL
+permissions:
+  contents: write
+concurrency: trial-reel
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      FILE: ${{ inputs.file }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow requests numpy scipy
+      - if: inputs.action == 'render'
+        run: |
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install chatterbox-tts
+          pip install --no-deps kokoro-onnx && pip install espeakng-loader phonemizer onnxruntime colorlog
+      - if: inputs.action == 'render'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: chatterbox-hf-v1
+      - if: inputs.action == 'render'
+        run: |
+          python trial_reel.py render "$FILE"
+          git config user.name "mcq-daily-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add trial && git commit -m "Render trial reel" && (git push || (git pull --rebase && git push))
+      - if: inputs.action == 'publish'
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python trial_reel.py publish "$FILE" "${{ inputs.strategy }}"
