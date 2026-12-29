@@ -27,6 +27,12 @@ import bot  # noqa: E402
 from bot import LETTERS, ig_call  # noqa: E402
 
 MAX_REPLIES = 30          # per run; keeps well clear of Instagram's spam limits
+IGNORE = [                # comments the owner said to leave alone (29 Dec 2026): MCQ number, user, start of text
+    (104, "jaleswar123", "Can pls add pdf"),
+    (99, "jaleswar123", "Very good collection"),
+    (70, "dr_adnan_aadil_arfee", "Extraperitoneal"),
+    (9, "markmburia", "Please post the answers"),
+]
 GAP = 4                   # seconds between replies
 TAG = re.compile(r"Surgery MCQ #(\d{3})")
 RIGHT = ["✅ Absolutely right!", "✅ Spot on!", "✅ Nailed it!", "✅ Correct!", "✅ That's the one!"]
@@ -189,6 +195,10 @@ def main():
                 continue
             seen += 1
             letter = pick(c.get("text", ""), q["options"])
+            if letter is None and any(number == n and user == u and c.get("text", "").startswith(t)
+                                      for n, u, t in IGNORE):
+                seen -= 1
+                continue
             if letter is None:
                 print(f"[unclear] #{number:03d} @{c.get('username')}: {c.get('text', '')[:120]!r} (answer {q['answer']})")
                 if c["id"] not in flagged and (DOUBT.search(c.get("text", "")) or
