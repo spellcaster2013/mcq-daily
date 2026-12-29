@@ -35,7 +35,7 @@ WRONG = ["Close, but the answer is", "Good try! The answer is", "Not quite. The 
 DOUBT = re.compile(r"\?|\b(explain|doubt|why|how|wrong|sir|ma'?am|mam|madam|source|reference|ref|pdf|"
                    r"confus|not sure|but|isn'?t|shouldn'?t|disagree)\b", re.I)
 SURE = r"(?:\s*(?:is\s+)?(?:correct|right|ans|answer|for sure|sure|obviously|definitely|final))?"
-LEAD = r"(?:(?:my\s+)?(?:ans(?:wer)?|option|opt|i\s+think|i\s+guess|guess|it'?s|its|it\s+is|is|should\s+be)\s*[:=\-]?\s*)*"
+LEAD = r"(?:(?:my\s+)?(?:yes|yeah|yep|ok|okay|sure|ans(?:wer)?|option|opt|i\s+think|i\s+guess|guess|it'?s|its|it\s+is|is|should\s+be)\s*[:=\-]?\s*)*"
 STOP = {"with", "from", "that", "this", "than", "into", "after", "before", "only", "more", "less", "most", "least",
         "over", "under", "about", "which", "their", "there", "when", "then", "also", "very"}
 
@@ -67,6 +67,11 @@ def pick(text, options):
         if said and len(said & own) >= max(1, len(said) // 2):
             return letter
         return None                                                          # letter and words disagree
+    named = set(re.findall(r"\b(?:option|opt|ans|answer)\s*(?:is\s+)?[:=\-]?\s*\(?([a-d])(?=\s*(?:$|[).:,\-]|sir\b|mam\b|maam\b))", t))   # "MEN2 option B"
+    loose = set(re.findall(r"\b([b-d])\b", t))
+    if len(named) == 1 and loose <= named and len(t) <= 60 and not DOUBT.search(text) \
+            and not re.search(r"\b(not|no|or|vs|except|never|rule|exclude|eliminate|cant|can't)\b|n't\b", t):
+        return named.pop().upper()
     said = words(t)                                                          # the option's own words
     if not said:
         return None
