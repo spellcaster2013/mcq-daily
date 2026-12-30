@@ -68,6 +68,9 @@ def pick(text, options):
     t = clean(text).strip(" .,:;-!?")
     if not t:
         return None
+    same = [LETTERS[i] for i, o in enumerate(options) if clean(o).strip(" .,:;-!?") == t]      # the option typed out
+    if len(same) == 1 and len(t) > 1:
+        return same[0]
     m = re.fullmatch(LEAD + r"\(?([a-d])\)?" + SURE, t)
     if m:
         return m.group(1).upper()
@@ -95,7 +98,12 @@ def pick(text, options):
         return None
     hits = [LETTERS[i] for i, o in enumerate(options)
             if clean(o).strip(" .") in t or (said <= words(o) and len(said) >= 1 and len(t) >= 6)]
-    return hits[0] if len(hits) == 1 else None
+    if len(hits) != 1:
+        return None
+    rest = t.replace(clean(options[LETTERS.index(hits[0])]).strip(" ."), " ")   # "not X", "X or Y": not a clear answer
+    if re.search(r"\b(not|or|vs|except|never|avoid|exclude|eliminate|cant|can't)\b|n't\b", rest):
+        return None
+    return hits[0]
 
 
 def reply_text(q, letter, user, cid, why):
