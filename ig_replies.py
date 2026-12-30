@@ -45,6 +45,12 @@ LEAD = r"(?:(?:my\s+)?(?:yes|yeah|yep|ok|okay|sure|ans(?:wer)?|option|opt|i\s+th
 STOP = {"with", "from", "that", "this", "than", "into", "after", "before", "only", "more", "less", "most", "least",
         "over", "under", "about", "which", "their", "there", "when", "then", "also", "very"}
 
+# short forms people type for an option that is written in full
+ABBR = {"ptu": "propylthiouracil", "mmi": "methimazole", "rai": "radioactive iodine", "txa": "tranexamic acid",
+        "ppi": "proton pump inhibitor", "lmwh": "low-molecular-weight heparin", "ufh": "unfractionated heparin",
+        "ivc": "inferior vena cava", "sma": "superior mesenteric artery", "ima": "inferior mesenteric artery",
+        "tme": "total mesorectal excision", "rygb": "roux-en-y gastric bypass", "hcc": "hepatocellular carcinoma"}
+
 
 def clean(text):
     t = text.lower()
@@ -78,6 +84,12 @@ def pick(text, options):
     if len(named) == 1 and loose <= named and len(t) <= 60 and not DOUBT.search(text) \
             and not re.search(r"\b(not|no|or|vs|except|never|rule|exclude|eliminate|cant|can't)\b|n't\b", t):
         return named.pop().upper()
+    if len(t) <= 60 and not DOUBT.search(text) \
+            and not re.search(r"\b(not|no|or|vs|except|never|rule|exclude|eliminate|avoid|cant|can't)\b|n't\b", t):
+        full = [ABBR[w] for w in re.findall(r"[a-z0-9]+", t) if w in ABBR]     # "P in pregnancy so PTU"
+        hit = {LETTERS[i] for i, o in enumerate(options) for f in full if f in clean(o)}
+        if len(hit) == 1:
+            return hit.pop()
     said = words(t)                                                          # the option's own words
     if not said:
         return None
