@@ -1,0 +1,28 @@
+name: Post one written reply
+on:
+  workflow_dispatch:
+    inputs:
+      number: {description: "MCQ number", required: true}
+      user: {description: "Commenter's username", required: true}
+      starts: {description: "Start of their comment", required: true}
+      message: {description: "Reply text", required: true}
+permissions:
+  contents: read
+concurrency: ig-replies
+jobs:
+  reply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow requests numpy scipy
+      - run: python reply_once.py
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          NUMBER: ${{ inputs.number }}
+          COMMENTER: ${{ inputs.user }}
+          STARTS: ${{ inputs.starts }}
+          MESSAGE: ${{ inputs.message }}
